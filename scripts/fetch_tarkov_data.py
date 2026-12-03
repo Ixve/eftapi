@@ -57,6 +57,7 @@ ITEMS_OUTFILE = REPO_ROOT / "items.json"
 HAZARDS_OUTFILE = REPO_ROOT / "hazards.json"
 ZONES_OUTFILE = REPO_ROOT / "zones.json"
 PROFILE_OUTFILE = REPO_ROOT / "profile.json"
+KAPPA_OUTFILE = REPO_ROOT / "kappa.json"
 HASHES_OUTFILE = REPO_ROOT / "hashes"
 
 FNV1A64_OFFSET = 1469598103934665603
@@ -536,6 +537,85 @@ def build_profile_payload(items: dict, items_lang: dict, tasks: dict, tasks_lang
     }
 
 
+KAPPA_KINDS = {"giveItem": 0, "findItem": 1, "plantItem": 2}
+
+
+def build_kappa_payload(tasks: dict, tasks_lang: dict, items: dict, items_lang: dict) -> dict:
+    task_map = tasks["tasks"]
+    pending = [tid for tid, task in task_map.items() if task.get("kappaRequired")]
+    order = []
+    seen = set()
+    while pending:
+        tid = pending.pop()
+        if tid in seen or tid not in task_map:
+            continue
+        seen.add(tid)
+        order.append(tid)
+        for req in task_map[tid].get("taskRequirements") or []:
+            pending.append(req.get("task") if isinstance(req, dict) else req)
+    order.sort(key=lambda tid: task_map[tid].get("normalizedName") or tid)
+
+    item_records = items["items"]
+    task_ids = []
+    task_names = []
+    names = {}
+    objectives = []
+    for tid in order:
+        task = task_map[tid]
+        rows = []
+        gives = set()
+        for objective in task.get("objectives") or []:
+            kind = KAPPA_KINDS.get(objective.get("type"))
+            if kind is None or objective.get("optional") or not objective.get("id"):
+                continue
+            ids = [i for i in objective.get("items") or [] if i in item_records]
+            if not ids:
+                continue
+            if kind == 0:
+                gives.add(tuple(ids))
+            rows.append((kind, objective, ids))
+        rows = [r for r in rows if not (r[0] == 1 and tuple(r[2]) in gives)]
+        if not rows:
+            continue
+        index = len(task_ids)
+        task_ids.append(tid)
+        task_names.append(tasks_lang.get(task.get("name"), task.get("name") or tid))
+        for kind, objective, ids in rows:
+            for item_id in ids:
+                short = item_records[item_id].get("shortName")
+                names[item_id] = items_lang.get(short, short) or item_id
+            objectives.append([
+                index,
+                objective["id"],
+                kind,
+                int(objective.get("count") or 1),
+                1 if objective.get("foundInRaid") else 0,
+                ids,
+            ])
+    return {"v": 1, "q": task_ids, "t": task_names, "i": names, "o": objectives}
+
+
+def validate_kappa_payload(payload: dict) -> None:
+    if not payload["q"]:
+        raise FetchError("Kappa payload has no tasks")
+    if not payload["o"]:
+        raise FetchError("Kappa payload has no item objectives")
+    for objective in payload["o"]:
+        if objective[0] >= len(payload["q"]) or any(i not in payload["i"] for i in objective[5]):
+            raise FetchError("Kappa payload has a dangling task or item reference")
+
+
+def write_kappa(path: Path, payload: dict) -> str:
+    serialized = json.dumps(payload, ensure_ascii=True, separators=(",", ":"))
+    path.write_text(serialized, encoding="utf-8")
+    print(
+        f"[convert] wrote {path.name} ({len(serialized)} bytes) "
+        f"tasks={len(payload['q'])} objectives={len(payload['o'])} items={len(payload['i'])}",
+        flush=True,
+    )
+    return serialized
+
+
 def write_profile(path: Path, payload: dict) -> str:
     if not payload["ach"]:
         raise FetchError("profile payload has no achievements")
@@ -554,12 +634,13 @@ def write_profile(path: Path, payload: dict) -> str:
     return serialized
 
 
-def write_hashes(path: Path, items_text: str, hazards_text: str, zones_text: str, profile_text: str) -> None:
+def write_hashes(path: Path, items_text: str, hazards_text: str, zones_text: str, profile_text: str, kappa_text: str) -> None:
     hashes = [
         fnv1a64_text(items_text),
         fnv1a64_text(hazards_text),
         fnv1a64_text(zones_text),
         fnv1a64_text(profile_text),
+        fnv1a64_text(kappa_text),
     ]
     path.write_text("\n".join(str(h) for h in hashes) + "\n", encoding="utf-8")
     print(f"[hashes] wrote {path.name}", flush=True)
@@ -585,6 +666,8 @@ def main() -> int:
         validate_items_payload(items_payload)
         validate_hazards_payload(hazards_payload)
         validate_zones_payload(zones_payload)
+        kappa_payload = build_kappa_payload(raw["tasks"], raw["tasks_lang"], raw["items"], raw["items_lang"])
+        validate_kappa_payload(kappa_payload)
     except FetchError as err:
         print(f"Fetch run failed: {err}", file=sys.stderr)
         return 1
@@ -595,11 +678,12 @@ def main() -> int:
     hazards_text = write_json(HAZARDS_OUTFILE, hazards_payload)
     zones_text = write_json(ZONES_OUTFILE, zones_payload)
     profile_text = write_profile(PROFILE_OUTFILE, profile_payload)
-    write_hashes(HASHES_OUTFILE, items_text, hazards_text, zones_text, profile_text)
+    kappa_text = write_kappa(KAPPA_OUTFILE, kappa_payload)
+    write_hashes(HASHES_OUTFILE, items_text, hazards_text, zones_text, profile_text, kappa_text)
 
     print(
         f"Wrote {ITEMS_OUTFILE.name}, {HAZARDS_OUTFILE.name}, "
-        f"{ZONES_OUTFILE.name}, {PROFILE_OUTFILE.name}, and {HASHES_OUTFILE.name}"
+        f"{ZONES_OUTFILE.name}, {PROFILE_OUTFILE.name}, {KAPPA_OUTFILE.name}, and {HASHES_OUTFILE.name}"
     )
     return 0
 
