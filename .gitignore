@@ -1,3 +1,6 @@
 __pycache__/
 *.py[cod]
 *.part
+scripts/build_assets.py
+scripts/update_assets.py
+assets/rsd
