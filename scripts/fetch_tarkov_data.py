@@ -480,6 +480,12 @@ def merge_extra_items(compact: dict) -> None:
                 compact[section][entry_id] = entry
                 added += 1
         print(f"[extra] added {added}/{len(extra[section])} {section}", flush=True)
+    for entry_id, entry in extra["items"].items():
+        current = compact["items"][entry_id]
+        if entry["f"] > 0 and current["f"] == 0 and current["a"] == 0:
+            current["f"] = entry["f"]
+            current["b"] = 0
+            current["sf"]["fleaMarket"] = entry["f"]
     compact["count"] = len(compact["items"])
 
 

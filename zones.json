@@ -7366,6 +7366,10 @@
                 "shortName": "USEC"
               },
               {
+                "id": "6ab60a4d5c0779ba1e0aabad",
+                "shortName": "USEC"
+              },
+              {
                 "id": "6ab60a252bc101093f05029f",
                 "shortName": "USEC"
               },
@@ -14232,7 +14236,7 @@
               },
               {
                 "id": "5a154d5cfcdbcb001a3b00da",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "6759655674aa5e0825040d62",
@@ -14244,7 +14248,7 @@
               },
               {
                 "id": "5ac8d6885acfc400180ae7b0",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "65709d2d21b9f815e208ff95",
@@ -14364,7 +14368,7 @@
               },
               {
                 "id": "5ea05cf85ad9772e6624305d",
-                "shortName": "TK FAST MT"
+                "shortName": "TK FAST"
               },
               {
                 "id": "697c79b1daf4828686033fcb",
@@ -15403,7 +15407,7 @@
               },
               {
                 "id": "5a154d5cfcdbcb001a3b00da",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5d6d3716a4b9361bc8618872",
@@ -15464,7 +15468,7 @@
               },
               {
                 "id": "5a154d5cfcdbcb001a3b00da",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5d6d3716a4b9361bc8618872",
@@ -23706,7 +23710,7 @@
               },
               {
                 "id": "5a16b7e1fcdbcb00165aa6c9",
-                "shortName": "FAST FS"
+                "shortName": "FAST HFS"
               },
               {
                 "id": "5e00cfa786f77469dc6e5685",
@@ -25694,11 +25698,11 @@
               },
               {
                 "id": "5a154d5cfcdbcb001a3b00da",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5ac8d6885acfc400180ae7b0",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5a7c4850e899ef00150be885",
@@ -25890,7 +25894,7 @@
               },
               {
                 "id": "5ea05cf85ad9772e6624305d",
-                "shortName": "TK FAST MT"
+                "shortName": "TK FAST"
               },
               {
                 "id": "5d6d3716a4b9361bc8618872",
@@ -26778,11 +26782,11 @@
               },
               {
                 "id": "617130016c780c1e710c9a24",
-                "shortName": "417 7.62"
+                "shortName": "417"
               },
               {
                 "id": "617131a4568c120fdd29482d",
-                "shortName": "417 7.62"
+                "shortName": "417"
               },
               {
                 "id": "5d3eb5eca4b9363b1f22f8e4",
@@ -28462,7 +28466,7 @@
               },
               {
                 "id": "5fbb978207e8a97d1f0902d3",
-                "shortName": "Mk.5"
+                "shortName": "MK5"
               },
               {
                 "id": "5fce0f9b55375d18a253eff2",
@@ -28850,7 +28854,7 @@
               },
               {
                 "id": "6529370c405a5f51dd023db8",
-                "shortName": "MOE SL-K"
+                "shortName": "SL-K"
               },
               {
                 "id": "5a33cae9c4a28232980eb086",
@@ -37143,7 +37147,7 @@
               },
               {
                 "id": "5a16b7e1fcdbcb00165aa6c9",
-                "shortName": "FAST FS"
+                "shortName": "FAST HFS"
               },
               {
                 "id": "5e00cfa786f77469dc6e5685",
@@ -39131,11 +39135,11 @@
               },
               {
                 "id": "5a154d5cfcdbcb001a3b00da",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5ac8d6885acfc400180ae7b0",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5a7c4850e899ef00150be885",
@@ -39327,7 +39331,7 @@
               },
               {
                 "id": "5ea05cf85ad9772e6624305d",
-                "shortName": "TK FAST MT"
+                "shortName": "TK FAST"
               },
               {
                 "id": "5d6d3716a4b9361bc8618872",
@@ -40215,11 +40219,11 @@
               },
               {
                 "id": "617130016c780c1e710c9a24",
-                "shortName": "417 7.62"
+                "shortName": "417"
               },
               {
                 "id": "617131a4568c120fdd29482d",
-                "shortName": "417 7.62"
+                "shortName": "417"
               },
               {
                 "id": "5d3eb5eca4b9363b1f22f8e4",
@@ -41899,7 +41903,7 @@
               },
               {
                 "id": "5fbb978207e8a97d1f0902d3",
-                "shortName": "Mk.5"
+                "shortName": "MK5"
               },
               {
                 "id": "5fce0f9b55375d18a253eff2",
@@ -42287,7 +42291,7 @@
               },
               {
                 "id": "6529370c405a5f51dd023db8",
-                "shortName": "MOE SL-K"
+                "shortName": "SL-K"
               },
               {
                 "id": "5a33cae9c4a28232980eb086",
@@ -51120,7 +51124,7 @@
               },
               {
                 "id": "5a16b7e1fcdbcb00165aa6c9",
-                "shortName": "FAST FS"
+                "shortName": "FAST HFS"
               },
               {
                 "id": "5e00cfa786f77469dc6e5685",
@@ -53108,11 +53112,11 @@
               },
               {
                 "id": "5a154d5cfcdbcb001a3b00da",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5ac8d6885acfc400180ae7b0",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5a7c4850e899ef00150be885",
@@ -53304,7 +53308,7 @@
               },
               {
                 "id": "5ea05cf85ad9772e6624305d",
-                "shortName": "TK FAST MT"
+                "shortName": "TK FAST"
               },
               {
                 "id": "5d6d3716a4b9361bc8618872",
@@ -54192,11 +54196,11 @@
               },
               {
                 "id": "617130016c780c1e710c9a24",
-                "shortName": "417 7.62"
+                "shortName": "417"
               },
               {
                 "id": "617131a4568c120fdd29482d",
-                "shortName": "417 7.62"
+                "shortName": "417"
               },
               {
                 "id": "5d3eb5eca4b9363b1f22f8e4",
@@ -55876,7 +55880,7 @@
               },
               {
                 "id": "5fbb978207e8a97d1f0902d3",
-                "shortName": "Mk.5"
+                "shortName": "MK5"
               },
               {
                 "id": "5fce0f9b55375d18a253eff2",
@@ -56264,7 +56268,7 @@
               },
               {
                 "id": "6529370c405a5f51dd023db8",
-                "shortName": "MOE SL-K"
+                "shortName": "SL-K"
               },
               {
                 "id": "5a33cae9c4a28232980eb086",
@@ -65669,7 +65673,7 @@
               },
               {
                 "id": "5a16b7e1fcdbcb00165aa6c9",
-                "shortName": "FAST FS"
+                "shortName": "FAST HFS"
               },
               {
                 "id": "5e00cfa786f77469dc6e5685",
@@ -67657,11 +67661,11 @@
               },
               {
                 "id": "5a154d5cfcdbcb001a3b00da",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5ac8d6885acfc400180ae7b0",
-                "shortName": "FAST MT"
+                "shortName": "FAST XP"
               },
               {
                 "id": "5a7c4850e899ef00150be885",
@@ -67853,7 +67857,7 @@
               },
               {
                 "id": "5ea05cf85ad9772e6624305d",
-                "shortName": "TK FAST MT"
+                "shortName": "TK FAST"
               },
               {
                 "id": "5d6d3716a4b9361bc8618872",
@@ -68741,11 +68745,11 @@
               },
               {
                 "id": "617130016c780c1e710c9a24",
-                "shortName": "417 7.62"
+                "shortName": "417"
               },
               {
                 "id": "617131a4568c120fdd29482d",
-                "shortName": "417 7.62"
+                "shortName": "417"
               },
               {
                 "id": "5d3eb5eca4b9363b1f22f8e4",
@@ -70425,7 +70429,7 @@
               },
               {
                 "id": "5fbb978207e8a97d1f0902d3",
-                "shortName": "Mk.5"
+                "shortName": "MK5"
               },
               {
                 "id": "5fce0f9b55375d18a253eff2",
@@ -70813,7 +70817,7 @@
               },
               {
                 "id": "6529370c405a5f51dd023db8",
-                "shortName": "MOE SL-K"
+                "shortName": "SL-K"
               },
               {
                 "id": "5a33cae9c4a28232980eb086",
