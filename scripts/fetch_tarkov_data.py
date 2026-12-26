@@ -59,6 +59,7 @@ ZONES_OUTFILE = REPO_ROOT / "zones.json"
 PROFILE_OUTFILE = REPO_ROOT / "profile.json"
 KAPPA_OUTFILE = REPO_ROOT / "kappa.json"
 HASHES_OUTFILE = REPO_ROOT / "hashes"
+EXTRA_ITEMS_FILE = REPO_ROOT / "scripts" / "extra_items.json"
 
 FNV1A64_OFFSET = 1469598103934665603
 FNV1A64_PRIME = 1099511628211
@@ -468,6 +469,20 @@ def build_items(items_payload: dict) -> dict:
     return {"count": count, "items": out, "containers": containers}
 
 
+def merge_extra_items(compact: dict) -> None:
+    if not EXTRA_ITEMS_FILE.exists():
+        return
+    extra = json.loads(EXTRA_ITEMS_FILE.read_text(encoding="utf-8"))
+    for section in ("items", "containers"):
+        added = 0
+        for entry_id, entry in extra[section].items():
+            if entry_id not in compact[section]:
+                compact[section][entry_id] = entry
+                added += 1
+        print(f"[extra] added {added}/{len(extra[section])} {section}", flush=True)
+    compact["count"] = len(compact["items"])
+
+
 def write_items(path: Path, items_payload: dict) -> str:
     total = len(items_payload["data"]["items"])
     print(f"[convert] compacting {total} api items", flush=True)
@@ -485,6 +500,7 @@ def write_items(path: Path, items_payload: dict) -> str:
     print(f"[convert] kept {containers} loot containers", flush=True)
     if containers == 0:
         raise FetchError("conversion produced 0 loot containers")
+    merge_extra_items(compact)
     serialized = json.dumps(compact, ensure_ascii=True, separators=(",", ":"))
     path.write_text(serialized, encoding="utf-8")
     print(f"[convert] wrote {path.name} ({len(serialized)} bytes)", flush=True)
