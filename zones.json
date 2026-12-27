@@ -75892,6 +75892,17 @@
               {
                 "id": "exit777",
                 "position": {
+                  "x": 7.13,
+                  "y": 26.49,
+                  "z": 18.31
+                },
+                "map": {
+                  "normalizedName": "end-of-the-line"
+                }
+              },
+              {
+                "id": "exit777",
+                "position": {
                   "x": 19.44,
                   "y": 1.07,
                   "z": 0.5

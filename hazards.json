@@ -10254,6 +10254,10 @@
       {
         "nameId": "laboratory_dark",
         "hazards": []
+      },
+      {
+        "nameId": "End_of_line",
+        "hazards": []
       }
     ]
   }
