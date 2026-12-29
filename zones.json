@@ -611,11 +611,11 @@
           {
             "zones": [
               {
-                "id": "bunker1",
+                "id": "bunker2",
                 "position": {
-                  "x": 443.010376,
-                  "y": -14.9854012,
-                  "z": 67.66608
+                  "x": -164.813171,
+                  "y": 49.40216,
+                  "z": -235.047974
                 },
                 "map": {
                   "normalizedName": "woods"
@@ -1774,111 +1774,6 @@
               {
                 "id": "675a0288c3102563bd01c9c3",
                 "shortName": "Poster"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "675c15fbf7da9792a4059871",
-        "name": "Provide Viewership",
-        "objectives": [
-          {
-            "zones": [
-              {
-                "id": "Camera_1",
-                "position": {
-                  "x": 256.98,
-                  "y": 14.13,
-                  "z": -75.38
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              }
-            ],
-            "items": [
-              {
-                "id": "5b4391a586f7745321235ab2",
-                "shortName": "Camera"
-              }
-            ]
-          },
-          {
-            "zones": [
-              {
-                "id": "Camera_2",
-                "position": {
-                  "x": 254.7,
-                  "y": 2.54,
-                  "z": -75.2
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              }
-            ],
-            "items": [
-              {
-                "id": "5b4391a586f7745321235ab2",
-                "shortName": "Camera"
-              }
-            ]
-          },
-          {
-            "zones": [
-              {
-                "id": "Camera_3",
-                "position": {
-                  "x": 264.03,
-                  "y": 7.03,
-                  "z": -38.9
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              }
-            ],
-            "items": [
-              {
-                "id": "5b4391a586f7745321235ab2",
-                "shortName": "Camera"
-              }
-            ]
-          },
-          {
-            "zones": [
-              {
-                "id": "Camera_4",
-                "position": {
-                  "x": 278.25,
-                  "y": 2.71,
-                  "z": -51.58
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              }
-            ],
-            "items": [
-              {
-                "id": "5b4391a586f7745321235ab2",
-                "shortName": "Camera"
-              }
-            ]
-          },
-          {
-            "zones": [
-              {
-                "id": "killCam",
-                "position": {
-                  "x": 267.13,
-                  "y": 8.61,
-                  "z": -51.6
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
               }
             ]
           }
@@ -20054,225 +19949,6 @@
                 },
                 "map": {
                   "normalizedName": "reserve"
-                }
-              }
-            ],
-            "items": [
-              {
-                "id": "5991b51486f77447b112d44f",
-                "shortName": "MS2000"
-              }
-            ]
-          },
-          {
-            "zones": [
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 377.28,
-                  "y": 0.81,
-                  "z": 20.87
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 117.62,
-                  "y": 1.78,
-                  "z": -85.58
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 317.76,
-                  "y": 1.88,
-                  "z": -191.18
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 573.08,
-                  "y": 1.99,
-                  "z": -89.95
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 6.04,
-                  "y": 1.72,
-                  "z": -98.7
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 343.13,
-                  "y": 1.91,
-                  "z": -158.93
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 557.52,
-                  "y": -0.06,
-                  "z": -0.95
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": -176.7,
-                  "y": 1.87,
-                  "z": -209.03
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": -279.06,
-                  "y": 1.5,
-                  "z": -141.9
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 43.82,
-                  "y": 1.71,
-                  "z": -157.24
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 113.24,
-                  "y": 2.49,
-                  "z": -94.7
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 21.94,
-                  "y": -0.54,
-                  "z": 96.8
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 96.38,
-                  "y": 1.8,
-                  "z": -86.8
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": -226.73,
-                  "y": 1.53,
-                  "z": -89.03
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 92.34,
-                  "y": 1.73,
-                  "z": -152
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": 67.26,
-                  "y": 1.79,
-                  "z": -142.79
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": -203.24,
-                  "y": 1.54,
-                  "z": -188.28
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": -254.82,
-                  "y": 1.55,
-                  "z": -91.26
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "Wrong_wheels",
-                "position": {
-                  "x": -226.13,
-                  "y": 1.57,
-                  "z": -91.69
-                },
-                "map": {
-                  "normalizedName": "customs"
                 }
               }
             ],
@@ -75880,6 +75556,111 @@
               "id": "675f80d4fe1b59cf490d3527",
               "shortName": "Upgraded tools"
             }
+          }
+        ]
+      },
+      {
+        "id": "675c15fbf7da9792a4059871",
+        "name": "Provide Viewership",
+        "objectives": [
+          {
+            "zones": [
+              {
+                "id": "Camera_1",
+                "position": {
+                  "x": 256.98,
+                  "y": 14.13,
+                  "z": -75.38
+                },
+                "map": {
+                  "normalizedName": "customs"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "Camera_2",
+                "position": {
+                  "x": 254.7,
+                  "y": 2.54,
+                  "z": -75.2
+                },
+                "map": {
+                  "normalizedName": "customs"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "Camera_3",
+                "position": {
+                  "x": 264.03,
+                  "y": 7.03,
+                  "z": -38.9
+                },
+                "map": {
+                  "normalizedName": "customs"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "Camera_4",
+                "position": {
+                  "x": 278.25,
+                  "y": 2.71,
+                  "z": -51.58
+                },
+                "map": {
+                  "normalizedName": "customs"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "killCam",
+                "position": {
+                  "x": 267.13,
+                  "y": 8.61,
+                  "z": -51.6
+                },
+                "map": {
+                  "normalizedName": "customs"
+                }
+              }
+            ]
           }
         ]
       },
