@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import json
+import math
 import sys
 import time
 from pathlib import Path
@@ -60,6 +61,7 @@ PROFILE_OUTFILE = REPO_ROOT / "profile.json"
 KAPPA_OUTFILE = REPO_ROOT / "kappa.json"
 HASHES_OUTFILE = REPO_ROOT / "hashes"
 EXTRA_ITEMS_FILE = REPO_ROOT / "scripts" / "extra_items.json"
+EXTRA_ZONES_FILE = REPO_ROOT / "scripts" / "extra_zones.json"
 
 FNV1A64_OFFSET = 1469598103934665603
 FNV1A64_PRIME = 1099511628211
@@ -315,7 +317,33 @@ def build_zones_payload(tasks: dict, tasks_lang: dict, items: dict,
             "objectives": objectives,
         })
 
-    return {"data": {"tasks": out}}
+    # English objective text by objective id and task title by task id.
+    texts = {task["id"]: task["name"].replace("\u2019", "'") for task in out if task["name"]}
+    for task in tasks["tasks"].values():
+        for objective in task.get("objectives") or []:
+            text = tasks_lang.get(objective.get("description"))
+            if objective.get("id") and text:
+                texts[objective["id"]] = text.replace("\u2019", "'")
+
+    # tarkov.dev has no story tasks: their places and texts come from this file.
+    if EXTRA_ZONES_FILE.exists():
+        extra = json.loads(EXTRA_ZONES_FILE.read_text(encoding="utf-8"))
+        known = {}
+        for task in out:
+            for objective in task["objectives"]:
+                for zone in objective.get("zones") or []:
+                    if zone["position"]:
+                        key = (zone["id"], zone["map"]["normalizedName"])
+                        known.setdefault(key, []).append(tuple(zone["position"].values()))
+        zones = [z for z in extra["zones"]
+                 if not any(math.dist(point, tuple(z["position"].values())) < 15
+                            for point in known.get((z["id"], z["map"]["normalizedName"]), []))]
+        out.append({"id": "", "name": "Quest", "objectives": [{"zones": zones}]})
+        for text_id, text in extra["texts"].items():
+            texts.setdefault(text_id, text)
+        print(f"[extra] added {len(zones)}/{len(extra['zones'])} zones", flush=True)
+
+    return {"data": {"tasks": out, "texts": texts}}
 
 
 def validate_items_payload(payload: dict) -> None:

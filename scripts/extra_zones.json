@@ -1,0 +1,8180 @@
+{
+ "zones": [
+  {
+   "id": "Bank_points_16",
+   "position": {
+    "x": 236.97,
+    "y": -1.13,
+    "z": -93.82
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Bank_points_3",
+   "position": {
+    "x": -50.89,
+    "y": 3.65,
+    "z": 453.87
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Bank_points_4",
+   "position": {
+    "x": -58.15,
+    "y": 3.65,
+    "z": 453.87
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Bank_points_5",
+   "position": {
+    "x": 54.48,
+    "y": 3.8,
+    "z": 234.94
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Bank_points_6",
+   "position": {
+    "x": 279.03,
+    "y": 4.33,
+    "z": 369.68
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Bank_points_7",
+   "position": {
+    "x": -80.37,
+    "y": 1.58,
+    "z": -64.72
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Story_blue_fire_7_car_visit",
+   "position": {
+    "x": 23.83,
+    "y": 1.93,
+    "z": 107.6
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Tour_10_transition_from_streets",
+   "position": {
+    "x": 209.52,
+    "y": -7.38,
+    "z": 82.4
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Witness_3_visit",
+   "position": {
+    "x": 100.68,
+    "y": 0.91,
+    "z": 132.46
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Witness_4_1_visit",
+   "position": {
+    "x": 222.8,
+    "y": 4.26,
+    "z": 229.96
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "appart_krug",
+   "position": {
+    "x": 118.09,
+    "y": 6.1,
+    "z": -35.54
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "bf_7_visit",
+   "position": {
+    "x": 7.4,
+    "y": 5.2,
+    "z": 239.5
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "bf_7_visit",
+   "position": {
+    "x": 20.19,
+    "y": 0.94,
+    "z": 104.49
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "bf_7_visit",
+   "position": {
+    "x": 47.97,
+    "y": 1.05,
+    "z": 115.47
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "bf_7_visit",
+   "position": {
+    "x": 93.13,
+    "y": 3.51,
+    "z": 282.24
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "halloween_unlock_pc",
+   "position": {
+    "x": 54.11,
+    "y": 1.36,
+    "z": -78.89
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "kord_breach_wifi_03",
+   "position": {
+    "x": 203.31,
+    "y": 4.63,
+    "z": 258.21
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "kord_breach_wifi_04",
+   "position": {
+    "x": -47.15,
+    "y": 0.37,
+    "z": 386.82
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_city_trotil1",
+   "position": {
+    "x": -259.89,
+    "y": 2.97,
+    "z": 136.97
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_city_trotil2",
+   "position": {
+    "x": 67.73,
+    "y": 3.03,
+    "z": 306.86
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_flyer3",
+   "position": {
+    "x": -169.84,
+    "y": 15.41,
+    "z": 407.59
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_flyer3",
+   "position": {
+    "x": -169.75,
+    "y": 15.41,
+    "z": 392.58
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_weap_race",
+   "position": {
+    "x": 62.4,
+    "y": 5.2,
+    "z": 289.9
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_keeper00",
+   "position": {
+    "x": -34.33,
+    "y": 4.26,
+    "z": 239.87
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_keeper10_kill",
+   "position": {
+    "x": 16.8,
+    "y": 5.2,
+    "z": 236.0
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_keeper8_1_hide3",
+   "position": {
+    "x": 36.69,
+    "y": 10.58,
+    "z": 85.52
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_kill_c17_adm",
+   "position": {
+    "x": -69.2,
+    "y": 12.9,
+    "z": 115.8
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_kill_kardinal",
+   "position": {
+    "x": 134.7,
+    "y": 23.0,
+    "z": -73.6
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_kill_shool",
+   "position": {
+    "x": 208.0,
+    "y": 10.7,
+    "z": 135.4
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_place_c22_harley_3",
+   "position": {
+    "x": 99.46,
+    "y": 3.2,
+    "z": 356.22
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_place_c24_tigr1",
+   "position": {
+    "x": -69.39,
+    "y": 3.52,
+    "z": 358.46
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_place_c24_tigr2",
+   "position": {
+    "x": 172.48,
+    "y": 4.79,
+    "z": 416.94
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "quest_zone_prod_flare",
+   "position": {
+    "x": -64.8,
+    "y": 10.3,
+    "z": 106.7
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "streets_atm_place_01",
+   "position": {
+    "x": -80.37,
+    "y": 1.58,
+    "z": -64.72
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "streets_kord_flare_tram",
+   "position": {
+    "x": -236.03,
+    "y": 9.96,
+    "z": 212.3
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "streets_kord_leave_item_pinewood",
+   "position": {
+    "x": -115.33,
+    "y": 11.83,
+    "z": 129.57
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "streets_kord_leave_item_sectant",
+   "position": {
+    "x": -148.68,
+    "y": 7.13,
+    "z": 269.59
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "streets_unlock_lightkeeper_leave_mark_room",
+   "position": {
+    "x": -131.02,
+    "y": 9.85,
+    "z": 270.78
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "streets_unlock_lightkeeper_leave_mark_room",
+   "position": {
+    "x": 188.76,
+    "y": 0.91,
+    "z": 226.49
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "taah_0_1_visit",
+   "position": {
+    "x": -131.35,
+    "y": 10.16,
+    "z": 270.84
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "taah_0_1_visit",
+   "position": {
+    "x": 188.62,
+    "y": 0.91,
+    "z": 226.09
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "taah_2_1_visit",
+   "position": {
+    "x": -55.97,
+    "y": 10.32,
+    "z": -145.78
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "unk_10_visit",
+   "position": {
+    "x": 142.71,
+    "y": 4.1,
+    "z": -34.64
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "unk_3_visit",
+   "position": {
+    "x": 22.87,
+    "y": 3.82,
+    "z": 357.55
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "unk_9_1_visit",
+   "position": {
+    "x": 145.19,
+    "y": 4.14,
+    "z": -35.67
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "unk_9_visit",
+   "position": {
+    "x": 133.48,
+    "y": 4.21,
+    "z": -24.14
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "untar_control_fence23_streets_mvd_checkpoint",
+   "position": {
+    "x": -248.56,
+    "y": 3.9,
+    "z": 132.32
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "untar_control_pk08_streets_cardinal",
+   "position": {
+    "x": 79.27,
+    "y": 5.2,
+    "z": -178.74
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "untar_control_pk08_streets_razvedchikov",
+   "position": {
+    "x": 298.0,
+    "y": 4.8,
+    "z": 490.5
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "untar_control_pr12_streets_sealed",
+   "position": {
+    "x": 143.37,
+    "y": 7.39,
+    "z": 454.42
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "untar_control_ther18_streets_chekannaya",
+   "position": {
+    "x": 106.06,
+    "y": 7.12,
+    "z": 226.37
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "untar_control_ther18_streets_primorsky",
+   "position": {
+    "x": 44.39,
+    "y": 5.33,
+    "z": 99.06
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "untar_control_ther18_streets_rodina",
+   "position": {
+    "x": -244.91,
+    "y": 3.31,
+    "z": 353.16
+   },
+   "map": {
+    "normalizedName": "streets-of-tarkov"
+   }
+  },
+  {
+   "id": "Halloween_zone_for_antivirus(bigmap)",
+   "position": {
+    "x": -79.99,
+    "y": -10.31,
+    "z": -8.8
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "Mark_transits_custom",
+   "position": {
+    "x": 352.69,
+    "y": 2.59,
+    "z": -193.37
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "Q019_1",
+   "position": {
+    "x": 180.98,
+    "y": 6.32,
+    "z": 162.1
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "Q019_2",
+   "position": {
+    "x": 180.98,
+    "y": 6.32,
+    "z": 162.1
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "Q019_3",
+   "position": {
+    "x": 180.98,
+    "y": 6.32,
+    "z": 162.1
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "RSHG_event_04_jaeger_r_point",
+   "position": {
+    "x": 194.38,
+    "y": 7.91,
+    "z": -104.47
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "Witness_0_1_visit",
+   "position": {
+    "x": 231.62,
+    "y": 0.88,
+    "z": 159.83
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "Witness_0_visit",
+   "position": {
+    "x": 206.74,
+    "y": 0.23,
+    "z": 176.25
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "Witness_1_visit",
+   "position": {
+    "x": 228.77,
+    "y": 0.87,
+    "z": 160.97
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "Witness_5_visit",
+   "position": {
+    "x": 278.78,
+    "y": 2.88,
+    "z": 134.57
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "Witness_7_visit",
+   "position": {
+    "x": 85.07,
+    "y": 2.36,
+    "z": -105.05
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "batya_0_visit",
+   "position": {
+    "x": 192.78,
+    "y": 9.18,
+    "z": -104.87
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "batya_9_visit",
+   "position": {
+    "x": 182.62,
+    "y": 6.98,
+    "z": 183.59
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "custom_zone_expl_2805_1",
+   "position": {
+    "x": 205.08,
+    "y": 5.31,
+    "z": 158.03
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "custom_zone_place_2805_1",
+   "position": {
+    "x": 180.04,
+    "y": 3.82,
+    "z": 157.98
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "custom_zone_place_2805_2",
+   "position": {
+    "x": 224.75,
+    "y": 3.43,
+    "z": 147.89
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "customs_kord_leave_item_314",
+   "position": {
+    "x": 184.41,
+    "y": 6.86,
+    "z": 183.39
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "customs_ragman_gps_trailer_park",
+   "position": {
+    "x": -325.93,
+    "y": 2.73,
+    "z": -232.28
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "customs_unlock_lightkeeper_flare",
+   "position": {
+    "x": 30.02,
+    "y": 4.35,
+    "z": 138.23
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "customs_unlock_lightkeeper_leave_item_boxes",
+   "position": {
+    "x": 226.65,
+    "y": 8.36,
+    "z": -20.36
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "customs_unlock_lightkeeper_leave_item_magazine",
+   "position": {
+    "x": 11.8,
+    "y": 0.2,
+    "z": 37.62
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "event_labyrinth_04_ragman_place_01",
+   "position": {
+    "x": 412.39,
+    "y": 2.23,
+    "z": 38.86
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "extraction_zone_zibbo",
+   "position": {
+    "x": -193.05,
+    "y": 1.94,
+    "z": -206.9
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": -286.13,
+    "y": 1.5,
+    "z": -88.95
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": -209.18,
+    "y": 1.64,
+    "z": -144.46
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": -162.17,
+    "y": 0.7,
+    "z": -7.55
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": -39.92,
+    "y": -14.66,
+    "z": 117.56
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": -13.64,
+    "y": 0.28,
+    "z": -108.73
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 38.82,
+    "y": 5.07,
+    "z": -52.93
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 109.32,
+    "y": -2.7,
+    "z": 166.48
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 173.35,
+    "y": 6.38,
+    "z": 173.79
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 174.38,
+    "y": -1.64,
+    "z": 208.48
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 204.5,
+    "y": 2.35,
+    "z": -126.08
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 227.66,
+    "y": 0.45,
+    "z": 155.84
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 258.07,
+    "y": 4.4,
+    "z": -57.76
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 303.96,
+    "y": 4.46,
+    "z": 154.46
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 329.36,
+    "y": 1.85,
+    "z": -57.65
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 343.79,
+    "y": -2.65,
+    "z": -35.62
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 348.57,
+    "y": 1.68,
+    "z": -193.82
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 563.83,
+    "y": 1.97,
+    "z": -85.35
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 572.44,
+    "y": 1.93,
+    "z": -116.1
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 577.37,
+    "y": 7.46,
+    "z": -53.07
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 637.8,
+    "y": -0.18,
+    "z": 99.71
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "fire_customs",
+   "position": {
+    "x": 651.38,
+    "y": 0.32,
+    "z": -21.37
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "kill_in_forest_customs",
+   "position": {
+    "x": -110.62,
+    "y": 0.93,
+    "z": -21.27
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "kill_in_forest_customs",
+   "position": {
+    "x": -22.32,
+    "y": 0.93,
+    "z": 64.03
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "kill_in_forest_customs",
+   "position": {
+    "x": 97.18,
+    "y": 0.93,
+    "z": 100.23
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "kill_in_forest_customs",
+   "position": {
+    "x": 115.28,
+    "y": 0.93,
+    "z": 186.83
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "kill_in_forest_customs",
+   "position": {
+    "x": 206.48,
+    "y": 0.93,
+    "z": 207.23
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "kill_in_forest_customs",
+   "position": {
+    "x": 321.98,
+    "y": 0.93,
+    "z": 134.73
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "kill_in_forest_customs",
+   "position": {
+    "x": 498.68,
+    "y": 0.93,
+    "z": 21.23
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "kill_in_forest_customs",
+   "position": {
+    "x": 550.88,
+    "y": 0.93,
+    "z": 141.43
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "mech_41_1",
+   "position": {
+    "x": 170.52,
+    "y": 2.31,
+    "z": -107.06
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "new_year_2024_market_customs",
+   "position": {
+    "x": 9.45,
+    "y": 0.93,
+    "z": 90.13
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "ny25_quest_10_fireworks",
+   "position": {
+    "x": 203.59,
+    "y": 3.14,
+    "z": 155.47
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "place_peacemaker_007_N1",
+   "position": {
+    "x": 184.14,
+    "y": 7.24,
+    "z": 183.42
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "place_skier_11_2",
+   "position": {
+    "x": 24.39,
+    "y": 0.19,
+    "z": 102.6
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "prapor_27_1",
+   "position": {
+    "x": 202.68,
+    "y": 7.91,
+    "z": -126.77
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "q_ny_find_christmas_tree_cust",
+   "position": {
+    "x": 198.97,
+    "y": -0.79,
+    "z": 150.56
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "q_ny_hide_christmas_tree_cust",
+   "position": {
+    "x": 198.97,
+    "y": -0.79,
+    "z": 150.56
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "q_ny_kill_christmas_guys_cust",
+   "position": {
+    "x": 202.94,
+    "y": 1.18,
+    "z": 148.62
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "quest_terminal_final_zone",
+   "position": {
+    "x": 192.57,
+    "y": 8.36,
+    "z": 176.22
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "quest_terminal_find_zone",
+   "position": {
+    "x": 502.41,
+    "y": 15.75,
+    "z": 110.52
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "quest_terminal_flare_zone",
+   "position": {
+    "x": 502.41,
+    "y": 15.75,
+    "z": 110.52
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "taah_0_1_visit",
+   "position": {
+    "x": 182.82,
+    "y": 7.01,
+    "z": 183.55
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "untar_control_fence23_customs_dorms_barrel",
+   "position": {
+    "x": 171.11,
+    "y": 0.04,
+    "z": 187.52
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "untar_control_mech26_tbd",
+   "position": {
+    "x": 78.55,
+    "y": 5.17,
+    "z": -165.32
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "untar_control_pk03_customs_crossroads",
+   "position": {
+    "x": -309.46,
+    "y": 0.71,
+    "z": -70.74
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "untar_control_pk03_customs_hill",
+   "position": {
+    "x": 502.04,
+    "y": 16.27,
+    "z": 92.14
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "untar_control_pk08_customs_lab",
+   "position": {
+    "x": 74.06,
+    "y": 2.8,
+    "z": -132.32
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "untar_control_pk08_customs_road",
+   "position": {
+    "x": 252.4,
+    "y": 1.09,
+    "z": 54.75
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "untar_control_pr12_customs_sealed",
+   "position": {
+    "x": 79.89,
+    "y": 6.0,
+    "z": -161.12
+   },
+   "map": {
+    "normalizedName": "customs"
+   }
+  },
+  {
+   "id": "eol_admin_block_kill_zone",
+   "position": {
+    "x": 0.5,
+    "y": 17.5,
+    "z": 25.5
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_boris_body_find",
+   "position": {
+    "x": 88.5,
+    "y": -20.58,
+    "z": 6.35
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_elevator_shaft_visit",
+   "position": {
+    "x": -1.08,
+    "y": 6.89,
+    "z": 21.67
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_laboratory_experiment_zone_search",
+   "position": {
+    "x": -44.17,
+    "y": 7.13,
+    "z": 55.12
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_laboratory_hall_search",
+   "position": {
+    "x": 12.5,
+    "y": 6.11,
+    "z": 32.1
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_laboratory_security_room_search",
+   "position": {
+    "x": 16.98,
+    "y": 6.99,
+    "z": 10.73
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_meeting_room_server_leave_item_flash",
+   "position": {
+    "x": -28.03,
+    "y": 6.48,
+    "z": 48.6
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_povodyr_initiation_place_visit",
+   "position": {
+    "x": 21.4,
+    "y": 18.88,
+    "z": -10.15
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_povodyr_prisoners_room_visit",
+   "position": {
+    "x": 15.81,
+    "y": 11.02,
+    "z": 23.5
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_prapor_expedition_stash",
+   "position": {
+    "x": -66.6,
+    "y": -25.2,
+    "z": 187.5
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_prapor_relay_control_room",
+   "position": {
+    "x": 55.6,
+    "y": -11.3,
+    "z": 3.05
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_prapor_relay_lab_checkpoint",
+   "position": {
+    "x": 25.4,
+    "y": 6.34,
+    "z": 15.0
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_prapor_relay_med_floor",
+   "position": {
+    "x": 12.75,
+    "y": 18.47,
+    "z": 12.6
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_reactor_hall_visit",
+   "position": {
+    "x": 17.2,
+    "y": 4.93,
+    "z": -9.0
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_ruaf_checkpoint_visit",
+   "position": {
+    "x": -57.0,
+    "y": -24.3,
+    "z": 210.75
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_terragroup_meeting_room_deadend_visit",
+   "position": {
+    "x": 46.28,
+    "y": 6.81,
+    "z": 58.18
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_terragroup_meeting_room_observation_visit",
+   "position": {
+    "x": -31.25,
+    "y": 6.74,
+    "z": 50.95
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_terragroup_openspace_visit",
+   "position": {
+    "x": -10.62,
+    "y": 6.88,
+    "z": 50.9
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_ventilation_shaft_visit",
+   "position": {
+    "x": -18.5,
+    "y": 16.02,
+    "z": -1.2
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "eol_visit_first_time",
+   "position": {
+    "x": 27.27,
+    "y": 16.34,
+    "z": 62.47
+   },
+   "map": {
+    "normalizedName": "end-of-the-line"
+   }
+  },
+  {
+   "id": "caseextr",
+   "position": {
+    "x": 41.74,
+    "y": 5.45,
+    "z": 40.82
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "caseextr",
+   "position": {
+    "x": 41.74,
+    "y": 5.45,
+    "z": 40.82
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "catwalk01",
+   "position": {
+    "x": 5.97,
+    "y": 8.09,
+    "z": 60.96
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "catwalk01",
+   "position": {
+    "x": 5.97,
+    "y": 8.09,
+    "z": 60.96
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "catwalk02",
+   "position": {
+    "x": -22.42,
+    "y": 8.09,
+    "z": 1.63
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "catwalk02",
+   "position": {
+    "x": -22.42,
+    "y": 8.09,
+    "z": 1.63
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "catwalk03",
+   "position": {
+    "x": 6.0,
+    "y": 7.76,
+    "z": 16.87
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "catwalk03",
+   "position": {
+    "x": 6.0,
+    "y": 7.76,
+    "z": 16.87
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "catwalk03",
+   "position": {
+    "x": 6.56,
+    "y": 7.76,
+    "z": -0.72
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "catwalk03",
+   "position": {
+    "x": 6.56,
+    "y": 7.76,
+    "z": -0.72
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "catwalk04",
+   "position": {
+    "x": 37.51,
+    "y": 7.8,
+    "z": 0.31
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "catwalk04",
+   "position": {
+    "x": 37.51,
+    "y": 7.8,
+    "z": 0.31
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "catwalk05",
+   "position": {
+    "x": 51.69,
+    "y": 7.8,
+    "z": 0.31
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "catwalk05",
+   "position": {
+    "x": 51.69,
+    "y": 7.8,
+    "z": 0.31
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "catwalk06",
+   "position": {
+    "x": 51.69,
+    "y": 7.82,
+    "z": 40.14
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "catwalk06",
+   "position": {
+    "x": 51.69,
+    "y": 7.82,
+    "z": 40.14
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "dungeon01",
+   "position": {
+    "x": 17.51,
+    "y": -2.11,
+    "z": -21.3
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "dungeon01",
+   "position": {
+    "x": 17.51,
+    "y": -2.11,
+    "z": -21.3
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "dungeon02",
+   "position": {
+    "x": 38.94,
+    "y": -2.17,
+    "z": -34.12
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "dungeon02",
+   "position": {
+    "x": 38.94,
+    "y": -2.17,
+    "z": -34.12
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "dungeon03",
+   "position": {
+    "x": 65.18,
+    "y": -2.17,
+    "z": -34.09
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "dungeon03",
+   "position": {
+    "x": 65.18,
+    "y": -2.17,
+    "z": -34.09
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "dungeon04",
+   "position": {
+    "x": 21.0,
+    "y": -2.11,
+    "z": -1.16
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "dungeon04",
+   "position": {
+    "x": 21.0,
+    "y": -2.11,
+    "z": -1.16
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "dungeon05",
+   "position": {
+    "x": -6.92,
+    "y": -2.11,
+    "z": 23.67
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "dungeon05",
+   "position": {
+    "x": -6.92,
+    "y": -2.11,
+    "z": 23.67
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "dungeon06",
+   "position": {
+    "x": -17.0,
+    "y": -2.11,
+    "z": 39.04
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "dungeon06",
+   "position": {
+    "x": -17.0,
+    "y": -2.11,
+    "z": 39.04
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "dungeon07",
+   "position": {
+    "x": -31.47,
+    "y": -2.11,
+    "z": 27.58
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "dungeon07",
+   "position": {
+    "x": -31.47,
+    "y": -2.11,
+    "z": 27.58
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "exit0zone",
+   "position": {
+    "x": -55.98,
+    "y": 1.81,
+    "z": 55.98
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "exit0zone",
+   "position": {
+    "x": -55.98,
+    "y": 1.81,
+    "z": 55.98
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "exit1zone",
+   "position": {
+    "x": -38.53,
+    "y": 0.71,
+    "z": 7.29
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "exit1zone",
+   "position": {
+    "x": -38.53,
+    "y": 0.71,
+    "z": 7.29
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "exit2zone",
+   "position": {
+    "x": 44.93,
+    "y": 0.71,
+    "z": -45.09
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "exit2zone",
+   "position": {
+    "x": 44.93,
+    "y": 0.71,
+    "z": -45.09
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "exit3zone",
+   "position": {
+    "x": 58.87,
+    "y": 0.71,
+    "z": 57.38
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "exit3zone",
+   "position": {
+    "x": 58.87,
+    "y": 0.71,
+    "z": 57.38
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "office01",
+   "position": {
+    "x": 17.19,
+    "y": 8.72,
+    "z": 38.64
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "office01",
+   "position": {
+    "x": 17.19,
+    "y": 8.72,
+    "z": 38.64
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "pumproom",
+   "position": {
+    "x": 40.41,
+    "y": 0.63,
+    "z": -11.2
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "pumproom",
+   "position": {
+    "x": 40.41,
+    "y": 0.63,
+    "z": -11.2
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "roof01",
+   "position": {
+    "x": 42.06,
+    "y": 8.08,
+    "z": 40.68
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "roof01",
+   "position": {
+    "x": 42.06,
+    "y": 8.08,
+    "z": 40.68
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "roof02",
+   "position": {
+    "x": 40.21,
+    "y": 3.67,
+    "z": -7.59
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "roof02",
+   "position": {
+    "x": 40.21,
+    "y": 3.67,
+    "z": -7.59
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "roof02",
+   "position": {
+    "x": 45.15,
+    "y": 5.8,
+    "z": 29.32
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "roof02",
+   "position": {
+    "x": 45.15,
+    "y": 5.8,
+    "z": 29.32
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "secretpassage",
+   "position": {
+    "x": 66.6,
+    "y": -2.13,
+    "z": -28.46
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "secretpassage",
+   "position": {
+    "x": 66.6,
+    "y": -2.13,
+    "z": -28.46
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "showers",
+   "position": {
+    "x": 14.92,
+    "y": 5.21,
+    "z": 40.41
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "showers",
+   "position": {
+    "x": 14.92,
+    "y": 5.21,
+    "z": 40.41
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "unitaz",
+   "position": {
+    "x": 22.29,
+    "y": 4.78,
+    "z": 48.17
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "unitaz",
+   "position": {
+    "x": 22.29,
+    "y": 4.78,
+    "z": 48.17
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "Halloween_zone_for_antivirus(factory)",
+   "position": {
+    "x": -26.93,
+    "y": -4.63,
+    "z": -27.95
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "Mark_transits_factory",
+   "position": {
+    "x": 23.7,
+    "y": 2.39,
+    "z": 66.64
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "Tour_10_transition_from_factory",
+   "position": {
+    "x": -27.01,
+    "y": -3.09,
+    "z": -42.75
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "achiv_office",
+   "position": {
+    "x": 16.51,
+    "y": 9.11,
+    "z": 39.3
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "huntsman_013",
+   "position": {
+    "x": 22.34,
+    "y": 2.7,
+    "z": 39.32
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "kill1",
+   "position": {
+    "x": 22.34,
+    "y": 2.7,
+    "z": 39.32
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_10_1",
+   "position": {
+    "x": 17.81,
+    "y": 4.75,
+    "z": 6.08
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_10_2",
+   "position": {
+    "x": 6.76,
+    "y": 4.75,
+    "z": 6.08
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_10_3",
+   "position": {
+    "x": -4.36,
+    "y": 4.75,
+    "z": 6.08
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_1",
+   "position": {
+    "x": 62.68,
+    "y": 1.04,
+    "z": 23.4
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_10",
+   "position": {
+    "x": 53.37,
+    "y": 1.48,
+    "z": -22.46
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_11",
+   "position": {
+    "x": 18.3,
+    "y": 1.49,
+    "z": -15.19
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_12",
+   "position": {
+    "x": 58.32,
+    "y": 1.73,
+    "z": 58.98
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_2",
+   "position": {
+    "x": 71.02,
+    "y": 1.16,
+    "z": -40.93
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_3",
+   "position": {
+    "x": 64.97,
+    "y": 1.16,
+    "z": -47.28
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_4",
+   "position": {
+    "x": -31.57,
+    "y": 2.33,
+    "z": 57.84
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_5",
+   "position": {
+    "x": 22.58,
+    "y": 1.16,
+    "z": -23.83
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_6",
+   "position": {
+    "x": 21.87,
+    "y": 1.16,
+    "z": -30.78
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_7",
+   "position": {
+    "x": 12.37,
+    "y": 1.16,
+    "z": 30.42
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_8",
+   "position": {
+    "x": -15.77,
+    "y": 2.26,
+    "z": 32.58
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_2_9",
+   "position": {
+    "x": 13.63,
+    "y": 1.16,
+    "z": -30.07
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "nf2024_3_exit",
+   "position": {
+    "x": 23.53,
+    "y": 2.26,
+    "z": 63.2
+   },
+   "map": {
+    "normalizedName": "night-factory"
+   }
+  },
+  {
+   "id": "Halloween_zone_for_antivirus(factory)",
+   "position": {
+    "x": -26.93,
+    "y": -4.63,
+    "z": -27.95
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "Mark_transits_factory",
+   "position": {
+    "x": 23.7,
+    "y": 2.39,
+    "z": 66.64
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "Tour_10_transition_from_factory",
+   "position": {
+    "x": -27.01,
+    "y": -3.09,
+    "z": -42.75
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "achiv_office",
+   "position": {
+    "x": 16.51,
+    "y": 9.11,
+    "z": 39.3
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "huntsman_013",
+   "position": {
+    "x": 22.34,
+    "y": 3.87,
+    "z": 41.73
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "kill1",
+   "position": {
+    "x": 22.34,
+    "y": 6.1,
+    "z": 41.73
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_10_1",
+   "position": {
+    "x": 17.81,
+    "y": 4.75,
+    "z": 6.08
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_10_2",
+   "position": {
+    "x": 6.76,
+    "y": 4.75,
+    "z": 6.08
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_10_3",
+   "position": {
+    "x": -4.36,
+    "y": 4.75,
+    "z": 6.08
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_1",
+   "position": {
+    "x": 62.68,
+    "y": 1.04,
+    "z": 23.4
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_10",
+   "position": {
+    "x": 53.37,
+    "y": 1.48,
+    "z": -22.46
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_11",
+   "position": {
+    "x": 18.3,
+    "y": 1.49,
+    "z": -15.19
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_12",
+   "position": {
+    "x": 58.32,
+    "y": 1.73,
+    "z": 58.98
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_2",
+   "position": {
+    "x": 71.02,
+    "y": 1.16,
+    "z": -40.93
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_3",
+   "position": {
+    "x": 64.97,
+    "y": 1.16,
+    "z": -47.28
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_4",
+   "position": {
+    "x": -31.57,
+    "y": 2.33,
+    "z": 57.84
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_5",
+   "position": {
+    "x": 22.58,
+    "y": 1.16,
+    "z": -23.83
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_6",
+   "position": {
+    "x": 21.87,
+    "y": 1.16,
+    "z": -30.78
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_7",
+   "position": {
+    "x": 12.37,
+    "y": 1.16,
+    "z": 30.42
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_8",
+   "position": {
+    "x": -15.77,
+    "y": 2.26,
+    "z": 32.58
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_2_9",
+   "position": {
+    "x": 13.63,
+    "y": 1.16,
+    "z": -30.07
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "nf2024_3_exit",
+   "position": {
+    "x": 23.53,
+    "y": 2.26,
+    "z": 63.2
+   },
+   "map": {
+    "normalizedName": "factory"
+   }
+  },
+  {
+   "id": "Infected_factory_visit_place",
+   "position": {
+    "x": 9.8,
+    "y": -0.59,
+    "z": 5.31
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "case_extraction",
+   "position": {
+    "x": 41.74,
+    "y": 5.45,
+    "z": 40.82
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "caseextr",
+   "position": {
+    "x": 41.74,
+    "y": 5.45,
+    "z": 40.82
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "catwalk01",
+   "position": {
+    "x": 5.97,
+    "y": 8.09,
+    "z": 60.96
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "catwalk02",
+   "position": {
+    "x": -22.42,
+    "y": 8.09,
+    "z": 1.63
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "catwalk03",
+   "position": {
+    "x": 6.0,
+    "y": 7.76,
+    "z": 16.87
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "catwalk03",
+   "position": {
+    "x": 6.56,
+    "y": 7.76,
+    "z": -0.72
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "catwalk04",
+   "position": {
+    "x": 37.51,
+    "y": 7.8,
+    "z": 0.31
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "catwalk05",
+   "position": {
+    "x": 51.69,
+    "y": 7.8,
+    "z": 0.31
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "catwalk06",
+   "position": {
+    "x": 51.69,
+    "y": 7.82,
+    "z": 40.14
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "dungeon01",
+   "position": {
+    "x": 17.51,
+    "y": -2.11,
+    "z": -21.3
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "dungeon02",
+   "position": {
+    "x": 38.94,
+    "y": -2.17,
+    "z": -34.12
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "dungeon03",
+   "position": {
+    "x": 65.18,
+    "y": -2.17,
+    "z": -34.09
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "dungeon04",
+   "position": {
+    "x": 21.0,
+    "y": -2.11,
+    "z": -1.16
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "dungeon05",
+   "position": {
+    "x": -6.92,
+    "y": -2.11,
+    "z": 23.67
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "dungeon06",
+   "position": {
+    "x": -17.0,
+    "y": -2.11,
+    "z": 39.04
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "dungeon07",
+   "position": {
+    "x": -31.47,
+    "y": -2.11,
+    "z": 27.58
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "exit0zone",
+   "position": {
+    "x": -55.98,
+    "y": 1.81,
+    "z": 55.98
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "exit1zone",
+   "position": {
+    "x": -38.53,
+    "y": 0.71,
+    "z": 7.29
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "exit2zone",
+   "position": {
+    "x": 44.93,
+    "y": 0.71,
+    "z": -45.09
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "exit3zone",
+   "position": {
+    "x": 58.87,
+    "y": 0.71,
+    "z": 57.38
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "infected_bots_visit_place",
+   "position": {
+    "x": -8.68,
+    "y": 0.85,
+    "z": 29.89
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "infected_bots_visit_place",
+   "position": {
+    "x": 13.8,
+    "y": 0.78,
+    "z": -27.42
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "infected_bots_visit_place",
+   "position": {
+    "x": 50.12,
+    "y": 4.9,
+    "z": 2.45
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "locked_office",
+   "position": {
+    "x": 30.13,
+    "y": 8.72,
+    "z": 38.89
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "office01",
+   "position": {
+    "x": 17.19,
+    "y": 8.72,
+    "z": 38.64
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "pumproom",
+   "position": {
+    "x": 40.41,
+    "y": 0.63,
+    "z": -11.2
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "roof01",
+   "position": {
+    "x": 42.06,
+    "y": 8.08,
+    "z": 40.68
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "roof02",
+   "position": {
+    "x": 40.21,
+    "y": 3.67,
+    "z": -7.59
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "roof02",
+   "position": {
+    "x": 45.15,
+    "y": 5.8,
+    "z": 29.32
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "secretpassage",
+   "position": {
+    "x": 66.6,
+    "y": -2.13,
+    "z": -28.46
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "showers",
+   "position": {
+    "x": 14.92,
+    "y": 5.21,
+    "z": 40.41
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "unitaz",
+   "position": {
+    "x": 22.29,
+    "y": 4.78,
+    "z": 48.17
+   },
+   "map": {
+    "normalizedName": "infected-factory"
+   }
+  },
+  {
+   "id": "check_labs_zone_1",
+   "position": {
+    "x": 6.25,
+    "y": 19.37,
+    "z": 46.02
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "check_lock_zone_1",
+   "position": {
+    "x": -0.7,
+    "y": 16.65,
+    "z": 28.76
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "check_lock_zone_2",
+   "position": {
+    "x": -0.99,
+    "y": 30.08,
+    "z": 33.02
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "check_lock_zone_3",
+   "position": {
+    "x": 0.43,
+    "y": 27.47,
+    "z": 44.32
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "check_room_zone_1",
+   "position": {
+    "x": -10.04,
+    "y": 27.45,
+    "z": 30.69
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "engine_room_led",
+   "position": {
+    "x": -0.43,
+    "y": 19.28,
+    "z": 2.76
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "enter_c-1",
+   "position": {
+    "x": -2.96,
+    "y": 35.57,
+    "z": 29.21
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "enter_roof_engine_room_led",
+   "position": {
+    "x": -6.62,
+    "y": 24.69,
+    "z": 27.27
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "enter_up_zone",
+   "position": {
+    "x": -6.46,
+    "y": 32.84,
+    "z": 20.46
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "explore_up_zone",
+   "position": {
+    "x": -6.51,
+    "y": 32.83,
+    "z": 24.1
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "find_c-1",
+   "position": {
+    "x": -5.87,
+    "y": 35.56,
+    "z": 28.86
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "find_capitan_bridge",
+   "position": {
+    "x": -7.77,
+    "y": 41.65,
+    "z": 36.14
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "find_capitan_bridge",
+   "position": {
+    "x": 7.78,
+    "y": 41.4,
+    "z": 36.16
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "find_more_capitan_bridge",
+   "position": {
+    "x": -1.49,
+    "y": 44.73,
+    "z": 35.78
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "install_device",
+   "position": {
+    "x": -2.69,
+    "y": 16.01,
+    "z": 31.44
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "roof_engine_room_led",
+   "position": {
+    "x": -10.81,
+    "y": 25.03,
+    "z": 16.14
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "spawn_points_led",
+   "position": {
+    "x": -1.05,
+    "y": 22.52,
+    "z": 77.97
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "story_led_scientist_01",
+   "position": {
+    "x": -2.49,
+    "y": 41.43,
+    "z": 38.95
+   },
+   "map": {
+    "normalizedName": "icebreaker"
+   }
+  },
+  {
+   "id": "Halloween_closed_places",
+   "position": {
+    "x": -117.96,
+    "y": 0.79,
+    "z": -442.71
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Halloween_lab_section1",
+   "position": {
+    "x": -109.57,
+    "y": 1.26,
+    "z": -429.5
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Halloween_lab_section2",
+   "position": {
+    "x": -104.8,
+    "y": 1.26,
+    "z": -434.05
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Halloween_zone_for_antivirus(lab)",
+   "position": {
+    "x": -192.2,
+    "y": -6.48,
+    "z": -277.6
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Mark_transits_labs",
+   "position": {
+    "x": -169.29,
+    "y": 1.35,
+    "z": -422.06
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Story_blue_fire_3_place",
+   "position": {
+    "x": -122.65,
+    "y": 2.35,
+    "z": -329.17
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Story_blue_fire_3_place",
+   "position": {
+    "x": -121.38,
+    "y": 2.48,
+    "z": -289.05
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Tour_10_boiler_visit",
+   "position": {
+    "x": -131.53,
+    "y": -3.4,
+    "z": -263.1
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Tour_10_laboratory_visit",
+   "position": {
+    "x": -181.6,
+    "y": 5.41,
+    "z": -338.66
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Tour_10_office_visit",
+   "position": {
+    "x": -170.31,
+    "y": 6.02,
+    "z": -343.08
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Tour_10_server_visit",
+   "position": {
+    "x": -127.18,
+    "y": 4.61,
+    "z": -305.22
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "bf_3_place",
+   "position": {
+    "x": -162.32,
+    "y": 5.1,
+    "z": -347.92
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "labs_leave_item_deza",
+   "position": {
+    "x": -183.35,
+    "y": 1.44,
+    "z": -327.75
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "meh_56_wifi_area_mark_1",
+   "position": {
+    "x": -129.05,
+    "y": 1.6,
+    "z": -358.51
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "story_descryption_card_02_office",
+   "position": {
+    "x": -265.22,
+    "y": 5.69,
+    "z": -374.45
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "unk_5_area",
+   "position": {
+    "x": -262.42,
+    "y": 5.34,
+    "z": -370.42
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "unk_5_area",
+   "position": {
+    "x": -199.76,
+    "y": 5.32,
+    "z": -410.56
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "unk_5_area",
+   "position": {
+    "x": -157.66,
+    "y": 5.31,
+    "z": -400.11
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_admin_hide",
+   "position": {
+    "x": -133.23,
+    "y": 0.98,
+    "z": -338.63
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_camera_hide",
+   "position": {
+    "x": -263.95,
+    "y": 5.1,
+    "z": -323.12
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -264.05,
+    "y": 5.1,
+    "z": -318.46
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -249.51,
+    "y": 5.11,
+    "z": -378.56
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -213.78,
+    "y": 5.3,
+    "z": -378.69
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -137.2,
+    "y": 5.1,
+    "z": -349.3
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -123.65,
+    "y": 1.23,
+    "z": -405.26
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -118.18,
+    "y": 1.04,
+    "z": -441.92
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_gate1_hide",
+   "position": {
+    "x": -219.58,
+    "y": 5.1,
+    "z": -379.92
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_in_locked ",
+   "position": {
+    "x": -133.48,
+    "y": 1.0,
+    "z": -335.65
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "q_dark_visit",
+   "position": {
+    "x": -190.3,
+    "y": -3.99,
+    "z": -329.66
+   },
+   "map": {
+    "normalizedName": "the-lab"
+   }
+  },
+  {
+   "id": "Control_room",
+   "position": {
+    "x": -170.76,
+    "y": 5.11,
+    "z": -283.12
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Dome",
+   "position": {
+    "x": -172.44,
+    "y": 1.12,
+    "z": -370.93
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Halloween_closed_places",
+   "position": {
+    "x": -117.96,
+    "y": 0.79,
+    "z": -442.71
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Halloween_lab_section1",
+   "position": {
+    "x": -109.57,
+    "y": 1.26,
+    "z": -429.5
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Halloween_lab_section2",
+   "position": {
+    "x": -104.8,
+    "y": 1.26,
+    "z": -434.05
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Halloween_zone_for_antivirus(lab)",
+   "position": {
+    "x": -192.2,
+    "y": -6.48,
+    "z": -277.6
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Mark_transits_labs",
+   "position": {
+    "x": -169.29,
+    "y": 1.35,
+    "z": -422.06
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Server_room",
+   "position": {
+    "x": -127.06,
+    "y": 5.22,
+    "z": -309.28
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Story_blue_fire_3_place",
+   "position": {
+    "x": -122.65,
+    "y": 2.35,
+    "z": -329.17
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Story_blue_fire_3_place",
+   "position": {
+    "x": -121.38,
+    "y": 2.48,
+    "z": -289.05
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Tour_10_boiler_visit",
+   "position": {
+    "x": -131.53,
+    "y": -3.4,
+    "z": -263.1
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Tour_10_laboratory_visit",
+   "position": {
+    "x": -181.6,
+    "y": 5.41,
+    "z": -338.66
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Tour_10_office_visit",
+   "position": {
+    "x": -170.31,
+    "y": 6.02,
+    "z": -343.08
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Tour_10_server_visit",
+   "position": {
+    "x": -127.18,
+    "y": 4.61,
+    "z": -305.22
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "Transits_streets",
+   "position": {
+    "x": -169.96,
+    "y": 0.91,
+    "z": -419.24
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "bf_3_place",
+   "position": {
+    "x": -162.32,
+    "y": 5.1,
+    "z": -347.92
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "exit777",
+   "position": {
+    "x": -233.81,
+    "y": 5.09,
+    "z": -457.35
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "exit777",
+   "position": {
+    "x": -123.7,
+    "y": -3.73,
+    "z": -259.12
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "infected_bots_visit_place",
+   "position": {
+    "x": -270.0,
+    "y": 0.77,
+    "z": -341.32
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "infected_bots_visit_place",
+   "position": {
+    "x": -221.68,
+    "y": -4.36,
+    "z": -289.0
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "infected_bots_visit_place",
+   "position": {
+    "x": -176.59,
+    "y": 0.68,
+    "z": -331.78
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "infected_bots_visit_place",
+   "position": {
+    "x": -116.26,
+    "y": 0.99,
+    "z": -379.79
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "infected_labs_visit_place",
+   "position": {
+    "x": -185.07,
+    "y": -0.42,
+    "z": -326.5
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "meh_56_wifi_area_mark_1",
+   "position": {
+    "x": -129.05,
+    "y": 1.6,
+    "z": -358.51
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "peace_027_area",
+   "position": {
+    "x": -131.95,
+    "y": 5.41,
+    "z": -336.87
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_admin_hide",
+   "position": {
+    "x": -133.23,
+    "y": 0.98,
+    "z": -338.63
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_camera_hide",
+   "position": {
+    "x": -263.95,
+    "y": 5.1,
+    "z": -323.12
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -264.05,
+    "y": 5.1,
+    "z": -318.46
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -249.51,
+    "y": 5.11,
+    "z": -378.56
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -213.78,
+    "y": 5.3,
+    "z": -378.69
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -137.2,
+    "y": 5.1,
+    "z": -349.3
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -123.65,
+    "y": 1.23,
+    "z": -405.26
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_code1",
+   "position": {
+    "x": -118.18,
+    "y": 1.04,
+    "z": -441.92
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_gate1_hide",
+   "position": {
+    "x": -219.58,
+    "y": 5.1,
+    "z": -379.92
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_in_locked ",
+   "position": {
+    "x": -133.48,
+    "y": 1.0,
+    "z": -335.65
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "q_dark_visit",
+   "position": {
+    "x": -190.3,
+    "y": -3.99,
+    "z": -329.66
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "quest_zone_keeper7_saferoom",
+   "position": {
+    "x": -182.87,
+    "y": 1.29,
+    "z": -312.88
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "quest_zone_keeper7_test",
+   "position": {
+    "x": -131.54,
+    "y": 1.0,
+    "z": -357.84
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "story_descryption_card_02_office",
+   "position": {
+    "x": -265.22,
+    "y": 5.69,
+    "z": -374.45
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "unk_5_area",
+   "position": {
+    "x": -262.42,
+    "y": 5.34,
+    "z": -370.42
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "unk_5_area",
+   "position": {
+    "x": -199.76,
+    "y": 5.32,
+    "z": -410.56
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "unk_5_area",
+   "position": {
+    "x": -157.66,
+    "y": 5.31,
+    "z": -400.11
+   },
+   "map": {
+    "normalizedName": "infected-lab"
+   }
+  },
+  {
+   "id": "chapter_labyrinth_commander_corpse_visit",
+   "position": {
+    "x": 16.94,
+    "y": 0.04,
+    "z": 4.69
+   },
+   "map": {
+    "normalizedName": "the-labyrinth"
+   }
+  },
+  {
+   "id": "chapter_labyrinth_provisor_room_visit",
+   "position": {
+    "x": 8.92,
+    "y": 0.63,
+    "z": 3.66
+   },
+   "map": {
+    "normalizedName": "the-labyrinth"
+   }
+  },
+  {
+   "id": "chapter_labyrinth_workshop_visit",
+   "position": {
+    "x": -7.8,
+    "y": 1.47,
+    "z": 28.56
+   },
+   "map": {
+    "normalizedName": "the-labyrinth"
+   }
+  },
+  {
+   "id": "5.Didn't_Escape_lighthouse",
+   "position": {
+    "x": 326.53,
+    "y": 6.25,
+    "z": 485.76
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "Camp_prapor",
+   "position": {
+    "x": -64.02,
+    "y": 41.87,
+    "z": 456.1
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "Halloween_zone_for_antivirus(lighthouse)",
+   "position": {
+    "x": -257.8,
+    "y": -14.3,
+    "z": -321.98
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "Lighthouse_find_signal_visit_place",
+   "position": {
+    "x": -113.57,
+    "y": 5.85,
+    "z": -754.24
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "Marafon_kill_village_lighthouse",
+   "position": {
+    "x": -169.74,
+    "y": 11.14,
+    "z": -281.35
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "Mark_transits_lighthouse",
+   "position": {
+    "x": -338.35,
+    "y": 17.54,
+    "z": -165.53
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "batya_0_visit",
+   "position": {
+    "x": -59.09,
+    "y": 40.29,
+    "z": 457.15
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "batya_8_visit",
+   "position": {
+    "x": -64.79,
+    "y": 40.45,
+    "z": 452.41
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "batya_9_visit",
+   "position": {
+    "x": -60.2,
+    "y": 40.5,
+    "z": 455.56
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "em_quest5_1",
+   "position": {
+    "x": 133.03,
+    "y": 3.32,
+    "z": -187.18
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "em_quest5_1",
+   "position": {
+    "x": 139.78,
+    "y": 3.44,
+    "z": -130.81
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "em_quest5_2",
+   "position": {
+    "x": 86.14,
+    "y": 1.49,
+    "z": 459.68
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "kill_in_forest_lighthouse",
+   "position": {
+    "x": -331.57,
+    "y": 8.06,
+    "z": -588.11
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "kill_in_forest_lighthouse",
+   "position": {
+    "x": -197.87,
+    "y": 8.06,
+    "z": -366.81
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "kill_in_forest_lighthouse",
+   "position": {
+    "x": -100.17,
+    "y": 8.06,
+    "z": 339.09
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "kill_in_forest_lighthouse",
+   "position": {
+    "x": 79.83,
+    "y": 8.06,
+    "z": 68.69
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "kill_in_forest_lighthouse",
+   "position": {
+    "x": 133.73,
+    "y": 8.06,
+    "z": -681.11
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "light_fog1",
+   "position": {
+    "x": -66.53,
+    "y": 5.99,
+    "z": -689.24
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "light_fog2",
+   "position": {
+    "x": 12.86,
+    "y": 5.95,
+    "z": -457.8
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "light_fog_view1",
+   "position": {
+    "x": -179.34,
+    "y": 18.46,
+    "z": -681.81
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "light_fog_view1",
+   "position": {
+    "x": -85.44,
+    "y": 18.68,
+    "z": -738.51
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "light_fog_view1",
+   "position": {
+    "x": 36.4,
+    "y": 18.68,
+    "z": -606.51
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "light_prap1",
+   "position": {
+    "x": -56.25,
+    "y": 39.99,
+    "z": 461.31
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_btr_stop_01",
+   "position": {
+    "x": -189.43,
+    "y": 14.33,
+    "z": -238.51
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_btr_stop_02",
+   "position": {
+    "x": 9.03,
+    "y": 9.42,
+    "z": 137.76
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_btr_stop_03",
+   "position": {
+    "x": -161.66,
+    "y": 8.75,
+    "z": -737.24
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_eol_alpinist_leave_item_knife",
+   "position": {
+    "x": -172.88,
+    "y": 32.19,
+    "z": -63.31
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_flare_house",
+   "position": {
+    "x": -355.47,
+    "y": 20.04,
+    "z": -530.01
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_leaveitem_platform_02",
+   "position": {
+    "x": 12.51,
+    "y": 12.8,
+    "z": -895.51
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_leaveitem_platform_03",
+   "position": {
+    "x": 10.99,
+    "y": 13.13,
+    "z": -853.62
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_leaveitem_transit_woods",
+   "position": {
+    "x": 99.02,
+    "y": 5.51,
+    "z": -931.68
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_ms_cache_01",
+   "position": {
+    "x": -303.83,
+    "y": 8.55,
+    "z": -216.94
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_ms_cache_01",
+   "position": {
+    "x": -158.72,
+    "y": 1.59,
+    "z": -378.42
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_ms_cache_01",
+   "position": {
+    "x": -37.78,
+    "y": 1.39,
+    "z": -384.84
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_ms_cache_02",
+   "position": {
+    "x": -430.67,
+    "y": 26.25,
+    "z": -326.38
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_ms_cache_02",
+   "position": {
+    "x": -414.75,
+    "y": 22.71,
+    "z": -276.74
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "lighthouse_ms_cache_03",
+   "position": {
+    "x": 182.36,
+    "y": 1.12,
+    "z": -486.72
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_42_radio_area_mark_1",
+   "position": {
+    "x": -94.62,
+    "y": 1.94,
+    "z": -550.69
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_42_radio_area_mark_2",
+   "position": {
+    "x": -116.49,
+    "y": 40.36,
+    "z": 88.87
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_42_radio_area_mark_3",
+   "position": {
+    "x": 71.11,
+    "y": 10.16,
+    "z": 392.52
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_42_radio_area_mark_4",
+   "position": {
+    "x": 127.57,
+    "y": 6.99,
+    "z": 293.0
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_44_eastLight_kill",
+   "position": {
+    "x": -29.57,
+    "y": 23.34,
+    "z": 112.69
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_48_transponder_area_check_1",
+   "position": {
+    "x": 119.3,
+    "y": 2.15,
+    "z": 520.76
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_50_visit_area_check_1",
+   "position": {
+    "x": 442.23,
+    "y": 24.11,
+    "z": 460.69
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_53_wificamera_area_mark_1",
+   "position": {
+    "x": -12.22,
+    "y": 7.32,
+    "z": -306.14
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_53_wificamera_area_mark_2",
+   "position": {
+    "x": -195.28,
+    "y": 6.15,
+    "z": -431.19
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_53_wificamera_area_mark_3",
+   "position": {
+    "x": 83.14,
+    "y": 6.15,
+    "z": -557.8
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "meh_53_wificamera_area_mark_4",
+   "position": {
+    "x": -77.33,
+    "y": 12.01,
+    "z": -790.08
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "new_year_2024_market_lighthouse",
+   "position": {
+    "x": -43.25,
+    "y": 8.06,
+    "z": -268.06
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "ny25_quest_10_fireworks",
+   "position": {
+    "x": 114.76,
+    "y": 6.75,
+    "z": 267.61
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "place_flyers4",
+   "position": {
+    "x": -114.65,
+    "y": 0.55,
+    "z": -549.17
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "place_flyers4",
+   "position": {
+    "x": -94.51,
+    "y": 0.66,
+    "z": -555.32
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "q_ny_find_christmas_tree_light",
+   "position": {
+    "x": 114.32,
+    "y": 2.81,
+    "z": 268.11
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "q_ny_hide_christmas_tree_light",
+   "position": {
+    "x": 114.64,
+    "y": 2.81,
+    "z": 268.11
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "q_ny_kill_christmas_guys_light",
+   "position": {
+    "x": 114.76,
+    "y": 5.15,
+    "z": 267.61
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_br_secure_road",
+   "position": {
+    "x": 19.03,
+    "y": 7.84,
+    "z": 103.99
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_ags_exploration4",
+   "position": {
+    "x": 43.69,
+    "y": 10.95,
+    "z": -448.55
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_ags_exploration7",
+   "position": {
+    "x": -64.89,
+    "y": 15.07,
+    "z": -729.61
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_exploration1",
+   "position": {
+    "x": 53.23,
+    "y": 15.39,
+    "z": -623.56
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_exploration2",
+   "position": {
+    "x": -97.74,
+    "y": 15.39,
+    "z": -753.81
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_exploration3",
+   "position": {
+    "x": -196.65,
+    "y": 15.39,
+    "z": -666.81
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_utes_exploration10",
+   "position": {
+    "x": -186.75,
+    "y": 15.34,
+    "z": -643.47
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_utes_exploration11",
+   "position": {
+    "x": -68.98,
+    "y": 15.42,
+    "z": -752.94
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_utes_exploration5",
+   "position": {
+    "x": -7.94,
+    "y": 8.6,
+    "z": -449.97
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_utes_exploration6",
+   "position": {
+    "x": 29.76,
+    "y": 15.28,
+    "z": -591.35
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_utes_exploration8",
+   "position": {
+    "x": -130.33,
+    "y": 15.34,
+    "z": -730.51
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_extension_prapor1_utes_exploration9",
+   "position": {
+    "x": 37.65,
+    "y": 15.28,
+    "z": -652.77
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_find_light_merchant",
+   "position": {
+    "x": 423.33,
+    "y": 22.64,
+    "z": 476.89
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_mark_vech5",
+   "position": {
+    "x": 187.4,
+    "y": 1.28,
+    "z": -709.75
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "qlight_mark_vech6",
+   "position": {
+    "x": 8.42,
+    "y": 7.42,
+    "z": 173.83
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "quest_terminal_cottage",
+   "position": {
+    "x": -110.87,
+    "y": 21.97,
+    "z": -14.31
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "quest_zone_place_c22_harley_1",
+   "position": {
+    "x": -140.8,
+    "y": 40.31,
+    "z": 107.97
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "quest_zone_place_c22_harley_2",
+   "position": {
+    "x": -116.55,
+    "y": 18.58,
+    "z": -19.45
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "taah_1_visit",
+   "position": {
+    "x": -301.91,
+    "y": 1.49,
+    "z": -317.96
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "taah_7_1_visit",
+   "position": {
+    "x": -77.85,
+    "y": 23.36,
+    "z": -67.01
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "taah_7_2_visit",
+   "position": {
+    "x": -77.85,
+    "y": 23.36,
+    "z": -69.63
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "taah_7_3_visit",
+   "position": {
+    "x": -77.9,
+    "y": 23.36,
+    "z": -64.59
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "unk_6_visit",
+   "position": {
+    "x": -254.93,
+    "y": 16.28,
+    "z": -164.03
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "untar_control_btr11_lighthouse_convoy",
+   "position": {
+    "x": -206.59,
+    "y": 2.98,
+    "z": -315.44
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam1",
+   "position": {
+    "x": 34.14,
+    "y": 4.59,
+    "z": -582.21
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam1",
+   "position": {
+    "x": 35.26,
+    "y": 5.26,
+    "z": -558.83
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam1",
+   "position": {
+    "x": 38.2,
+    "y": 5.33,
+    "z": -669.5
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam2",
+   "position": {
+    "x": -144.7,
+    "y": 5.0,
+    "z": -757.63
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam2",
+   "position": {
+    "x": -135.01,
+    "y": 5.42,
+    "z": -737.08
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam2",
+   "position": {
+    "x": -60.63,
+    "y": 5.08,
+    "z": -748.21
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam3",
+   "position": {
+    "x": -186.68,
+    "y": 5.31,
+    "z": -705.66
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam3",
+   "position": {
+    "x": -184.64,
+    "y": 4.87,
+    "z": -615.55
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam3",
+   "position": {
+    "x": -180.41,
+    "y": 5.19,
+    "z": -630.78
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "w_race_cam3",
+   "position": {
+    "x": -176.64,
+    "y": 5.41,
+    "z": -717.59
+   },
+   "map": {
+    "normalizedName": "lighthouse"
+   }
+  },
+  {
+   "id": "Event_terminal_zone",
+   "position": {
+    "x": -14.13,
+    "y": 33.88,
+    "z": 176.73
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "Event_terminal_zone_flare",
+   "position": {
+    "x": -8.36,
+    "y": 34.0,
+    "z": 181.86
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "Mark_transits_rezerve",
+   "position": {
+    "x": 240.2,
+    "y": -6.04,
+    "z": -125.29
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "baraholshik_fuel_area_1",
+   "position": {
+    "x": -9.37,
+    "y": -4.53,
+    "z": 83.25
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "baraholshik_fuel_area_4",
+   "position": {
+    "x": 178.68,
+    "y": -3.17,
+    "z": -123.65
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "batya_0_visit",
+   "position": {
+    "x": -7.67,
+    "y": 32.8,
+    "z": 173.3
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "batya_8_visit",
+   "position": {
+    "x": -114.99,
+    "y": -13.62,
+    "z": 30.82
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "batya_9_visit",
+   "position": {
+    "x": -155.46,
+    "y": -8.38,
+    "z": 72.44
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "batya_9_visit",
+   "position": {
+    "x": -122.53,
+    "y": -13.07,
+    "z": 28.0
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "batya_9_visit",
+   "position": {
+    "x": 191.7,
+    "y": -5.59,
+    "z": -225.99
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "eger_barracks_area_1",
+   "position": {
+    "x": -102.87,
+    "y": 0.79,
+    "z": 92.47
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "eger_barracks_area_2",
+   "position": {
+    "x": -164.06,
+    "y": 0.79,
+    "z": 54.13
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "event_labyrinth_04_ragman_place_02",
+   "position": {
+    "x": 15.9,
+    "y": 1.28,
+    "z": -7.39
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "flaer_transit_to_rezerve",
+   "position": {
+    "x": 204.29,
+    "y": -7.02,
+    "z": -196.75
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "fuel4",
+   "position": {
+    "x": -334.93,
+    "y": -101.46,
+    "z": -163.46
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "new_year_2024_market_reservee",
+   "position": {
+    "x": -103.74,
+    "y": -5.59,
+    "z": 16.36
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "ny25_quest_10_fireworks",
+   "position": {
+    "x": 166.9,
+    "y": -4.41,
+    "z": 0.85
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "ny25_quest_1_rezerve",
+   "position": {
+    "x": 189.82,
+    "y": -5.92,
+    "z": -207.58
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "place_flaers2",
+   "position": {
+    "x": 111.08,
+    "y": -4.54,
+    "z": -143.3
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "q_ny_find_christmas_tree_rez",
+   "position": {
+    "x": 166.9,
+    "y": -7.04,
+    "z": 0.85
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "q_ny_hide_christmas_tree_rez",
+   "position": {
+    "x": 166.9,
+    "y": -7.04,
+    "z": 0.85
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "q_ny_kill_christmas_guys_rez",
+   "position": {
+    "x": 166.9,
+    "y": -5.59,
+    "z": 0.85
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "quest_zone_keeper3_hide",
+   "position": {
+    "x": -114.66,
+    "y": -13.61,
+    "z": 23.71
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "rezerve_customs_eol_transit_visit",
+   "position": {
+    "x": -196.7,
+    "y": -2.99,
+    "z": -117.8
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "rezerve_eol_alpinist_leave_item_knife",
+   "position": {
+    "x": -2.3,
+    "y": 19.15,
+    "z": 199.6
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "rezerve_eol_transit_woods_visit",
+   "position": {
+    "x": 214.5,
+    "y": -5.6,
+    "z": -202.5
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "rezerve_eol_vohr_barracks_1_visit",
+   "position": {
+    "x": 158.05,
+    "y": -5.46,
+    "z": -235.64
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "rezerve_eol_vohr_barracks_2_visit",
+   "position": {
+    "x": 190.35,
+    "y": -5.46,
+    "z": -216.64
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "rezerve_unlock_lightkeeper_leave_mark_room",
+   "position": {
+    "x": -154.55,
+    "y": -7.89,
+    "z": 73.31
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "rezerve_unlock_lightkeeper_leave_mark_room",
+   "position": {
+    "x": -122.57,
+    "y": -13.86,
+    "z": 28.28
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "rezerve_unlock_lightkeeper_leave_mark_room",
+   "position": {
+    "x": 191.37,
+    "y": -5.52,
+    "z": -226.19
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "taah_0_1_visit",
+   "position": {
+    "x": -154.65,
+    "y": -8.07,
+    "z": 72.86
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "taah_0_1_visit",
+   "position": {
+    "x": -122.54,
+    "y": -13.41,
+    "z": 28.11
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "taah_0_1_visit",
+   "position": {
+    "x": 191.48,
+    "y": -5.32,
+    "z": -226.06
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_stryker_area_check_3",
+   "position": {
+    "x": 42.03,
+    "y": 0.28,
+    "z": -195.24
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_stryker_area_check_4",
+   "position": {
+    "x": -107.22,
+    "y": -5.69,
+    "z": -67.34
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_stryker_area_mark_3",
+   "position": {
+    "x": 42.12,
+    "y": 0.87,
+    "z": -195.24
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_stryker_area_mark_4",
+   "position": {
+    "x": -107.13,
+    "y": -5.1,
+    "z": -67.36
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_t90_area_check_1",
+   "position": {
+    "x": -160.62,
+    "y": -4.32,
+    "z": -117.59
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_check_10",
+   "position": {
+    "x": -246.98,
+    "y": -3.16,
+    "z": -2.98
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_check_5",
+   "position": {
+    "x": 211.0,
+    "y": -4.94,
+    "z": -86.31
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_check_6",
+   "position": {
+    "x": 228.96,
+    "y": -3.66,
+    "z": -55.45
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_check_7",
+   "position": {
+    "x": 184.63,
+    "y": -3.66,
+    "z": 21.22
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_check_8",
+   "position": {
+    "x": 144.17,
+    "y": -8.65,
+    "z": 34.87
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_check_9",
+   "position": {
+    "x": -264.64,
+    "y": -8.65,
+    "z": -71.42
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_mark_10",
+   "position": {
+    "x": -249.57,
+    "y": -3.65,
+    "z": -3.37
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_mark_5",
+   "position": {
+    "x": 211.15,
+    "y": -4.35,
+    "z": -86.22
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_mark_6",
+   "position": {
+    "x": 228.91,
+    "y": -2.93,
+    "z": -55.49
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_mark_7",
+   "position": {
+    "x": 183.75,
+    "y": -2.93,
+    "z": 22.04
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_mark_8",
+   "position": {
+    "x": 144.15,
+    "y": -8.67,
+    "z": 34.93
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tadeush_tunguska_area_mark_9",
+   "position": {
+    "x": -267.73,
+    "y": -9.15,
+    "z": -69.5
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tar_event_1_1_exp1",
+   "position": {
+    "x": -107.35,
+    "y": -13.03,
+    "z": 21.47
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tar_event_1_1_exp2",
+   "position": {
+    "x": -6.53,
+    "y": 23.56,
+    "z": 174.07
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tar_event_1_1_exp3",
+   "position": {
+    "x": -51.32,
+    "y": -5.48,
+    "z": -31.18
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "tar_event_1_1_exp4",
+   "position": {
+    "x": -67.09,
+    "y": 0.74,
+    "z": 6.84
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "untar_control_skier20_reserve_psp_lockers",
+   "position": {
+    "x": 85.44,
+    "y": -11.48,
+    "z": -118.74
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "untar_control_skier20_reserve_psv2_forklift",
+   "position": {
+    "x": 54.49,
+    "y": -10.9,
+    "z": -116.41
+   },
+   "map": {
+    "normalizedName": "reserve"
+   }
+  },
+  {
+   "id": "Mark_transits_sandbox",
+   "position": {
+    "x": 234.31,
+    "y": 17.37,
+    "z": 68.33
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "Mark_transits_sandbox",
+   "position": {
+    "x": 234.31,
+    "y": 17.37,
+    "z": 68.33
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "Prospect_mira",
+   "position": {
+    "x": 205.37,
+    "y": 17.31,
+    "z": 36.81
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "event_labyrinth_01_mech_place_01",
+   "position": {
+    "x": 89.19,
+    "y": 23.79,
+    "z": 224.86
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "event_labyrinth_02_mech_place_01",
+   "position": {
+    "x": 18.53,
+    "y": 23.79,
+    "z": 41.01
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "event_labyrinth_04_mech_place_01",
+   "position": {
+    "x": 79.5,
+    "y": 16.35,
+    "z": 99.31
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "event_labyrinth_04_mech_place_01",
+   "position": {
+    "x": 79.5,
+    "y": 16.35,
+    "z": 99.31
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "event_labyrinth_04_thepar",
+   "position": {
+    "x": 79.46,
+    "y": 16.23,
+    "z": 100.57
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "event_labyrinth_04_thepar",
+   "position": {
+    "x": 79.46,
+    "y": 16.23,
+    "z": 100.57
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "kord_breach_wifi_05",
+   "position": {
+    "x": 117.09,
+    "y": 23.01,
+    "z": 62.88
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "kord_breach_wifi_05",
+   "position": {
+    "x": 117.09,
+    "y": 23.01,
+    "z": 62.88
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "kord_breach_wifi_06",
+   "position": {
+    "x": 81.88,
+    "y": 15.58,
+    "z": 120.76
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "kord_breach_wifi_06",
+   "position": {
+    "x": 81.88,
+    "y": 15.58,
+    "z": 120.76
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_1",
+   "position": {
+    "x": -28.68,
+    "y": 24.95,
+    "z": -24.85
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_1",
+   "position": {
+    "x": -28.68,
+    "y": 24.95,
+    "z": -24.85
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_2",
+   "position": {
+    "x": -35.64,
+    "y": 28.8,
+    "z": 18.88
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_2",
+   "position": {
+    "x": -35.64,
+    "y": 28.8,
+    "z": 18.88
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_3",
+   "position": {
+    "x": -17.1,
+    "y": 30.57,
+    "z": 71.95
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_3",
+   "position": {
+    "x": -17.1,
+    "y": 30.57,
+    "z": 71.95
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_4",
+   "position": {
+    "x": -4.81,
+    "y": 30.54,
+    "z": 57.66
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_4",
+   "position": {
+    "x": -4.81,
+    "y": 30.54,
+    "z": 57.66
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "quest_terminal_kill_zone",
+   "position": {
+    "x": -7.34,
+    "y": 29.5,
+    "z": 20.52
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "quest_terminal_kill_zone",
+   "position": {
+    "x": -7.34,
+    "y": 29.5,
+    "z": 20.52
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "sandbox_kord_leave_item_office",
+   "position": {
+    "x": -36.68,
+    "y": 30.51,
+    "z": 64.96
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "sandbox_kord_leave_item_office",
+   "position": {
+    "x": -36.68,
+    "y": 30.51,
+    "z": 64.96
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "untar_control_ther19_sandbox_kitchen",
+   "position": {
+    "x": 157.93,
+    "y": 23.5,
+    "z": -93.4
+   },
+   "map": {
+    "normalizedName": "ground-zero"
+   }
+  },
+  {
+   "id": "untar_control_ther19_sandbox_kitchen",
+   "position": {
+    "x": 157.93,
+    "y": 23.5,
+    "z": -93.4
+   },
+   "map": {
+    "normalizedName": "ground-zero-21"
+   }
+  },
+  {
+   "id": "Mark_transits_sandbox",
+   "position": {
+    "x": 234.31,
+    "y": 17.37,
+    "z": 68.33
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Prospect_mira",
+   "position": {
+    "x": 205.37,
+    "y": 17.31,
+    "z": 36.81
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Sandbox_1_MedicalArea_exploration",
+   "position": {
+    "x": 156.2,
+    "y": 25.52,
+    "z": -83.59
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Sandbox_2_AGS_exploration",
+   "position": {
+    "x": 101.04,
+    "y": 34.16,
+    "z": 276.36
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Sandbox_2_Kord_exploration",
+   "position": {
+    "x": 56.6,
+    "y": 32.34,
+    "z": 130.6
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Sandbox_3_Vino_exploration",
+   "position": {
+    "x": 117.06,
+    "y": 24.23,
+    "z": 26.86
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Sandbox_5_DeadGroup_exploration",
+   "position": {
+    "x": -21.01,
+    "y": 24.23,
+    "z": -25.1
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Sandbox_5_Laborant_exploration",
+   "position": {
+    "x": -60.45,
+    "y": 25.62,
+    "z": 27.42
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Sandbox_5_Office_exploration",
+   "position": {
+    "x": -13.48,
+    "y": 31.01,
+    "z": 51.33
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Sandbox_mine_quest",
+   "position": {
+    "x": 59.46,
+    "y": 24.29,
+    "z": 172.85
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Transits_to_streets",
+   "position": {
+    "x": 227.45,
+    "y": 16.99,
+    "z": 66.5
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_1",
+   "position": {
+    "x": -28.68,
+    "y": 24.95,
+    "z": -24.85
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_2",
+   "position": {
+    "x": -35.64,
+    "y": 28.8,
+    "z": 18.88
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_3",
+   "position": {
+    "x": -17.1,
+    "y": 30.57,
+    "z": 71.95
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "quest_terminal_camera_4",
+   "position": {
+    "x": -4.81,
+    "y": 30.54,
+    "z": 57.66
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "quest_terminal_kill_zone",
+   "position": {
+    "x": -7.34,
+    "y": 29.5,
+    "z": 20.52
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "zone_computer",
+   "position": {
+    "x": 118.71,
+    "y": 24.51,
+    "z": 190.58
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "zone_nakatoimi",
+   "position": {
+    "x": 3.99,
+    "y": 24.27,
+    "z": 336.33
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "zone_six_chair",
+   "position": {
+    "x": 40.4,
+    "y": 31.68,
+    "z": 140.68
+   },
+   "map": {
+    "normalizedName": "ground-zero-tutorial"
+   }
+  },
+  {
+   "id": "Mark_transits_interchange",
+   "position": {
+    "x": 261.34,
+    "y": 23.29,
+    "z": 401.02
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "batya_2_visit",
+   "position": {
+    "x": -353.04,
+    "y": 24.72,
+    "z": -43.1
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "batya_4_visit",
+   "position": {
+    "x": 74.64,
+    "y": 32.09,
+    "z": -291.78
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "batya_8_visit",
+   "position": {
+    "x": -354.46,
+    "y": 24.42,
+    "z": -41.19
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "interchange_kord_container_14",
+   "position": {
+    "x": -59.06,
+    "y": 22.5,
+    "z": -290.57
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "interchange_kord_exit_burger",
+   "position": {
+    "x": -50.86,
+    "y": 37.59,
+    "z": -122.77
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "interchange_kord_save_room",
+   "position": {
+    "x": -51.46,
+    "y": 22.3,
+    "z": 46.12
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "interchange_secret_extraction_quest",
+   "position": {
+    "x": -138.53,
+    "y": 22.51,
+    "z": -175.11
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "new_year_2024_market_interchange",
+   "position": {
+    "x": 173.42,
+    "y": 21.37,
+    "z": -24.76
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "ny25_quest_10_fireworks",
+   "position": {
+    "x": 254.9,
+    "y": 21.37,
+    "z": -59.74
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "ny25_quest_1_interchange",
+   "position": {
+    "x": 479.41,
+    "y": 28.28,
+    "z": 80.81
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "place_merch_022_4",
+   "position": {
+    "x": 103.49,
+    "y": 33.15,
+    "z": -54.56
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "place_merch_022_5",
+   "position": {
+    "x": 109.16,
+    "y": 33.15,
+    "z": -54.56
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "place_merch_022_6",
+   "position": {
+    "x": -189.3,
+    "y": 33.15,
+    "z": -54.56
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "place_merch_022_7",
+   "position": {
+    "x": 92.27,
+    "y": 33.15,
+    "z": -265.76
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "place_skier_12_1",
+   "position": {
+    "x": -27.23,
+    "y": 28.1,
+    "z": 2.4
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "q_ny_find_christmas_tree_int",
+   "position": {
+    "x": 255.85,
+    "y": 21.37,
+    "z": -59.01
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "q_ny_hide_christmas_tree_int",
+   "position": {
+    "x": 255.85,
+    "y": 21.37,
+    "z": -59.01
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "q_ny_kill_christmas_guys_int",
+   "position": {
+    "x": 255.23,
+    "y": 21.37,
+    "z": -58.97
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "quest_zone_flyer_ticket",
+   "position": {
+    "x": 187.72,
+    "y": 17.83,
+    "z": -47.24
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "quest_zone_keeper6_kiba_kill",
+   "position": {
+    "x": -9.44,
+    "y": 30.6,
+    "z": -33.71
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "shorl_exit_safe_room_opt",
+   "position": {
+    "x": -51.68,
+    "y": 23.01,
+    "z": 47.91
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "shorl_exit_scav_opt",
+   "position": {
+    "x": -97.48,
+    "y": 11.41,
+    "z": -69.09
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "shorl_exit_secret_opt",
+   "position": {
+    "x": -138.53,
+    "y": 20.68,
+    "z": -176.38
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "shorl_exit_sniper_opt",
+   "position": {
+    "x": 526.21,
+    "y": 26.99,
+    "z": 83.68
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "taah_10_1_visit",
+   "position": {
+    "x": -207.01,
+    "y": 18.81,
+    "z": -356.19
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "taah_10_2_place",
+   "position": {
+    "x": -204.76,
+    "y": 18.55,
+    "z": -363.27
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "taah_10_3_visit",
+   "position": {
+    "x": -210.21,
+    "y": 18.55,
+    "z": -364.09
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "taah_10_4_place",
+   "position": {
+    "x": -206.21,
+    "y": 18.55,
+    "z": -364.51
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "taah_11_1_LOOT",
+   "position": {
+    "x": -206.21,
+    "y": 18.55,
+    "z": -364.51
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "taah_13_2_visit",
+   "position": {
+    "x": -205.08,
+    "y": 18.55,
+    "z": -364.14
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "untar_control_btr11_interchange_convoy",
+   "position": {
+    "x": 350.81,
+    "y": 24.3,
+    "z": 348.24
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "untar_control_pk03_interchange_camp",
+   "position": {
+    "x": -138.56,
+    "y": 22.8,
+    "z": 244.9
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "untar_control_pk03_interchange_ural",
+   "position": {
+    "x": 289.8,
+    "y": 22.5,
+    "z": 413.6
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "untar_control_pk08_interchange_ultra",
+   "position": {
+    "x": 25.76,
+    "y": 28.2,
+    "z": -101.7
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "untar_control_ther19_interchange_kitchen",
+   "position": {
+    "x": 275.0,
+    "y": 22.6,
+    "z": 32.25
+   },
+   "map": {
+    "normalizedName": "interchange"
+   }
+  },
+  {
+   "id": "after_open_door_1",
+   "position": {
+    "x": 65.61,
+    "y": -58.27,
+    "z": -132.12
+   },
+   "map": {
+    "normalizedName": "terminal"
+   }
+  },
+  {
+   "id": "after_open_door_2",
+   "position": {
+    "x": 121.43,
+    "y": -58.62,
+    "z": 15.38
+   },
+   "map": {
+    "normalizedName": "terminal"
+   }
+  },
+  {
+   "id": "before_open_door_1",
+   "position": {
+    "x": 62.79,
+    "y": -60.05,
+    "z": -163.36
+   },
+   "map": {
+    "normalizedName": "terminal"
+   }
+  },
+  {
+   "id": "before_open_door_2",
+   "position": {
+    "x": 120.02,
+    "y": -58.43,
+    "z": 5.58
+   },
+   "map": {
+    "normalizedName": "terminal"
+   }
+  },
+  {
+   "id": "before_open_door_3",
+   "position": {
+    "x": -250.19,
+    "y": -58.39,
+    "z": 338.62
+   },
+   "map": {
+    "normalizedName": "terminal"
+   }
+  },
+  {
+   "id": "exit_zone",
+   "position": {
+    "x": -298.9,
+    "y": -59.24,
+    "z": 72.43
+   },
+   "map": {
+    "normalizedName": "terminal"
+   }
+  },
+  {
+   "id": "find_pump_station",
+   "position": {
+    "x": 181.5,
+    "y": -59.3,
+    "z": 258.06
+   },
+   "map": {
+    "normalizedName": "terminal"
+   }
+  },
+  {
+   "id": "start_terminal",
+   "position": {
+    "x": 130.05,
+    "y": -60.1,
+    "z": -417.19
+   },
+   "map": {
+    "normalizedName": "terminal"
+   }
+  },
+  {
+   "id": "terminal_armory",
+   "position": {
+    "x": 189.13,
+    "y": -59.08,
+    "z": -244.1
+   },
+   "map": {
+    "normalizedName": "terminal"
+   }
+  },
+  {
+   "id": "Halloween_zone_for_antivirus(woods)",
+   "position": {
+    "x": -234.81,
+    "y": 6.8,
+    "z": -673.72
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "Mark_transits_woods",
+   "position": {
+    "x": -131.48,
+    "y": 0.22,
+    "z": 418.26
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "NosQuests_5_Flaer_off",
+   "position": {
+    "x": -529.6,
+    "y": 18.2,
+    "z": -185.1
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "RSHG_event_04_jaeger_r_point",
+   "position": {
+    "x": 174.8,
+    "y": 23.6,
+    "z": -728.1
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "achiv_plane",
+   "position": {
+    "x": -252.8,
+    "y": 14.1,
+    "z": -30.2
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "batya_0_visit",
+   "position": {
+    "x": 262.39,
+    "y": 30.76,
+    "z": -433.99
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "batya_3_visit",
+   "position": {
+    "x": -440.0,
+    "y": 16.72,
+    "z": -35.36
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "batya_4_visit",
+   "position": {
+    "x": 37.35,
+    "y": 37.54,
+    "z": -326.48
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "batya_9_visit",
+   "position": {
+    "x": -128.64,
+    "y": 11.28,
+    "z": -686.14
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "cell_tower",
+   "position": {
+    "x": 226.97,
+    "y": 25.08,
+    "z": -712.33
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "customs_unlock_lightkeeper_leave_item_shack",
+   "position": {
+    "x": -25.8,
+    "y": -3.67,
+    "z": 45.39
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "em_quest4_1",
+   "position": {
+    "x": -546.26,
+    "y": 18.72,
+    "z": -203.57
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "em_quest4_2",
+   "position": {
+    "x": -60.39,
+    "y": 10.82,
+    "z": -650.2
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "event_mchs_expl_ice",
+   "position": {
+    "x": -186.5,
+    "y": 5.1,
+    "z": 233.6
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "fix_tower",
+   "position": {
+    "x": 226.97,
+    "y": 25.08,
+    "z": -712.33
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "kill_in_forest_woods",
+   "position": {
+    "x": -636.1,
+    "y": 13.6,
+    "z": 260.4
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "kill_in_forest_woods",
+   "position": {
+    "x": -578.0,
+    "y": 13.6,
+    "z": -9.0
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "kill_in_forest_woods",
+   "position": {
+    "x": -388.5,
+    "y": 13.6,
+    "z": 342.0
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "kill_in_forest_woods",
+   "position": {
+    "x": -267.2,
+    "y": 13.6,
+    "z": -57.7
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "kill_in_forest_woods",
+   "position": {
+    "x": -262.9,
+    "y": 13.6,
+    "z": -485.0
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "kill_in_forest_woods",
+   "position": {
+    "x": -115.6,
+    "y": 13.6,
+    "z": 178.1
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "kill_in_forest_woods",
+   "position": {
+    "x": 49.0,
+    "y": 13.6,
+    "z": -372.5
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "kill_in_forest_woods",
+   "position": {
+    "x": 410.0,
+    "y": 13.6,
+    "z": -329.0
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "meh_45_radio_area_mark_1",
+   "position": {
+    "x": 222.16,
+    "y": 21.38,
+    "z": -706.6
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "meh_45_radio_area_mark_2",
+   "position": {
+    "x": -156.09,
+    "y": 52.27,
+    "z": -273.32
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "meh_45_radio_area_mark_3",
+   "position": {
+    "x": -157.6,
+    "y": 47.17,
+    "z": -233.2
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "meh_45_radio_area_mark_4",
+   "position": {
+    "x": 446.34,
+    "y": -13.14,
+    "z": 69.18
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "new_year_2024_market_woods",
+   "position": {
+    "x": 21.23,
+    "y": -1.22,
+    "z": 16.78
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_10_fireworks",
+   "position": {
+    "x": -20.1,
+    "y": -13.07,
+    "z": 163.82
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_1_woods",
+   "position": {
+    "x": 410.38,
+    "y": -12.67,
+    "z": 238.96
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_5_woods_houseinvillage",
+   "position": {
+    "x": -509.66,
+    "y": 18.22,
+    "z": -390.03
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_5_woods_houseinvillage",
+   "position": {
+    "x": -460.65,
+    "y": 18.22,
+    "z": -363.82
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_5_woods_houseinvillage",
+   "position": {
+    "x": -453.98,
+    "y": 18.22,
+    "z": -394.22
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_5_woods_mes",
+   "position": {
+    "x": -179.47,
+    "y": -0.46,
+    "z": 259.25
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_5_woods_oldhouse",
+   "position": {
+    "x": -541.9,
+    "y": 17.04,
+    "z": -205.63
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_5_woods_oldhouse",
+   "position": {
+    "x": -509.85,
+    "y": 16.89,
+    "z": -176.53
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_5_woods_zb016",
+   "position": {
+    "x": -388.31,
+    "y": 4.32,
+    "z": 18.98
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_6_woods_houseinvillage",
+   "position": {
+    "x": -508.29,
+    "y": 18.22,
+    "z": -386.81
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_6_woods_houseinvillage",
+   "position": {
+    "x": -462.47,
+    "y": 18.22,
+    "z": -359.51
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_6_woods_houseinvillage",
+   "position": {
+    "x": -456.68,
+    "y": 16.71,
+    "z": -397.13
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_6_woods_oldhouse",
+   "position": {
+    "x": -507.7,
+    "y": 16.92,
+    "z": -174.09
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_6_woods_zb016",
+   "position": {
+    "x": -390.54,
+    "y": 4.32,
+    "z": 22.02
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "ny25_quest_7_woods_depo",
+   "position": {
+    "x": -662.3,
+    "y": -15.9,
+    "z": 155.0
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "prapor_27_2",
+   "position": {
+    "x": -198.8,
+    "y": 5.1,
+    "z": 222.0
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "q_ny_find_christmas_tree_wood",
+   "position": {
+    "x": -21.39,
+    "y": -15.74,
+    "z": 163.24
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "q_ny_hide_christmas_tree_wood",
+   "position": {
+    "x": -22.0,
+    "y": -15.74,
+    "z": 163.05
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "q_ny_kill_christmas_guys_wood",
+   "position": {
+    "x": -21.89,
+    "y": -14.29,
+    "z": 162.97
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "quest_terminal_ zone_1",
+   "position": {
+    "x": -234.89,
+    "y": 68.44,
+    "z": -229.17
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "quest_terminal_ zone_2",
+   "position": {
+    "x": -202.24,
+    "y": 31.27,
+    "z": -210.77
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "quest_terminal_ zone_3",
+   "position": {
+    "x": -174.29,
+    "y": 50.75,
+    "z": -232.56
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "quest_zone_keeper5",
+   "position": {
+    "x": -185.0,
+    "y": 45.7,
+    "z": -292.7
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "taah_6_4_visit",
+   "position": {
+    "x": -131.75,
+    "y": 11.7,
+    "z": -686.19
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "untar_control_ther17_woods_ambulance_glovebox",
+   "position": {
+    "x": -190.28,
+    "y": -1.87,
+    "z": 245.17
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "untar_control_ther19_woods_kitchen",
+   "position": {
+    "x": -184.59,
+    "y": -0.08,
+    "z": 261.43
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "wood_place_event_ice",
+   "position": {
+    "x": -202.2,
+    "y": -0.78,
+    "z": 234.18
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": "woods_kord_leave_item_village",
+   "position": {
+    "x": -132.12,
+    "y": 11.56,
+    "z": -685.62
+   },
+   "map": {
+    "normalizedName": "woods"
+   }
+  },
+  {
+   "id": " em_quest4_3",
+   "position": {
+    "x": -512.09,
+    "y": -13.16,
+    "z": 264.14
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": " em_quest4_4",
+   "position": {
+    "x": 407.05,
+    "y": -52.91,
+    "z": -39.83
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "Halloween_zone_for_antivirus(shoreline)",
+   "position": {
+    "x": -175.03,
+    "y": -16.48,
+    "z": -336.83
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "RSHG_event_04_jaeger_r_point",
+   "position": {
+    "x": -645.0,
+    "y": -20.3,
+    "z": -200.7
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "Terminal_quest_final",
+   "position": {
+    "x": -321.8,
+    "y": 10.46,
+    "z": -89.01
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "Ticket_fish_house",
+   "position": {
+    "x": 248.7,
+    "y": -63.31,
+    "z": 438.21
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "Ticket_gelik",
+   "position": {
+    "x": 336.43,
+    "y": -58.9,
+    "z": 317.91
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "Ticket_terninal",
+   "position": {
+    "x": -826.18,
+    "y": -58.34,
+    "z": 462.74
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "Tour_7_domofon_visit",
+   "position": {
+    "x": -913.47,
+    "y": -56.69,
+    "z": 261.91
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "Tour_7_terminal_visit",
+   "position": {
+    "x": -917.16,
+    "y": -54.88,
+    "z": 382.61
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "Witness_8_visit",
+   "position": {
+    "x": 299.45,
+    "y": -54.88,
+    "z": 116.58
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "batya_0_visit",
+   "position": {
+    "x": -153.72,
+    "y": -14.4,
+    "z": -300.44
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "chapter_labyrinth_start_visit",
+   "position": {
+    "x": -196.0,
+    "y": -6.5,
+    "z": -77.0
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "event_labyrinth_04_therap_place_01",
+   "position": {
+    "x": 97.5,
+    "y": -47.21,
+    "z": 71.0
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "event_place_kontr",
+   "position": {
+    "x": -621.78,
+    "y": -28.01,
+    "z": -177.93
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "event_place_kontr2",
+   "position": {
+    "x": -626.32,
+    "y": -25.07,
+    "z": -235.89
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": -807.6,
+    "y": -21.5,
+    "z": 225.7
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": -635.9,
+    "y": -21.5,
+    "z": 373.9
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": -569.7,
+    "y": -21.5,
+    "z": -60.6
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": -477.9,
+    "y": -21.5,
+    "z": -159.2
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": -430.2,
+    "y": -21.5,
+    "z": 84.2
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": -371.5,
+    "y": -21.5,
+    "z": 256.0
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": -327.8,
+    "y": -21.5,
+    "z": -283.5
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": -267.4,
+    "y": -21.5,
+    "z": 293.4
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": -88.6,
+    "y": -21.5,
+    "z": 189.8
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": 62.9,
+    "y": -21.5,
+    "z": -176.1
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": 212.1,
+    "y": -21.5,
+    "z": 246.3
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": 265.9,
+    "y": -21.5,
+    "z": -27.6
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": 306.2,
+    "y": -21.5,
+    "z": -285.4
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": 322.6,
+    "y": -21.5,
+    "z": 28.5
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kill_in_forest_shoreline",
+   "position": {
+    "x": 523.9,
+    "y": -21.5,
+    "z": -143.7
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kontr_explr_kontr",
+   "position": {
+    "x": -643.2,
+    "y": -7.2,
+    "z": -204.7
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kord_breach_wifi_01",
+   "position": {
+    "x": -176.84,
+    "y": -40.11,
+    "z": 141.37
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "kord_breach_wifi_02",
+   "position": {
+    "x": -593.03,
+    "y": -29.71,
+    "z": -200.47
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "marafon_kill_village_shoreline",
+   "position": {
+    "x": 376.92,
+    "y": -43.86,
+    "z": 122.26
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "new_year_2024_market_shoreline",
+   "position": {
+    "x": -161.56,
+    "y": -2.9,
+    "z": -64.57
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "ny25_quest_10_fireworks",
+   "position": {
+    "x": -250.19,
+    "y": -3.11,
+    "z": -112.69
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "place_peacemaker_001_N2",
+   "position": {
+    "x": -182.04,
+    "y": -63.72,
+    "z": 459.85
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "prapor_27_3",
+   "position": {
+    "x": -257.1,
+    "y": -5.7,
+    "z": -99.5
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "prapor_27_4",
+   "position": {
+    "x": -418.3,
+    "y": -56.87,
+    "z": 546.5
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "q14_10_kill",
+   "position": {
+    "x": -591.8,
+    "y": -20.3,
+    "z": -117.7
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "q14_10_point_area",
+   "position": {
+    "x": -645.0,
+    "y": -20.3,
+    "z": -200.7
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "q_ny_find_christmas_tree_shorl",
+   "position": {
+    "x": -251.91,
+    "y": -3.97,
+    "z": -112.46
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "q_ny_hide_christmas_tree_shorl",
+   "position": {
+    "x": -251.91,
+    "y": -3.97,
+    "z": -112.46
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "q_ny_kill_christmas_guys_shorl",
+   "position": {
+    "x": -251.87,
+    "y": -3.97,
+    "z": -112.32
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_eol_alpinist_leave_item_knife",
+   "position": {
+    "x": -176.34,
+    "y": -8.5,
+    "z": -368.84
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_kord_ges",
+   "position": {
+    "x": -227.99,
+    "y": -33.85,
+    "z": 188.82
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_kord_house",
+   "position": {
+    "x": -512.66,
+    "y": -21.17,
+    "z": 237.05
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_kord_leave_item_tnt_01",
+   "position": {
+    "x": -128.11,
+    "y": -3.37,
+    "z": -97.14
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_kord_leave_item_tnt_02",
+   "position": {
+    "x": -127.81,
+    "y": -3.34,
+    "z": -66.23
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_kord_leave_item_tnt_03",
+   "position": {
+    "x": -374.75,
+    "y": -3.37,
+    "z": -96.68
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_kord_mts",
+   "position": {
+    "x": -708.86,
+    "y": -25.46,
+    "z": 98.08
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_ragman_gps_road_to_customs",
+   "position": {
+    "x": -854.01,
+    "y": -40.75,
+    "z": 7.9
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_ragman_kill_zone",
+   "position": {
+    "x": 273.74,
+    "y": -67.47,
+    "z": 74.85
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "shoreline_unlock_lightkeeper_leave_item_admin",
+   "position": {
+    "x": -238.91,
+    "y": 0.66,
+    "z": -150.18
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "taah_6_1_visit",
+   "position": {
+    "x": -709.35,
+    "y": -26.22,
+    "z": 98.08
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "taah_6_2_place",
+   "position": {
+    "x": -707.5,
+    "y": -26.99,
+    "z": 98.32
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "unk_6_visit",
+   "position": {
+    "x": -282.47,
+    "y": 3.37,
+    "z": -90.0
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "untar_control_btr11_shoreline_convoy",
+   "position": {
+    "x": 17.73,
+    "y": -31.27,
+    "z": -67.76
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  },
+  {
+   "id": "untar_control_pr12_shoreline_sealed",
+   "position": {
+    "x": -240.36,
+    "y": 0.77,
+    "z": -148.68
+   },
+   "map": {
+    "normalizedName": "shoreline"
+   }
+  }
+ ],
+ "texts": {
+  "596a113d86f7741ddd6c104d": "Kind of Sabotage - success",
+  "678f6bd1e8d46e40ff021605": "Falling Skies",
+  "678f6eae2ed26c2110cb9909": "Retrieve the flash drive from one of the G-Wagon SUVs",
+  "678f6ec00199b227bbf61473": "Hand over the flash drive to Prapor",
+  "678f6edd6b76b693d0f62654": "Locate the right G-Wagon SUV",
+  "678f9df57252f8f0ae02f2d6": "Falling Skies",
+  "678fa1463977eb69290a3a06": "Falling Skies",
+  "678fa1b62f3482f90842ff2f": "Hand over the cash to Therapist",
+  "678fa2fe2e048957490ce617": "Falling Skies",
+  "679cdd71af268e67ff086be8": "Falling Skies",
+  "679cdee4ce3a208fee0ad657": "Falling Skies",
+  "68588ec88b0cb7b6f80f9339": "They Are Already Here",
+  "68588eca1d2ea426e9085c29": "They Are Already Here",
+  "68588ecc10ea119db4095de7": "They Are Already Here",
+  "68588ed156fb54c7e00e4318": "They Are Already Here",
+  "68588ed2b2a45312020df028": "They Are Already Here",
+  "68588ed4257202ddee073e07": "They Are Already Here",
+  "68588ed5c7a9b3b530005ec8": "They Are Already Here",
+  "68588ed9f981006b1e0a7718": "They Are Already Here",
+  "68588edb1dbd9790be0f5ee9": "They Are Already Here",
+  "68588edc157cc3165608f2b7": "They Are Already Here",
+  "68588ede90466842410d7bb8": "They Are Already Here",
+  "68588edf975681ee130def28": "They Are Already Here",
+  "68588ee109509e9fa1045b38": "They Are Already Here",
+  "6895bbb0e7dac53c7c08797b": "Tour",
+  "6895bc04162304804bdc056e": "Escape Ground Zero",
+  "6895bed8e7dac53c7c08797d": "Tour",
+  "6895bf0872e2151e9e0a59fa": "Tour",
+  "6895bf1ecfb48128340d5a89": "Tour",
+  "6895bf42a3de8e8f1d0426a8": "Tour",
+  "6895bf915bcf5c38e90b83d8": "Tour",
+  "6895bfa355ad4ab76001a1c9": "Tour",
+  "6895bfd30cb3a157480db00a": "Tour",
+  "6895c24ec097ed522295a05d": "Hand over the cash to Therapist",
+  "6895c4a6b9a96237b73e15a1": "Hand over any Building materials items to Skier",
+  "6895d2d18f186d19d54d102c": "Hand over the cash to Mechanic",
+  "6895daa6f935f3dbe1de0a9d": "Hand over any weapon to Mechanic",
+  "6896020e3af3adc94b263d60": "Hand over the item to Prapor: PMC dogtag",
+  "68b5758c09b1506a5cd4e3a3": "Collect the required amount in USD",
+  "68b58c2745550ec0f408ee56": "Falling Skies",
+  "68b83ecbe7204965a7265865": "Learn details about the SUV from Therapist",
+  "68bc81f9b678be208509032d": "They Are Already Here",
+  "68bdb25ad9e4342bb10c3449": "Falling Skies",
+  "68bdb3b00deb8afba70216bd": "Falling Skies",
+  "68c00c354496fdeefd6b1583": "Locate the fallen plane",
+  "68c01c6c954650cf2b48bbea": "Ask the traders about the fallen plane",
+  "68c02056b4000f84a4026e06": "Falling Skies",
+  "68c15e129c0090b717977bd4": "Talk to Ragman",
+  "68c2c0907a45d1fc06b150a2": "Talk to Skier",
+  "68c41dde2ddd4581cfc7531c": "Talk to Mechanic",
+  "68c42742aba9a345346af424": "Eliminate any target on Woods",
+  "68c427c12529fc8fe8d2ded6": "Talk to Skier",
+  "68c6a4ece3e3d7f69d0a5bd9": "Tour",
+  "68c6a5ed545269faf1c4b157": "Locate the entrance to the port Terminal",
+  "68c6a8551dfbf3fb78018562": "Tour",
+  "68c6a8ea578cb34230742497": "Ensure access to Streets of Tarkov",
+  "68c6a969f7d6765264b9c44f": "Ensure access to Lighthouse",
+  "68c6a97215db207712d81624": "Ensure access to Reserve",
+  "68c6aa0e2f0a1d31380ad618": "Tour",
+  "68c6aa4040bb6d7ff66c0abb": "Locate the escape path through the drainage system in The Lab",
+  "68c6aa43498b4da977128b3c": "Search the server room in The Lab",
+  "68c6aa469b0217ce22d6fb0b": "Search the top management offices in The Lab",
+  "68c6aaba5deca7d908404c63": "Obtain a keycard or access codes to enter the facility",
+  "68c6afd2e48214ee402ccc2a": "Access the secret TerraGroup facility",
+  "68c6b0a3cb1c5c519963e7af": "Ensure access to The Lab",
+  "68c7e86ff945792cfd97edfe": "Locate the entrance to the facility on Streets of Tarkov",
+  "68c7e87321acda56046a7f4f": "Locate the entrance to the facility on Factory",
+  "68c81d6e82b7593afaa638e0": "Talk to Therapist",
+  "68caba2738519597bf0abeb4": "Batya",
+  "68caba2ae86db94cdc051418": "Batya",
+  "68caba2cc567ca20cc01c775": "Batya",
+  "68caba2d7d1e2d4df2032efe": "Batya",
+  "68caba2f28ffeb58ad030255": "Batya",
+  "68caba3128f428794e0780fd": "Batya",
+  "68caba33f193c0b4fb01cc2d": "Batya",
+  "68caba3606c31ae60602980f": "Batya",
+  "68caba3985c14c12720e9287": "Batya",
+  "68caba3b09dc3189010e49cc": "Batya",
+  "68caba3da331c68e8209b55a": "Batya",
+  "68caba3fcc16a93b26096721": "Batya",
+  "68caba4119f13a8d1b0ad3ac": "Batya",
+  "68cad2c2abcd16d97906a2d2": "Locate and obtain the Bogatyr squad patch",
+  "68cad2d7ab591bad52125950": "Locate and obtain a dogtag of one of the Bogatyrs",
+  "68cad2ddd5ccb3a7be444363": "Locate and obtain a personal item of one of the Bogatyrs",
+  "68cad2e086e6f96ff175b95d": "Locate and obtain a keepsake of one of the Bogatyrs",
+  "68cad2e142b4aa16844f4544": "Locate and obtain the squad commander's recorder",
+  "68cbcdc4c964ab83cc0c928e": "Falling Skies",
+  "68cbd33676fe74b1e80bfd91": "Tour",
+  "68cc07e96a6359b02109da18": "Falling Skies",
+  "68cc123af7f4373ce2365213": "Tell Ragman what you found during the recon",
+  "68ccffb395ec3bc6eddfc3e3": "Collect the required amount in RUB",
+  "68cd000e66cfbf075021bbb4": "Find any item in raid from the Building materials category",
+  "68cd005720baf6092be731c8": "Collect the required amount in USD",
+  "68cd008705dec39938e316d1": "Find the item in raid: PMC dogtag",
+  "68cd03317ad9451d1d306448": "Find any weapon in raid",
+  "68cd423a99a8769285aa4a30": "Locate the Gnezdo outpost",
+  "68cd75f985759834cdb8077e": "Locate the Ryabina outpost",
+  "68cd76423e506353c08a0b71": "Locate the Carousel outpost",
+  "68cd7d6d9510d63fdb05a76a": "Falling Skies",
+  "68d5be85d12284307b08175e": "Falling Skies",
+  "68d6894a05ab6c954c01f65e": "Batya",
+  "68d97067104f263eefaff823": "Learn more about the Bogatyr squad from the traders",
+  "68d9b97c42007d9a0a0f901c": "Batya",
+  "68d9b97ef19ccd1e51002c80": "Batya",
+  "68d9b9bb6f5ed3885f00e9e0": "Batya",
+  "68da36cf7cff54fc6109874a": "Batya",
+  "68dbe472fc1cbb19989a792e": "Find more information about the Bogatyr squad",
+  "68dbf867ff23e2cbe2014c02": "Batya",
+  "68dd032d41e6616f5303a146": "Find a way to contact the soldiers at the Terminal",
+  "68de73eb5084448b61a168df": "Use the intercom to contact the port garrison",
+  "68dfa85efdedf14d640a6ee0": "Falling Skies",
+  "68dfa85efdedf14d640a6ee2": "Locate the fallen plane",
+  "68e79a92aded99fd1a06023c": "They Are Already Here",
+  "68e79a966656898e78015019": "They Are Already Here",
+  "68e79e9c013734664b218cb3": "Learn more about the people leaving strange symbols in Tarkov",
+  "68f0f54bdae477041501acfc": "Accidental Witness",
+  "68f0f54d0a378517c900226e": "Accidental Witness",
+  "68f0f54ffdd0d2e55404aff6": "Accidental Witness",
+  "68f0f5516871d33422038cd2": "Accidental Witness",
+  "68f0f55328dbd5787907a2b9": "Accidental Witness",
+  "68f0f556dae477041501acfe": "Accidental Witness",
+  "68f0f557ac6ab778470752ad": "Accidental Witness",
+  "68f0f55917a7f61dc70e7353": "Accidental Witness",
+  "68f0f55b6310272fc402e2dc": "Accidental Witness",
+  "68f0f55ea607c91a6006cebb": "Accidental Witness",
+  "68f0f7d9a3fa68269236e047": "Figure out where Kozlov lived",
+  "68f0f88d1684e5a7eecbac40": "Read the note on Kozlov's door",
+  "68f0ff6bb0c5f1c1e59ee772": "Access Kozlov's room",
+  "68f1003a16005381985a06e5": "Figure out where to get Kozlov's key",
+  "68f10c6d450cc4e461d7d95b": "Find out what Kozlov was involved in",
+  "68f10ca30e1534718d91279f": "Investigate Kozlov's room",
+  "68f115c333e89b83374fe8c9": "Ask the traders about Anastasia",
+  "68f117d2c52671056c769396": "Access Skier's accomplice's apartment",
+  "68f118992b0bc88a2b4f1f61": "Find the key to the apartment",
+  "68f1191a5344aa2765f03322": "Learn more about Skier's accomplice",
+  "68f11ad800eefa59290cede0": "Read the documents in Skier's accomplice's apartment",
+  "68f11af4fdaaf4ef0473e514": "Survive and extract from Streets of Tarkov",
+  "68f3de9e6ca382c0d101a5ea": "Falling Skies",
+  "68f3e4d558b556716299f8de": "Reach Loyalty Level 2 with Prapor",
+  "68f3e55328d1ce80fa65af1e": "Ask Prapor about the fallen plane",
+  "68f9eed31dbc7a9f81001a3a": "Batya",
+  "68f9ef8a1dbc7a9f81001a87": "Batya",
+  "68faaab4615a04b8ee0be7ff": "Batya",
+  "68fab1c73754850d130f5c61": "Batya",
+  "68fc08667cbd2b92350f8048": "Batya",
+  "68fc08840486f853b408e25b": "Batya",
+  "68fc08b138c4a9e0060bde05": "Batya",
+  "68fc08b6a693f090a40a5a2c": "Batya",
+  "68fc08e80486f853b408e260": "Batya",
+  "68fc08ec380751d8b20a57dd": "Batya",
+  "68fc307d04105d636008c02f": "Batya",
+  "69029e0aede95b6cf90c04f7": "Tour",
+  "6903530e3e35f80b678161fc": "Learn how to escape Tarkov",
+  "6903d779fdfc4078740a4bd0": "They Are Already Here",
+  "690413d50750895a590a3bbd": "They Are Already Here",
+  "69052e18e680c2d3e3034d3a": "Accidental Witness",
+  "6907e6e7dfe4440eca8e7c4b": "Investigate the apartment",
+  "690e753e2abdafe866160a6a": "Gather all the found items related to the squad",
+  "69125a2fec72e1b67a0ace56": "Batya",
+  "69125a515cc634a9240dbf98": "Batya",
+  "6914d59b1bd36f988e0d95bc": "They Are Already Here",
+  "69152d0baf875c1a1b0840bf": "They Are Already Here",
+  "69153238be5a27d4e1046fdd": "Accidental Witness",
+  "6915bb41efc107ce960110d9": "Batya",
+  "6915bb41efc107ce960110de": "Figure out what happened to the Bogatyr squad",
+  "6915bb41efc107ce960110e3": "Figure out where the Bogatyr squad got ambushed",
+  "6915bb41efc107ce960110e5": "Search the Gnezdo outpost",
+  "6915bb52dff93d50490eaf54": "Batya",
+  "6915bb52dff93d50490eaf58": "Learn more about the Bogatyr squad's activities",
+  "6915bb52dff93d50490eaf5b": "Learn more about the Bogatyr squad's members",
+  "6917c6efa59476a52c02e149": "Accidental Witness",
+  "69a05d3ae6778aebac085ca5": "Boreas",
+  "69a05f6893647652e0182471": "Find out from traders more about the connection between TerraGroup and Paradigm Shipping",
+  "69a9bc08babf5c053607fef7": "Boreas",
+  "69a9bc08babf5c053607fefc": "Report back to Mechanic",
+  "69aae3aa97c076d9b503bceb": "Boreas",
+  "69aaecdf174ff467ef0acc38": "Boreas",
+  "69aaf0bd45c4183bf79bcb31": "Tell Mechanic about \"Boreas\"",
+  "69aaf8f00bd9f1f0803617c6": "Locate and obtain the Paradigm Shipping documentation",
+  "69aafbfa47e01d12cc087d0f": "Boreas",
+  "69aafc47f9577876ac3cf7e2": "Arrange a transport to the icebreaker",
+  "69b04c7ff4183ed66406e50c": "Boreas",
+  "69b04db832f7814b4b7df1f3": "Find an alternative transport to the icebreaker",
+  "69b052349776545e5a02076a": "Boreas",
+  "69b0545a953c21a3d957e4ff": "Eliminate any target on Reserve",
+  "69b05548fc11d5589180220f": "Report back to Prapor",
+  "69b1ba3074141c146c03f9af": "Boreas",
+  "69b2b0cc0a7db6b331031267": "Boreas",
+  "69b2bb74ac1e735d5c0f9a57": "Boreas",
+  "69b2c6beb8ae58006c084f73": "Boreas",
+  "69b2d6f684c22c8abf711981": "Eliminate any target at the smugglers' territories",
+  "69b2e0b13587211017eb7730": "Report back to the BTR driver",
+  "69b3e0d4eeea23ab5601d62d": "Boreas",
+  "69b400af0231a53bf702029f": "Boreas",
+  "69b4147b941de2db3d044dc7": "Boreas",
+  "69b41843dc22acbf90051e3f": "Boreas",
+  "69ba7a57df4943bf320ec69d": "Boreas",
+  "69ba8cd91c440c14bb09a955": "Boreas",
+  "69ba91078fe4c6a8d400a1ab": "Boreas",
+  "69baaaae8f45d6b3fa020ade": "Boreas",
+  "69baba34790f8452d305ae08": "Boreas",
+  "69bbbc66f87f3ff0e10df059": "Boreas",
+  "69bbc4af341ea9456d09f65b": "Boreas",
+  "69bbc58ee9fd78340f05aba9": "Boreas",
+  "69bbd63fcc93b653fd061f39": "Boreas",
+  "69bbfae89ce356593c0e2f35": "Boreas",
+  "69bc1265402142259105e144": "Boreas",
+  "69bd6bcb78ea678bd3d84907": "Survive and extract from Interchange or visit Interchange 3 times",
+  "69bd75c3338353fb98d95b78": "Visit Interchange",
+  "69bd7ff06c31a244742b1775": "Survive and extract from Customs or visit Customs 3 times",
+  "69bd80ade532cba53e0ae707": "Visit Customs",
+  "69bd8255791d79ab057be056": "Survive and extract from Factory or visit Factory 3 times",
+  "69bd8290da9b3f505b1baac9": "Visit Factory",
+  "69bd84d0e08ef0a8d3a85950": "Survive and extract from Woods or visit Woods 3 times",
+  "69bd84e421fa07eadaa652b5": "Visit Woods",
+  "69bd8757c588aa8f204f8ef8": "Survive and extract from Shoreline or visit Shoreline 3 times",
+  "69bd87733dc0daa202d06cb9": "Visit Shoreline",
+  "69c101ad6f858059840d7bb9": "Boreas",
+  "69c1329ccae583c8b503d4fa": "Boreas",
+  "69c13a003ee6585df2057a39": "Boreas",
+  "69c14feae2c5125aa504e9d7": "Boreas",
+  "69c151fd9c9149a8dd01a29a": "Boreas",
+  "69c2612fb5663267790dd555": "Boreas",
+  "69c267f6a27845a6970384fa": "Boreas",
+  "69d38381cea4b428690ea1d9": "Boreas",
+  "69d392247ad7670883046095": "Boreas",
+  "69e7706fa8d4414fc6625f92": "Locate the equipment under the cellular tower on Woods",
+  "69e7713495d0cd5e8bea7be6": "Repair the equipment under the cellular tower on Woods",
+  "69e8b564fc0a72182b57ce9f": "Launch a yellow RSP-30 signal flare at the Woods transit",
+  "69f051ae0a5238af8b00e11c": "Boreas",
+  "69f051ae0a5238af8b00e11e": "Locate and obtain the AMG-10 fluid on Reserve",
+  "69f051ae0a5238af8b00e11f": "Hand over the AMG-10 fluid to Prapor",
+  "69fbd3a50c305ca9a20553a6": "Boreas",
+  "6a05dfd31681410e9e0b9afc": "Boreas",
+  "6a05e47ec8c57a62940cd74a": "Boreas",
+  "6a446573cd2959c3a609f2a9": "Wrench and Waterboarding",
+  "6a446b83b1b9a1354788eb44": "Visit The Lab",
+  "6a764077161e4b45b101566e": "Honest Review",
+  "6a7640eeb85e5647f3dac115": "Scout the intersection at the village on Lighthouse",
+  "6a76410f25ea8c8932a05eed": "Scout the UN checkpoint at the main road on Lighthouse",
+  "6a764120b9eb5ecab9aec9de": "Scout the parking between the two main buildings at the water treatment plant on Lighthouse",
+  "6a859783f08a23e0f6b74c8d": "Share your feedback with the BTR Driver",
+  "6ab4e58f00619535bdfb9623": "Return to the Hideout"
+ }
+}
