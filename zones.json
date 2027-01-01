@@ -266,9 +266,9 @@
               {
                 "id": "Sandbox_2_Kord_exploration",
                 "position": {
-                  "x": 56.603,
-                  "y": 32.336,
-                  "z": 130.605
+                  "x": 56.6,
+                  "y": 32.34,
+                  "z": 130.6
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -292,7 +292,7 @@
               {
                 "id": "Sandbox_2_AGS_exploration",
                 "position": {
-                  "x": 101.043,
+                  "x": 101.04,
                   "y": 34.16,
                   "z": 276.36
                 },
@@ -361,7 +361,7 @@
                 "id": "Sandbox_5_DeadGroup_exploration",
                 "position": {
                   "x": -21.01,
-                  "y": 24.228,
+                  "y": 24.23,
                   "z": -25.1
                 },
                 "map": {
@@ -507,8 +507,7 @@
               "id": "5a6860d886f77411cd3a9e47",
               "shortName": "0060"
             }
-          },
-          {}
+          }
         ]
       },
       {
@@ -613,9 +612,9 @@
               {
                 "id": "bunker2",
                 "position": {
-                  "x": -164.813171,
-                  "y": 49.40216,
-                  "z": -235.047974
+                  "x": 443.01,
+                  "y": -14.99,
+                  "z": 67.67
                 },
                 "map": {
                   "normalizedName": "woods"
@@ -780,7 +779,19 @@
         "name": "Scope the Clearing",
         "objectives": [
           {
-            "zones": [],
+            "zones": [
+              {
+                "id": "lighthouse_leaveitem_platform_02",
+                "position": {
+                  "x": 12.51,
+                  "y": 12.8,
+                  "z": -895.51
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ],
             "items": [
               {
                 "id": "5b4391a586f7745321235ab2",
@@ -789,7 +800,19 @@
             ]
           },
           {
-            "zones": [],
+            "zones": [
+              {
+                "id": "lighthouse_leaveitem_platform_03",
+                "position": {
+                  "x": 10.99,
+                  "y": 13.13,
+                  "z": -853.62
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ],
             "items": [
               {
                 "id": "5b4391a586f7745321235ab2",
@@ -798,7 +821,19 @@
             ]
           },
           {
-            "zones": [],
+            "zones": [
+              {
+                "id": "lighthouse_leaveitem_transit_woods",
+                "position": {
+                  "x": 99.02,
+                  "y": 5.51,
+                  "z": -931.68
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ],
             "items": [
               {
                 "id": "5b4391a586f7745321235ab2",
@@ -813,11 +848,98 @@
         "name": "Ease the Move",
         "objectives": [
           {
-            "zones": []
+            "zones": [
+              {
+                "id": "lighthouse_ms_cache_01",
+                "position": {
+                  "x": -158.72,
+                  "y": 1.59,
+                  "z": -378.42
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              },
+              {
+                "id": "lighthouse_ms_cache_01",
+                "position": {
+                  "x": -303.83,
+                  "y": 8.55,
+                  "z": -216.94
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              },
+              {
+                "id": "lighthouse_ms_cache_01",
+                "position": {
+                  "x": -37.78,
+                  "y": 1.39,
+                  "z": -384.84
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ]
           },
           {
-            "zones": []
+            "zones": [
+              {
+                "id": "lighthouse_ms_cache_02",
+                "position": {
+                  "x": -430.67,
+                  "y": 26.25,
+                  "z": -326.38
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              },
+              {
+                "id": "lighthouse_ms_cache_02",
+                "position": {
+                  "x": -414.75,
+                  "y": 22.71,
+                  "z": -276.74
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ]
           },
+          {
+            "zones": [
+              {
+                "id": "lighthouse_ms_cache_03",
+                "position": {
+                  "x": 182.36,
+                  "y": 1.12,
+                  "z": -486.72
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "6a76466e752258ce02073d07",
+        "name": "Cut Down to the Root",
+        "objectives": [
+          {
+            "zones": []
+          }
+        ]
+      },
+      {
+        "id": "6a885ad91006f9d30a0ed61b",
+        "name": "Preserve a Valuable Piece",
+        "objectives": [
           {
             "zones": []
           }
@@ -1234,9 +1356,9 @@
               {
                 "id": "Check_mine_zone_factory",
                 "position": {
-                  "x": 25.35,
-                  "y": 8.76,
-                  "z": 39.25
+                  "x": 24.47,
+                  "y": 9.34,
+                  "z": 38.74
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -2760,9 +2882,9 @@
               {
                 "id": "nf2024_6_beacon_1",
                 "position": {
-                  "x": -16.994,
-                  "y": -1.596,
-                  "z": 34.808
+                  "x": -16.99,
+                  "y": -1.6,
+                  "z": 34.81
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -2782,9 +2904,9 @@
               {
                 "id": "nf2024_6_beacon_2",
                 "position": {
-                  "x": 34.428,
-                  "y": -1.476,
-                  "z": -4.445
+                  "x": 34.43,
+                  "y": -1.48,
+                  "z": -4.45
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -2804,9 +2926,9 @@
               {
                 "id": "nf2024_6_beacon_3",
                 "position": {
-                  "x": 45.615,
-                  "y": -1.596,
-                  "z": -36.126
+                  "x": 45.62,
+                  "y": -1.6,
+                  "z": -36.13
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -3026,6 +3148,15 @@
         ]
       },
       {
+        "id": "666314b2a9290f9e0806cca3",
+        "name": "Hell on Earth - Part 2",
+        "objectives": [
+          {
+            "zones": []
+          }
+        ]
+      },
+      {
         "id": "666314b696a9349baa021bac",
         "name": "Quality Standard",
         "objectives": [
@@ -3110,6 +3241,17 @@
                 },
                 "map": {
                   "normalizedName": "factory"
+                }
+              },
+              {
+                "id": "NosQuests_8_factory_place",
+                "position": {
+                  "x": 36.85,
+                  "y": 9.43,
+                  "z": 35.5
+                },
+                "map": {
+                  "normalizedName": "night-factory"
                 }
               }
             ],
@@ -3355,6 +3497,17 @@
                 },
                 "map": {
                   "normalizedName": "factory"
+                }
+              },
+              {
+                "id": "NosQuests_11_factory_place",
+                "position": {
+                  "x": 34.79,
+                  "y": 8.53,
+                  "z": 35.5
+                },
+                "map": {
+                  "normalizedName": "night-factory"
                 }
               }
             ],
@@ -3920,9 +4073,9 @@
               {
                 "id": "ter_017_area_1",
                 "position": {
-                  "x": 24.609,
+                  "x": 24.61,
                   "y": 9.17,
-                  "z": 39.078
+                  "z": 39.08
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -3931,9 +4084,9 @@
               {
                 "id": "ter_017_area_1",
                 "position": {
-                  "x": 24.609,
+                  "x": 24.61,
                   "y": 9.17,
-                  "z": 39.078
+                  "z": 39.08
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -3968,9 +4121,9 @@
               {
                 "id": "ter_017_area_1",
                 "position": {
-                  "x": 24.609,
+                  "x": 24.61,
                   "y": 9.17,
-                  "z": 39.078
+                  "z": 39.08
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -3979,9 +4132,9 @@
               {
                 "id": "ter_017_area_1",
                 "position": {
-                  "x": 24.609,
+                  "x": 24.61,
                   "y": 9.17,
-                  "z": 39.078
+                  "z": 39.08
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -4212,11 +4365,18 @@
                 "map": {
                   "normalizedName": "lighthouse"
                 }
-              }
-            ]
-          },
-          {
-            "zones": [
+              },
+              {
+                "id": "qlight_mark_vech6",
+                "position": {
+                  "x": 8.42,
+                  "y": 7.42,
+                  "z": 173.83
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              },
               {
                 "id": "qlight_mark_vech2",
                 "position": {
@@ -4242,17 +4402,24 @@
                 "map": {
                   "normalizedName": "lighthouse"
                 }
-              }
-            ]
-          },
-          {
-            "zones": [
+              },
               {
                 "id": "qlight_mark_vech4",
                 "position": {
                   "x": -41.03,
                   "y": 10.19,
                   "z": 16.5
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              },
+              {
+                "id": "qlight_mark_vech5",
+                "position": {
+                  "x": 187.4,
+                  "y": 1.28,
+                  "z": -709.75
                 },
                 "map": {
                   "normalizedName": "lighthouse"
@@ -4368,6 +4535,156 @@
               {
                 "id": "590c621186f774138d11ea29",
                 "shortName": "Flash drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "6aad73ddedf6e9696e0f60d4",
+        "name": "New Beginning",
+        "objectives": [
+          {
+            "zones": []
+          },
+          {},
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "655c652d60d0ac437100fed7",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6841b6b674a3c16f5e03d653",
+                "shortName": "Origins"
+              },
+              {
+                "id": "68f11224197b61ffe703b16f",
+                "shortName": "Hardened"
+              },
+              {
+                "id": "68f26161b84c6e1f8a09d001",
+                "shortName": "Escape"
+              },
+              {
+                "id": "68f26124b84c6e1f8a09cfff",
+                "shortName": "Tank"
+              },
+              {
+                "id": "655c663a6689c676ce57af85",
+                "shortName": "USEC"
+              },
+              {
+                "id": "66572b8d80b1cd4b6a67847f",
+                "shortName": "Den"
+              },
+              {
+                "id": "697cddb414e932098005748d",
+                "shortName": "Duck"
+              }
+            ]
+          },
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "655c66e40b2de553b618d4b8",
+                "shortName": "Mutkevich"
+              },
+              {
+                "id": "655c67782a1356436041c9c5",
+                "shortName": "Ryzhy"
+              },
+              {
+                "id": "68f261f6928cd23ddf0471fd",
+                "shortName": "Mastichin"
+              },
+              {
+                "id": "68f260d7b84c6e1f8a09cffd",
+                "shortName": "Cat"
+              },
+              {
+                "id": "690c70a2a1461a01d605a1bd",
+                "shortName": "Elvisvista"
+              },
+              {
+                "id": "655c673673a43e23e857aebd",
+                "shortName": "Scav"
+              }
+            ]
+          },
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "66572c82ad599021091c6118",
+                "shortName": "Killa"
+              },
+              {
+                "id": "655c67ab0d37ca5135388f4b",
+                "shortName": "Ded Moroz"
+              },
+              {
+                "id": "655c669103999d3c810c025b",
+                "shortName": "Cultist"
+              },
+              {
+                "id": "66572be36a723f7f005a066e",
+                "shortName": "Reshala"
+              },
+              {
+                "id": "66572cbdad599021091c611a",
+                "shortName": "Tagilla"
+              }
+            ]
+          },
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "68f2608301fb9de974058be6",
+                "shortName": "BTR"
+              },
+              {
+                "id": "68f25da3b84c6e1f8a09cffb",
+                "shortName": "Fence"
+              },
+              {
+                "id": "68f25faa22c8979ee308f4da",
+                "shortName": "Jaeger"
+              },
+              {
+                "id": "68f25fdf928cd23ddf0471fb",
+                "shortName": "Lightkeeper"
+              },
+              {
+                "id": "68f25f1201fb9de974058be4",
+                "shortName": "Mechanic"
+              },
+              {
+                "id": "68f25eef19a2b503d70dc291",
+                "shortName": "Peacekeeper"
+              },
+              {
+                "id": "68f25c64b2b53abd200b954f",
+                "shortName": "Prapor"
+              },
+              {
+                "id": "68f25f3a5d977110860c3350",
+                "shortName": "Ragman"
+              },
+              {
+                "id": "68f26063b2b53abd200b9553",
+                "shortName": "Ref"
+              },
+              {
+                "id": "68f25eba19a2b503d70dc28f",
+                "shortName": "Skier"
+              },
+              {
+                "id": "68f25ce9b2b53abd200b9551",
+                "shortName": "Therapist"
               }
             ]
           }
@@ -4580,15 +4897,6 @@
                 }
               }
             ]
-          }
-        ]
-      },
-      {
-        "id": "666314b2a9290f9e0806cca3",
-        "name": "Hell on Earth - Part 2",
-        "objectives": [
-          {
-            "zones": []
           }
         ]
       },
@@ -4907,9 +5215,9 @@
               {
                 "id": "zone_nakatoimi",
                 "position": {
-                  "x": 4.628006,
-                  "y": 23.95,
-                  "z": 337.2477
+                  "x": 3.99,
+                  "y": 24.27,
+                  "z": 336.33
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -4939,9 +5247,9 @@
               {
                 "id": "zone_computer",
                 "position": {
-                  "x": 118.714516,
-                  "y": 24.2415,
-                  "z": 190.304688
+                  "x": 118.71,
+                  "y": 24.51,
+                  "z": 190.58
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -4971,9 +5279,9 @@
               {
                 "id": "zone_six_chair",
                 "position": {
-                  "x": 41.1,
-                  "y": 31.411,
-                  "z": 140.81
+                  "x": 40.4,
+                  "y": 31.68,
+                  "z": 140.68
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -5213,9 +5521,9 @@
               {
                 "id": "zone_451",
                 "position": {
-                  "x": 17.42,
-                  "y": 1.832,
-                  "z": 43.016
+                  "x": 16.38,
+                  "y": 1.8,
+                  "z": 42.78
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -5245,9 +5553,9 @@
               {
                 "id": "zone_half-life",
                 "position": {
-                  "x": 21.4003162,
-                  "y": -1.87831354,
-                  "z": 11.708993
+                  "x": 21,
+                  "y": -1.61,
+                  "z": 12.06
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -5277,9 +5585,9 @@
               {
                 "id": "zone_terminator",
                 "position": {
-                  "x": -49.607,
-                  "y": 2.34749985,
-                  "z": 60.4110031
+                  "x": -49.38,
+                  "y": 2.69,
+                  "z": 60.41
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -5309,9 +5617,9 @@
               {
                 "id": "zone_Always_sunny",
                 "position": {
-                  "x": 27.3690071,
-                  "y": 9.233061,
-                  "z": 38.4242668
+                  "x": 27.6,
+                  "y": 9.46,
+                  "z": 38.63
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -5341,9 +5649,9 @@
               {
                 "id": "zone_harry_potter",
                 "position": {
-                  "x": 52.4067078,
-                  "y": 1.8644464,
-                  "z": -17.4860764
+                  "x": 52.72,
+                  "y": 1.45,
+                  "z": -17.25
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -5373,9 +5681,9 @@
               {
                 "id": "zone_sapper",
                 "position": {
-                  "x": 30.7356358,
-                  "y": 4.287,
-                  "z": -31.146
+                  "x": 30.39,
+                  "y": 4.46,
+                  "z": -31
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -5405,9 +5713,9 @@
               {
                 "id": "zone_stairway",
                 "position": {
-                  "x": 59.563,
-                  "y": 0.7,
-                  "z": 50.49
+                  "x": 59.79,
+                  "y": 1.22,
+                  "z": 50.29
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -6029,7 +6337,7 @@
           {
             "zones": [
               {
-                "id": "event_labyrinth_11_lightkeep_place_03 ",
+                "id": "event_labyrinth_11_lightkeep_place_03",
                 "position": {
                   "x": 9.2,
                   "y": 1,
@@ -6296,10 +6604,768 @@
         ]
       },
       {
+        "id": "6a880acc9216d0f5aa078305",
+        "name": "To the Light - Trust but Verify",
+        "objectives": [
+          {
+            "zones": [
+              {
+                "id": "labs_leave_item_deza",
+                "position": {
+                  "x": -183.35,
+                  "y": 1.44,
+                  "z": -327.75
+                },
+                "map": {
+                  "normalizedName": "the-lab"
+                }
+              },
+              {
+                "id": "labs_leave_item_deza",
+                "position": {
+                  "x": -183.35,
+                  "y": 1.44,
+                  "z": -327.75
+                },
+                "map": {
+                  "normalizedName": "the-lab"
+                }
+              },
+              {
+                "id": "labs_leave_item_deza",
+                "position": {
+                  "x": -183.35,
+                  "y": 1.44,
+                  "z": -327.75
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
+                }
+              },
+              {
+                "id": "labs_leave_item_deza",
+                "position": {
+                  "x": -183.35,
+                  "y": 1.44,
+                  "z": -327.75
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
+                }
+              }
+            ],
+            "questItem": {
+              "id": "6a8993cab2713c27d90e9bb7",
+              "shortName": "False data"
+            }
+          },
+          {},
+          {}
+        ]
+      },
+      {
+        "id": "625d700cc48e6c62a440fab5",
+        "name": "To the Light - Getting Acquainted",
+        "objectives": [
+          {
+            "zones": [],
+            "questItem": {
+              "id": "6331bb0d1aa9f42b804997a6",
+              "shortName": "V3 Flash"
+            }
+          },
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "62e910aaf957f2915e0a5e36",
+                "shortName": "DSPT"
+              }
+            ]
+          },
+          {
+            "zones": [],
+            "questItem": {
+              "id": "6331bb0d1aa9f42b804997a6",
+              "shortName": "V3 Flash"
+            }
+          },
+          {
+            "zones": [
+              {
+                "id": "meh_50_visit_area_check_1",
+                "position": {
+                  "x": 442.23,
+                  "y": 24.11,
+                  "z": 460.69
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "6a880f5d9438980c42076efe",
+        "name": "To the Light - False Call",
+        "objectives": [
+          {
+            "zones": []
+          },
+          {
+            "zones": []
+          },
+          {
+            "zones": [
+              {
+                "id": "customs_unlock_lightkeeper_leave_item_magazine",
+                "position": {
+                  "x": 11.8,
+                  "y": 0.2,
+                  "z": 37.62
+                },
+                "map": {
+                  "normalizedName": "customs"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "customs_unlock_lightkeeper_flare",
+                "position": {
+                  "x": 30.02,
+                  "y": 4.35,
+                  "z": 138.23
+                },
+                "map": {
+                  "normalizedName": "customs"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "6a88255e8636c03a2d09ba37",
+        "name": "To the Light - The Other Side",
+        "objectives": [
+          {
+            "zones": [
+              {
+                "id": "rezerve_unlock_lightkeeper_leave_mark_room",
+                "position": {
+                  "x": -122.57,
+                  "y": -13.86,
+                  "z": 28.28
+                },
+                "map": {
+                  "normalizedName": "reserve"
+                }
+              },
+              {
+                "id": "rezerve_unlock_lightkeeper_leave_mark_room",
+                "position": {
+                  "x": -154.55,
+                  "y": -7.89,
+                  "z": 73.31
+                },
+                "map": {
+                  "normalizedName": "reserve"
+                }
+              },
+              {
+                "id": "rezerve_unlock_lightkeeper_leave_mark_room",
+                "position": {
+                  "x": 191.37,
+                  "y": -5.52,
+                  "z": -226.19
+                },
+                "map": {
+                  "normalizedName": "reserve"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "6389c8c5dbfd5e4b95197e6b",
+                "shortName": "Blue Folders"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "streets_unlock_lightkeeper_leave_mark_room",
+                "position": {
+                  "x": 188.76,
+                  "y": 0.91,
+                  "z": 226.49
+                },
+                "map": {
+                  "normalizedName": "streets-of-tarkov"
+                }
+              },
+              {
+                "id": "streets_unlock_lightkeeper_leave_mark_room",
+                "position": {
+                  "x": -131.02,
+                  "y": 9.85,
+                  "z": 270.78
+                },
+                "map": {
+                  "normalizedName": "streets-of-tarkov"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "6389c8c5dbfd5e4b95197e6b",
+                "shortName": "Blue Folders"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "customs_kord_leave_item_314",
+                "position": {
+                  "x": 184.41,
+                  "y": 6.86,
+                  "z": 183.39
+                },
+                "map": {
+                  "normalizedName": "customs"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "6389c8c5dbfd5e4b95197e6b",
+                "shortName": "Blue Folders"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "6a881bcf20dba6e9d70597a3",
+        "name": "To the Light - Bite the Dust",
+        "objectives": [
+          {
+            "zones": [],
+            "questItem": {
+              "id": "6a9154224064bf7f20085de6",
+              "shortName": "The Eye"
+            }
+          }
+        ]
+      },
+      {
+        "id": "6a8819620d25ca7b2908e14d",
+        "name": "To the Light - Dangerous Ambitions",
+        "objectives": [
+          {}
+        ]
+      },
+      {
+        "id": "6a88270efbd24b6243010e6d",
+        "name": "To the Light - Someone Called?",
+        "objectives": [
+          {}
+        ]
+      },
+      {
+        "id": "6a884d69d35a46046d0e808a",
+        "name": "To the Light - Fallen Bird",
+        "objectives": [
+          {}
+        ]
+      },
+      {
+        "id": "6a8820cb1f2b560baf0408a1",
+        "name": "To the Light - A Time to Throw Stones",
+        "objectives": [
+          {
+            "zones": []
+          }
+        ]
+      },
+      {
+        "id": "6a8852bc184783d23e047902",
+        "name": "To the Light - A Time to Gather Stones",
+        "objectives": [
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "6a354abe73339990030ca469",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a354aa56632508bd10476dc",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a354a9a9cd7a91b45027a89",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a354a7e6632508bd10476d8",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6a354a6f8d465a55c70065c8",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6a354a6240e6797a930312e5",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6a354a30652075cf460944c6",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a354a077e4ccdbe95005266",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6a3549435288a3fe6e085224",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a3548e72a963bcdd8098649",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68fb4157b280c103230e3b3c",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68fb4143a854bc7ae80fad3e",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68fb412b0760c7891606613e",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68fb41120760c7891606613c",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68f15e53103c5d9d4f022c78",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68f15e26f1aa7e100a0ca208",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68f15dbab2b53abd200b9378",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68f15cf222c8979ee308f495",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6662ea05f6259762c56f3189",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6662e9f37fa79a6d83730fa0",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6662e9cda7e0b43baa3d5f76",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6662e9aca7e0b43baa3d5f74",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68f153aa7da590b6df0515da",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68f0f662859ebec8d501b76a",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68f0f64f183146ea530330aa",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68f0f63c645c14a02104142a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68f0f60a121d878a2303eedb",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68df99c05d4e135b130392cc",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68df99b2f716906506098308",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68df99a614ca2428b2017cd8",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68df99975d4e135b130392ca",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68df9927a38a5e37d80df6c9",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68df991dbeba86572e097ceb",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68df991142e96f583d042b8a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68df9908972cf1e1ec07256a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "684181208d035f60230f63f9",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "684180ee9b6d80d840042e8a",
+                "shortName": "USEC"
+              },
+              {
+                "id": "684180bc51bf8645f7067bc8",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68418091b5b0c9e4c60f0e7a",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6764207f2fa5e32733055c4a",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6764202ae307804338014c1a",
+                "shortName": "USEC"
+              },
+              {
+                "id": "675dcb0545b1a2d108011b2b",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "675dc9d37ae1a8792107ca96",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "59f32c3b86f77472a31742f0",
+                "shortName": "USEC"
+              },
+              {
+                "id": "59f32bb586f774757e1e8442",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6ab60a62d60e0dec3e04ff2c",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab60a57615ae75bdd0e39ce",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6aa2d5ee11d6c6361804dd57",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5d3667ebebca605d8f6",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5af0b4e81daf20cd215",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6ab60a4d5c0779ba1e0aabad",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6aa2d585cfc9b36b300da06a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6ab60a252bc101093f05029f",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab2d6031c7d617b290dd2b0",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab2d68819b981e6870f35d3",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6aa2d55e0b4e81daf20cd212",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d537cfc9b36b300da067",
+                "shortName": "BEAR"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "6a8814d20d25ca7b2908e13e",
+        "name": "To the Light - Clip Their Wings",
+        "objectives": [
+          {
+            "zones": [
+              {
+                "id": "q14_8_2",
+                "position": {
+                  "x": -209.22,
+                  "y": 77.52,
+                  "z": -279.78
+                },
+                "map": {
+                  "normalizedName": "woods"
+                }
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "customs_unlock_lightkeeper_leave_item_shack",
+                "position": {
+                  "x": -25.8,
+                  "y": -3.67,
+                  "z": 45.39
+                },
+                "map": {
+                  "normalizedName": "woods"
+                }
+              }
+            ]
+          },
+          {},
+          {
+            "zones": [
+              {
+                "id": "customs_unlock_lightkeeper_leave_item_boxes",
+                "position": {
+                  "x": 226.65,
+                  "y": 8.36,
+                  "z": -20.36
+                },
+                "map": {
+                  "normalizedName": "customs"
+                }
+              }
+            ]
+          },
+          {},
+          {
+            "zones": [
+              {
+                "id": "shoreline_unlock_lightkeeper_leave_item_admin",
+                "position": {
+                  "x": -238.91,
+                  "y": 0.66,
+                  "z": -150.18
+                },
+                "map": {
+                  "normalizedName": "shoreline"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "5ae3280386f7742a41359364",
         "name": "Gunsmith - AS VAL",
         "objectives": [
           {}
+        ]
+      },
+      {
+        "id": "6aad73e67a336545ed0657f3",
+        "name": "New Beginning",
+        "objectives": [
+          {
+            "zones": []
+          },
+          {
+            "zones": []
+          },
+          {},
+          {},
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "655c652d60d0ac437100fed7",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "697cddb414e932098005748d",
+                "shortName": "Duck"
+              },
+              {
+                "id": "6841b6b674a3c16f5e03d653",
+                "shortName": "Origins"
+              },
+              {
+                "id": "68f11224197b61ffe703b16f",
+                "shortName": "Hardened"
+              },
+              {
+                "id": "68f26161b84c6e1f8a09d001",
+                "shortName": "Escape"
+              },
+              {
+                "id": "68f26124b84c6e1f8a09cfff",
+                "shortName": "Tank"
+              },
+              {
+                "id": "655c663a6689c676ce57af85",
+                "shortName": "USEC"
+              },
+              {
+                "id": "66572b8d80b1cd4b6a67847f",
+                "shortName": "Den"
+              }
+            ]
+          },
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "655c66e40b2de553b618d4b8",
+                "shortName": "Mutkevich"
+              },
+              {
+                "id": "655c67782a1356436041c9c5",
+                "shortName": "Ryzhy"
+              },
+              {
+                "id": "68f261f6928cd23ddf0471fd",
+                "shortName": "Mastichin"
+              },
+              {
+                "id": "68f260d7b84c6e1f8a09cffd",
+                "shortName": "Cat"
+              },
+              {
+                "id": "690c70a2a1461a01d605a1bd",
+                "shortName": "Elvisvista"
+              },
+              {
+                "id": "655c673673a43e23e857aebd",
+                "shortName": "Scav"
+              }
+            ]
+          },
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "66572c82ad599021091c6118",
+                "shortName": "Killa"
+              },
+              {
+                "id": "655c67ab0d37ca5135388f4b",
+                "shortName": "Ded Moroz"
+              },
+              {
+                "id": "655c669103999d3c810c025b",
+                "shortName": "Cultist"
+              },
+              {
+                "id": "66572be36a723f7f005a066e",
+                "shortName": "Reshala"
+              },
+              {
+                "id": "66572cbdad599021091c611a",
+                "shortName": "Tagilla"
+              }
+            ]
+          },
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "68f2608301fb9de974058be6",
+                "shortName": "BTR"
+              },
+              {
+                "id": "68f25da3b84c6e1f8a09cffb",
+                "shortName": "Fence"
+              },
+              {
+                "id": "68f25faa22c8979ee308f4da",
+                "shortName": "Jaeger"
+              },
+              {
+                "id": "68f25fdf928cd23ddf0471fb",
+                "shortName": "Lightkeeper"
+              },
+              {
+                "id": "68f25f1201fb9de974058be4",
+                "shortName": "Mechanic"
+              },
+              {
+                "id": "68f25eef19a2b503d70dc291",
+                "shortName": "Peacekeeper"
+              },
+              {
+                "id": "68f25c64b2b53abd200b954f",
+                "shortName": "Prapor"
+              },
+              {
+                "id": "68f25f3a5d977110860c3350",
+                "shortName": "Ragman"
+              },
+              {
+                "id": "68f26063b2b53abd200b9553",
+                "shortName": "Ref"
+              },
+              {
+                "id": "68f25eba19a2b503d70dc28f",
+                "shortName": "Skier"
+              },
+              {
+                "id": "68f25ce9b2b53abd200b9551",
+                "shortName": "Therapist"
+              }
+            ]
+          }
         ]
       },
       {
@@ -7513,6 +8579,17 @@
                 "map": {
                   "normalizedName": "the-lab"
                 }
+              },
+              {
+                "id": "Server_room",
+                "position": {
+                  "x": -127.06,
+                  "y": 5.22,
+                  "z": -309.28
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
+                }
               }
             ]
           },
@@ -7531,6 +8608,17 @@
                 "map": {
                   "normalizedName": "the-lab"
                 }
+              },
+              {
+                "id": "Transits_streets",
+                "position": {
+                  "x": -169.96,
+                  "y": 0.91,
+                  "z": -419.24
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
+                }
               }
             ]
           },
@@ -7546,6 +8634,17 @@
                 "map": {
                   "normalizedName": "the-lab"
                 }
+              },
+              {
+                "id": "Dome",
+                "position": {
+                  "x": -172.44,
+                  "y": 1.12,
+                  "z": -370.93
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
+                }
               }
             ]
           },
@@ -7560,6 +8659,17 @@
                 },
                 "map": {
                   "normalizedName": "the-lab"
+                }
+              },
+              {
+                "id": "Control_room",
+                "position": {
+                  "x": -170.76,
+                  "y": 5.11,
+                  "z": -283.12
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
                 }
               }
             ]
@@ -7608,6 +8718,28 @@
                 },
                 "map": {
                   "normalizedName": "the-lab"
+                }
+              },
+              {
+                "id": "labs_leave_item_healthy",
+                "position": {
+                  "x": -131.95,
+                  "y": 5.41,
+                  "z": -336.87
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
+                }
+              },
+              {
+                "id": "labs_leave_item_healthy",
+                "position": {
+                  "x": -131.95,
+                  "y": 5.41,
+                  "z": -336.87
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
                 }
               }
             ],
@@ -9718,16 +10850,6 @@
         ]
       },
       {
-        "id": "67af4c1d8c9482eca103e477",
-        "name": "Consolation Prize",
-        "objectives": [
-          {},
-          {
-            "zones": []
-          }
-        ]
-      },
-      {
         "id": "67af4c1405c58dc6f7056667",
         "name": "Profitable Venture",
         "objectives": [
@@ -10056,9 +11178,9 @@
               {
                 "id": "case_extraction",
                 "position": {
-                  "x": 41.7418137,
-                  "y": 5.448181,
-                  "z": 40.8179
+                  "x": 41.74,
+                  "y": 5.45,
+                  "z": 40.82
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -10099,9 +11221,9 @@
               {
                 "id": "locked_office",
                 "position": {
-                  "x": 30.131813,
-                  "y": 8.718182,
-                  "z": 38.8869
+                  "x": 30.13,
+                  "y": 8.72,
+                  "z": 38.89
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -10251,6 +11373,17 @@
                 "map": {
                   "normalizedName": "factory"
                 }
+              },
+              {
+                "id": "factory_gas_leave_item",
+                "position": {
+                  "x": 27.72,
+                  "y": 4.55,
+                  "z": -31.87
+                },
+                "map": {
+                  "normalizedName": "night-factory"
+                }
               }
             ],
             "items": [
@@ -10271,6 +11404,17 @@
                 },
                 "map": {
                   "normalizedName": "factory"
+                }
+              },
+              {
+                "id": "factory_gas_visit_place",
+                "position": {
+                  "x": 40.29,
+                  "y": 1.09,
+                  "z": -11.64
+                },
+                "map": {
+                  "normalizedName": "night-factory"
                 }
               }
             ]
@@ -11749,9 +12893,9 @@
               {
                 "id": "place_SADOVOD_01_1",
                 "position": {
-                  "x": 68.193,
-                  "y": 1.059,
-                  "z": -7.383
+                  "x": 68.19,
+                  "y": 1.06,
+                  "z": -7.38
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -11760,9 +12904,9 @@
               {
                 "id": "place_SADOVOD_01_1",
                 "position": {
-                  "x": 68.193,
-                  "y": 1.059,
-                  "z": -7.383
+                  "x": 68.19,
+                  "y": 1.06,
+                  "z": -7.38
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -11803,9 +12947,9 @@
               {
                 "id": "place_SADOVOD_01_2",
                 "position": {
-                  "x": 60.076,
-                  "y": 1.093,
-                  "z": -48.389
+                  "x": 60.08,
+                  "y": 1.09,
+                  "z": -48.39
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -11814,9 +12958,9 @@
               {
                 "id": "place_SADOVOD_01_2",
                 "position": {
-                  "x": 60.076,
-                  "y": 1.093,
-                  "z": -48.389
+                  "x": 60.08,
+                  "y": 1.09,
+                  "z": -48.39
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -12046,9 +13190,9 @@
               {
                 "id": "place_pacemaker_SCOUT_01",
                 "position": {
-                  "x": 66.665,
-                  "y": -1.676,
-                  "z": -28.878
+                  "x": 66.67,
+                  "y": -1.68,
+                  "z": -28.88
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -12072,9 +13216,9 @@
               {
                 "id": "place_pacemaker_SCOUT_02",
                 "position": {
-                  "x": -53.107,
-                  "y": 2.292,
-                  "z": 58.188
+                  "x": -53.11,
+                  "y": 2.29,
+                  "z": 58.19
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -12098,8 +13242,8 @@
               {
                 "id": "place_pacemaker_SCOUT_03",
                 "position": {
-                  "x": 59.698,
-                  "y": 1.163,
+                  "x": 59.7,
+                  "y": 1.16,
                   "z": 56.98
                 },
                 "map": {
@@ -12125,8 +13269,8 @@
                 "id": "place_pacemaker_SCOUT_04",
                 "position": {
                   "x": -18.4,
-                  "y": 1.16133332,
-                  "z": -49.022
+                  "y": 1.16,
+                  "z": -49.02
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -15916,6 +17060,17 @@
                 "map": {
                   "normalizedName": "the-lab"
                 }
+              },
+              {
+                "id": "peace_027_area",
+                "position": {
+                  "x": -131.95,
+                  "y": 5.41,
+                  "z": -336.87
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
+                }
               }
             ]
           },
@@ -15946,8 +17101,7 @@
                 }
               }
             ]
-          },
-          {}
+          }
         ]
       },
       {
@@ -16419,6 +17573,98 @@
               {
                 "id": "68f0f63c645c14a02104142a",
                 "shortName": "BEAR"
+              },
+              {
+                "id": "68fb41120760c7891606613c",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6662e9aca7e0b43baa3d5f74",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68fb412b0760c7891606613e",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6662e9cda7e0b43baa3d5f76",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "59f32bb586f774757e1e8442",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a3549435288a3fe6e085224",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68f15e26f1aa7e100a0ca208",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68f15cf222c8979ee308f495",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68df9908972cf1e1ec07256a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68df991142e96f583d042b8a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68df991dbeba86572e097ceb",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68df9927a38a5e37d80df6c9",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "68f153aa7da590b6df0515da",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d537cfc9b36b300da067",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d55e0b4e81daf20cd212",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d585cfc9b36b300da06a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5af0b4e81daf20cd215",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5d3667ebebca605d8f6",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5ee11d6c6361804dd57",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a354abe73339990030ca469",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a354aa56632508bd10476dc",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a354a9a9cd7a91b45027a89",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6a354a30652075cf460944c6",
+                "shortName": "BEAR"
               }
             ]
           },
@@ -16448,8 +17694,95 @@
               {
                 "id": "68f0f662859ebec8d501b76a",
                 "shortName": "USEC"
+              },
+              {
+                "id": "68fb4143a854bc7ae80fad3e",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6662e9f37fa79a6d83730fa0",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68fb4157b280c103230e3b3c",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6662ea05f6259762c56f3189",
+                "shortName": "USEC"
+              },
+              {
+                "id": "59f32c3b86f77472a31742f0",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6a3548e72a963bcdd8098649",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68f15e53103c5d9d4f022c78",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68f15dbab2b53abd200b9378",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68df99975d4e135b130392ca",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68df99a614ca2428b2017cd8",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68df99b2f716906506098308",
+                "shortName": "USEC"
+              },
+              {
+                "id": "68df99c05d4e135b130392cc",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab2d6031c7d617b290dd2b0",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab2d68819b981e6870f35d3",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab60a252bc101093f05029f",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab60a4d5c0779ba1e0aabad",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab60a57615ae75bdd0e39ce",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab60a62d60e0dec3e04ff2c",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6a354a7e6632508bd10476d8",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6a354a6f8d465a55c70065c8",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6a354a077e4ccdbe95005266",
+                "shortName": "USEC"
               }
             ]
+          },
+          {
+            "zones": []
           }
         ]
       },
@@ -16870,6 +18203,30 @@
               },
               {
                 "id": "6a354abe73339990030ca469",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5ee11d6c6361804dd57",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5d3667ebebca605d8f6",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5af0b4e81daf20cd215",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d585cfc9b36b300da06a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d55e0b4e81daf20cd212",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d537cfc9b36b300da067",
                 "shortName": "BEAR"
               }
             ]
@@ -17505,13 +18862,7 @@
             "zones": []
           },
           {
-            "zones": [],
-            "items": [
-              {
-                "id": "624c0b3340357b5f566e8766",
-                "shortName": "Yellow"
-              }
-            ]
+            "zones": []
           },
           {
             "zones": [
@@ -17536,7 +18887,19 @@
         "name": "Return the Favor",
         "objectives": [
           {
-            "zones": []
+            "zones": [
+              {
+                "id": "quest_zone_keeper5",
+                "position": {
+                  "x": -185,
+                  "y": 45.7,
+                  "z": -292.7
+                },
+                "map": {
+                  "normalizedName": "woods"
+                }
+              }
+            ]
           },
           {
             "zones": [
@@ -17589,33 +18952,11 @@
           {
             "zones": [
               {
-                "id": "place_merch_022_1",
+                "id": "quest_zone_keeper6_kiba_kill",
                 "position": {
-                  "x": -19.36,
-                  "y": 33.15,
-                  "z": -239.9
-                },
-                "map": {
-                  "normalizedName": "interchange"
-                }
-              },
-              {
-                "id": "place_merch_022_2",
-                "position": {
-                  "x": -19.36,
-                  "y": 33.15,
-                  "z": 129.34
-                },
-                "map": {
-                  "normalizedName": "interchange"
-                }
-              },
-              {
-                "id": "place_merch_022_3",
-                "position": {
-                  "x": -40.71,
-                  "y": 33.15,
-                  "z": -54.56
+                  "x": -9.44,
+                  "y": 30.6,
+                  "z": -33.71
                 },
                 "map": {
                   "normalizedName": "interchange"
@@ -17685,7 +19026,8 @@
                 "shortName": "TP"
               }
             ]
-          }
+          },
+          {}
         ]
       },
       {
@@ -17707,6 +19049,17 @@
                 "map": {
                   "normalizedName": "the-lab"
                 }
+              },
+              {
+                "id": "quest_zone_keeper7_saferoom",
+                "position": {
+                  "x": -182.87,
+                  "y": 1.29,
+                  "z": -312.88
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
+                }
               }
             ]
           },
@@ -17721,6 +19074,17 @@
                 },
                 "map": {
                   "normalizedName": "the-lab"
+                }
+              },
+              {
+                "id": "quest_zone_keeper7_test",
+                "position": {
+                  "x": -131.54,
+                  "y": 1,
+                  "z": -357.84
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
                 }
               }
             ]
@@ -17871,13 +19235,15 @@
                 "shortName": "REAP-IR"
               }
             ]
-          }
+          },
+          {}
         ]
       },
       {
         "id": "6396701b9113f06a7c3b2379",
         "name": "Make an Impression",
         "objectives": [
+          {},
           {
             "zones": []
           }
@@ -17901,27 +19267,6 @@
                 }
               }
             ]
-          },
-          {
-            "zones": [],
-            "items": [
-              {
-                "id": "5991b51486f77447b112d44f",
-                "shortName": "MS2000"
-              }
-            ]
-          },
-          {
-            "zones": [],
-            "items": [
-              {
-                "id": "624c0b3340357b5f566e8766",
-                "shortName": "Yellow"
-              }
-            ]
-          },
-          {
-            "zones": []
           },
           {
             "zones": []
@@ -17955,7 +19300,8 @@
                 }
               }
             ]
-          }
+          },
+          {}
         ]
       },
       {
@@ -18752,18 +20098,7 @@
                 "id": "Sandbox_3_Vino_exploration",
                 "position": {
                   "x": 117.06,
-                  "y": 24.228,
-                  "z": 26.86
-                },
-                "map": {
-                  "normalizedName": "ground-zero-21"
-                }
-              },
-              {
-                "id": "Sandbox_3_Vino_exploration",
-                "position": {
-                  "x": 117.06,
-                  "y": 24.228,
+                  "y": 24.23,
                   "z": 26.86
                 },
                 "map": {
@@ -19483,7 +20818,7 @@
                 "position": {
                   "x": 19.81,
                   "y": -2.56,
-                  "z": 46.84
+                  "z": 3.3
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -19517,6 +20852,17 @@
                   "x": 64.99,
                   "y": -2.99,
                   "z": 13.58
+                },
+                "map": {
+                  "normalizedName": "night-factory"
+                }
+              },
+              {
+                "id": "nf2024_4_zone_kill1",
+                "position": {
+                  "x": 19.81,
+                  "y": -2.56,
+                  "z": 46.84
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -19566,9 +20912,9 @@
               {
                 "id": "nf2024_7_1",
                 "position": {
-                  "x": 63.612,
+                  "x": 63.61,
                   "y": 6.44,
-                  "z": 35.114
+                  "z": 35.11
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -19598,9 +20944,9 @@
               {
                 "id": "nf2024_7_2",
                 "position": {
-                  "x": -5.474,
-                  "y": 5.776,
-                  "z": -32.477
+                  "x": -5.47,
+                  "y": 5.78,
+                  "z": -32.48
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -19630,9 +20976,9 @@
               {
                 "id": "nf2024_7_3",
                 "position": {
-                  "x": -24.441,
-                  "y": 6.197,
-                  "z": 60.426
+                  "x": -24.44,
+                  "y": 6.2,
+                  "z": 60.43
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -19678,9 +21024,9 @@
               {
                 "id": "Prospect_mira",
                 "position": {
-                  "x": 172.43,
+                  "x": 205.37,
                   "y": 17.31,
-                  "z": 64.7
+                  "z": 36.81
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -19704,9 +21050,9 @@
               {
                 "id": "Transits_to_streets",
                 "position": {
-                  "x": 222.829117,
-                  "y": 15.993,
-                  "z": 65.72
+                  "x": 227.45,
+                  "y": 16.99,
+                  "z": 66.5
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -19744,9 +21090,9 @@
               {
                 "id": "Place_accurate_tools",
                 "position": {
-                  "x": 27.89,
+                  "x": 28.13,
                   "y": 1.15,
-                  "z": -32.8899155
+                  "z": -34.37
                 },
                 "map": {
                   "normalizedName": "night-factory"
@@ -19857,9 +21203,9 @@
               {
                 "id": "Sandbox_mine_quest",
                 "position": {
-                  "x": 60.3543625,
-                  "y": 23.7417164,
-                  "z": 170.889557
+                  "x": 59.46,
+                  "y": 24.29,
+                  "z": 172.85
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -33471,6 +34817,54 @@
               {
                 "id": "6a461c41ec88c6b9a509fb17",
                 "shortName": "BD"
+              },
+              {
+                "id": "6aa2d585cfc9b36b300da06a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5af0b4e81daf20cd215",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6ab60a252bc101093f05029f",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab60a4d5c0779ba1e0aabad",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6aa2d537cfc9b36b300da067",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d55e0b4e81daf20cd212",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5d3667ebebca605d8f6",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6ab2d6031c7d617b290dd2b0",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab2d68819b981e6870f35d3",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6aa2d5ee11d6c6361804dd57",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6ab60a57615ae75bdd0e39ce",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab60a62d60e0dec3e04ff2c",
+                "shortName": "USEC"
               }
             ]
           },
@@ -60881,6 +62275,54 @@
               {
                 "id": "6a461c41ec88c6b9a509fb17",
                 "shortName": "BD"
+              },
+              {
+                "id": "6aa2d585cfc9b36b300da06a",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5af0b4e81daf20cd215",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6ab60a252bc101093f05029f",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab60a4d5c0779ba1e0aabad",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6aa2d537cfc9b36b300da067",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d55e0b4e81daf20cd212",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6aa2d5d3667ebebca605d8f6",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6ab2d6031c7d617b290dd2b0",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab2d68819b981e6870f35d3",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6aa2d5ee11d6c6361804dd57",
+                "shortName": "BEAR"
+              },
+              {
+                "id": "6ab60a57615ae75bdd0e39ce",
+                "shortName": "USEC"
+              },
+              {
+                "id": "6ab60a62d60e0dec3e04ff2c",
+                "shortName": "USEC"
               }
             ]
           }
@@ -75847,9 +77289,9 @@
               {
                 "id": "event_labyrinth_01_mech_place_01",
                 "position": {
-                  "x": 55.26,
+                  "x": 89.19,
                   "y": 23.79,
-                  "z": 252.75
+                  "z": 224.86
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -75893,9 +77335,9 @@
               {
                 "id": "event_labyrinth_02_mech_place_01",
                 "position": {
-                  "x": -15.4,
+                  "x": 18.53,
                   "y": 23.79,
-                  "z": 68.9
+                  "z": 41.01
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -76097,6 +77539,16 @@
                 "shortName": "Moonshine"
               }
             ]
+          }
+        ]
+      },
+      {
+        "id": "67af4c1d8c9482eca103e477",
+        "name": "Consolation Prize",
+        "objectives": [
+          {},
+          {
+            "zones": []
           }
         ]
       },
@@ -76658,15 +78110,143 @@
         ]
       },
       {
-        "id": "61e6e60c5ca3b3783662be27",
-        "name": "Compensation for Damage - Wergild",
+        "id": "62614836f7308432be1d44cc",
+        "name": "Make Amends - Sweep Up",
         "objectives": [
+          {
+            "zones": []
+          }
+        ]
+      },
+      {
+        "id": "6391d912f8e5dd32bf4e3ab2",
+        "name": "Make Amends",
+        "objectives": [
+          {
+            "zones": [],
+            "questItem": {
+              "id": "6331bb0d1aa9f42b804997a6",
+              "shortName": "V3 Flash"
+            }
+          },
           {
             "zones": [],
             "items": [
               {
-                "id": "5449016a4bdc2d6f028b456f",
-                "shortName": "RUB"
+                "id": "62e910aaf957f2915e0a5e36",
+                "shortName": "DSPT"
+              }
+            ]
+          },
+          {
+            "zones": [],
+            "questItem": {
+              "id": "6331bb0d1aa9f42b804997a6",
+              "shortName": "V3 Flash"
+            }
+          },
+          {
+            "zones": [
+              {
+                "id": "meh_50_visit_area_check_1",
+                "position": {
+                  "x": 442.23,
+                  "y": 24.11,
+                  "z": 460.69
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "626148334149f1149b5b12ca",
+        "name": "Make Amends - Security",
+        "objectives": [
+          {
+            "zones": [
+              {
+                "id": "meh_53_wificamera_area_mark_1",
+                "position": {
+                  "x": -12.22,
+                  "y": 7.32,
+                  "z": -306.14
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "meh_53_wificamera_area_mark_2",
+                "position": {
+                  "x": -195.28,
+                  "y": 6.15,
+                  "z": -431.19
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "meh_53_wificamera_area_mark_3",
+                "position": {
+                  "x": 83.14,
+                  "y": 6.15,
+                  "z": -557.8
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
+              }
+            ]
+          },
+          {
+            "zones": [
+              {
+                "id": "meh_53_wificamera_area_mark_4",
+                "position": {
+                  "x": -77.33,
+                  "y": 12.01,
+                  "z": -790.08
+                },
+                "map": {
+                  "normalizedName": "lighthouse"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
               }
             ]
           }
@@ -76682,6 +78262,73 @@
               {
                 "id": "69bb435ff609db77390b0e25",
                 "shortName": "Aceso Xpress"
+              }
+            ]
+          },
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "69bb435ff609db77390b0e25",
+                "shortName": "Aceso Xpress"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "69e5583240c3e6c8ba0edbd5",
+        "name": "Wiring the Vessel",
+        "objectives": [
+          {
+            "zones": []
+          },
+          {
+            "zones": []
+          },
+          {
+            "zones": []
+          },
+          {
+            "zones": [
+              {
+                "id": "install_device",
+                "position": {
+                  "x": -0.23,
+                  "y": 16.01,
+                  "z": 31.74
+                },
+                "map": {
+                  "normalizedName": "icebreaker"
+                }
+              },
+              {
+                "id": "install_device",
+                "position": {
+                  "x": -2.69,
+                  "y": 16.01,
+                  "z": 31.44
+                },
+                "map": {
+                  "normalizedName": "icebreaker"
+                }
+              },
+              {
+                "id": "install_device",
+                "position": {
+                  "x": 2.47,
+                  "y": 16.01,
+                  "z": 31.59
+                },
+                "map": {
+                  "normalizedName": "icebreaker"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "68e63a53371639e1e4004b6e",
+                "shortName": "LAN hack"
               }
             ]
           }
@@ -76708,44 +78355,102 @@
         ]
       },
       {
-        "id": "69e5583240c3e6c8ba0edbd5",
-        "name": "Wiring the Vessel",
+        "id": "61e6e60c5ca3b3783662be27",
+        "name": "Compensation for Damage - Wergild",
         "objectives": [
           {
             "zones": [],
             "items": [
               {
-                "id": "590c2e1186f77425357b6124",
-                "shortName": "Toolset"
+                "id": "5449016a4bdc2d6f028b456f",
+                "shortName": "RUB"
               }
             ]
+          }
+        ]
+      },
+      {
+        "id": "6261483ac48e6c62a440fab7",
+        "name": "Make Amends - Software",
+        "objectives": [
+          {
+            "zones": [],
+            "items": [
+              {
+                "id": "590c621186f774138d11ea29",
+                "shortName": "Flash drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "6261483dc4874104f230c0cd",
+        "name": "Make Amends - Quarantine",
+        "objectives": [
+          {
+            "zones": [
+              {
+                "id": "meh_56_wifi_area_mark_1",
+                "position": {
+                  "x": -129.05,
+                  "y": 1.6,
+                  "z": -358.51
+                },
+                "map": {
+                  "normalizedName": "the-lab"
+                }
+              },
+              {
+                "id": "meh_56_wifi_area_mark_1",
+                "position": {
+                  "x": -129.05,
+                  "y": 1.6,
+                  "z": -358.51
+                },
+                "map": {
+                  "normalizedName": "the-lab-dark"
+                }
+              }
+            ],
+            "items": [
+              {
+                "id": "5b4391a586f7745321235ab2",
+                "shortName": "Camera"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "6391d9144b15ca31f76bc323",
+        "name": "Make Amends",
+        "objectives": [
+          {
+            "zones": [],
+            "questItem": {
+              "id": "6331bb0d1aa9f42b804997a6",
+              "shortName": "V3 Flash"
+            }
           },
           {
             "zones": [],
             "items": [
               {
-                "id": "590c2e1186f77425357b6124",
-                "shortName": "Toolset"
+                "id": "62e910aaf957f2915e0a5e36",
+                "shortName": "DSPT"
               }
             ]
           },
           {
             "zones": [],
-            "items": [
-              {
-                "id": "590c2e1186f77425357b6124",
-                "shortName": "Toolset"
-              }
-            ]
+            "questItem": {
+              "id": "6331bb0d1aa9f42b804997a6",
+              "shortName": "V3 Flash"
+            }
           },
           {
-            "zones": [],
-            "items": [
-              {
-                "id": "68e63a53371639e1e4004b6e",
-                "shortName": "LAN hack"
-              }
-            ]
+            "zones": []
           }
         ]
       },
@@ -77163,28 +78868,6 @@
                 }
               },
               {
-                "id": "streets_unlock_lightkeeper_leave_mark_room",
-                "position": {
-                  "x": -131.02,
-                  "y": 9.85,
-                  "z": 270.78
-                },
-                "map": {
-                  "normalizedName": "streets-of-tarkov"
-                }
-              },
-              {
-                "id": "streets_unlock_lightkeeper_leave_mark_room",
-                "position": {
-                  "x": 188.76,
-                  "y": 0.91,
-                  "z": 226.49
-                },
-                "map": {
-                  "normalizedName": "streets-of-tarkov"
-                }
-              },
-              {
                 "id": "taah_0_1_visit",
                 "position": {
                   "x": -131.35,
@@ -77515,55 +79198,11 @@
                 }
               },
               {
-                "id": "customs_kord_leave_item_314",
-                "position": {
-                  "x": 184.41,
-                  "y": 6.86,
-                  "z": 183.39
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
                 "id": "customs_ragman_gps_trailer_park",
                 "position": {
                   "x": -325.93,
                   "y": 2.73,
                   "z": -232.28
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "customs_unlock_lightkeeper_flare",
-                "position": {
-                  "x": 30.02,
-                  "y": 4.35,
-                  "z": 138.23
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "customs_unlock_lightkeeper_leave_item_boxes",
-                "position": {
-                  "x": 226.65,
-                  "y": 8.36,
-                  "z": -20.36
-                },
-                "map": {
-                  "normalizedName": "customs"
-                }
-              },
-              {
-                "id": "customs_unlock_lightkeeper_leave_item_magazine",
-                "position": {
-                  "x": 11.8,
-                  "y": 0.2,
-                  "z": 37.62
                 },
                 "map": {
                   "normalizedName": "customs"
@@ -79946,17 +81585,6 @@
                 }
               },
               {
-                "id": "install_device",
-                "position": {
-                  "x": -2.69,
-                  "y": 16.01,
-                  "z": 31.44
-                },
-                "map": {
-                  "normalizedName": "icebreaker"
-                }
-              },
-              {
                 "id": "roof_engine_room_led",
                 "position": {
                   "x": -10.81,
@@ -80116,28 +81744,6 @@
                   "x": -162.32,
                   "y": 5.1,
                   "z": -347.92
-                },
-                "map": {
-                  "normalizedName": "the-lab"
-                }
-              },
-              {
-                "id": "labs_leave_item_deza",
-                "position": {
-                  "x": -183.35,
-                  "y": 1.44,
-                  "z": -327.75
-                },
-                "map": {
-                  "normalizedName": "the-lab"
-                }
-              },
-              {
-                "id": "meh_56_wifi_area_mark_1",
-                "position": {
-                  "x": -129.05,
-                  "y": 1.6,
-                  "z": -358.51
                 },
                 "map": {
                   "normalizedName": "the-lab"
@@ -81112,105 +82718,6 @@
                 }
               },
               {
-                "id": "lighthouse_leaveitem_platform_02",
-                "position": {
-                  "x": 12.51,
-                  "y": 12.8,
-                  "z": -895.51
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "lighthouse_leaveitem_platform_03",
-                "position": {
-                  "x": 10.99,
-                  "y": 13.13,
-                  "z": -853.62
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "lighthouse_leaveitem_transit_woods",
-                "position": {
-                  "x": 99.02,
-                  "y": 5.51,
-                  "z": -931.68
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "lighthouse_ms_cache_01",
-                "position": {
-                  "x": -303.83,
-                  "y": 8.55,
-                  "z": -216.94
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "lighthouse_ms_cache_01",
-                "position": {
-                  "x": -158.72,
-                  "y": 1.59,
-                  "z": -378.42
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "lighthouse_ms_cache_01",
-                "position": {
-                  "x": -37.78,
-                  "y": 1.39,
-                  "z": -384.84
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "lighthouse_ms_cache_02",
-                "position": {
-                  "x": -430.67,
-                  "y": 26.25,
-                  "z": -326.38
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "lighthouse_ms_cache_02",
-                "position": {
-                  "x": -414.75,
-                  "y": 22.71,
-                  "z": -276.74
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "lighthouse_ms_cache_03",
-                "position": {
-                  "x": 182.36,
-                  "y": 1.12,
-                  "z": -486.72
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
                 "id": "meh_42_radio_area_mark_1",
                 "position": {
                   "x": -94.62,
@@ -81271,61 +82778,6 @@
                   "x": 119.3,
                   "y": 2.15,
                   "z": 520.76
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "meh_50_visit_area_check_1",
-                "position": {
-                  "x": 442.23,
-                  "y": 24.11,
-                  "z": 460.69
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "meh_53_wificamera_area_mark_1",
-                "position": {
-                  "x": -12.22,
-                  "y": 7.32,
-                  "z": -306.14
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "meh_53_wificamera_area_mark_2",
-                "position": {
-                  "x": -195.28,
-                  "y": 6.15,
-                  "z": -431.19
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "meh_53_wificamera_area_mark_3",
-                "position": {
-                  "x": 83.14,
-                  "y": 6.15,
-                  "z": -557.8
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "meh_53_wificamera_area_mark_4",
-                "position": {
-                  "x": -77.33,
-                  "y": 12.01,
-                  "z": -790.08
                 },
                 "map": {
                   "normalizedName": "lighthouse"
@@ -81546,28 +82998,6 @@
                   "x": 423.33,
                   "y": 22.64,
                   "z": 476.89
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "qlight_mark_vech5",
-                "position": {
-                  "x": 187.4,
-                  "y": 1.28,
-                  "z": -709.75
-                },
-                "map": {
-                  "normalizedName": "lighthouse"
-                }
-              },
-              {
-                "id": "qlight_mark_vech6",
-                "position": {
-                  "x": 8.42,
-                  "y": 7.42,
-                  "z": 173.83
                 },
                 "map": {
                   "normalizedName": "lighthouse"
@@ -82091,39 +83521,6 @@
                 }
               },
               {
-                "id": "rezerve_unlock_lightkeeper_leave_mark_room",
-                "position": {
-                  "x": -154.55,
-                  "y": -7.89,
-                  "z": 73.31
-                },
-                "map": {
-                  "normalizedName": "reserve"
-                }
-              },
-              {
-                "id": "rezerve_unlock_lightkeeper_leave_mark_room",
-                "position": {
-                  "x": -122.57,
-                  "y": -13.86,
-                  "z": 28.28
-                },
-                "map": {
-                  "normalizedName": "reserve"
-                }
-              },
-              {
-                "id": "rezerve_unlock_lightkeeper_leave_mark_room",
-                "position": {
-                  "x": 191.37,
-                  "y": -5.52,
-                  "z": -226.19
-                },
-                "map": {
-                  "normalizedName": "reserve"
-                }
-              },
-              {
                 "id": "taah_0_1_visit",
                 "position": {
                   "x": -154.65,
@@ -82426,39 +83823,6 @@
                   "x": 234.31,
                   "y": 17.37,
                   "z": 68.33
-                },
-                "map": {
-                  "normalizedName": "ground-zero-21"
-                }
-              },
-              {
-                "id": "Prospect_mira",
-                "position": {
-                  "x": 205.37,
-                  "y": 17.31,
-                  "z": 36.81
-                },
-                "map": {
-                  "normalizedName": "ground-zero-21"
-                }
-              },
-              {
-                "id": "event_labyrinth_01_mech_place_01",
-                "position": {
-                  "x": 89.19,
-                  "y": 23.79,
-                  "z": 224.86
-                },
-                "map": {
-                  "normalizedName": "ground-zero-21"
-                }
-              },
-              {
-                "id": "event_labyrinth_02_mech_place_01",
-                "position": {
-                  "x": 18.53,
-                  "y": 23.79,
-                  "z": 41.01
                 },
                 "map": {
                   "normalizedName": "ground-zero-21"
@@ -83136,17 +84500,6 @@
                 }
               },
               {
-                "id": "quest_zone_keeper6_kiba_kill",
-                "position": {
-                  "x": -9.44,
-                  "y": 30.6,
-                  "z": -33.71
-                },
-                "map": {
-                  "normalizedName": "interchange"
-                }
-              },
-              {
                 "id": "shorl_exit_safe_room_opt",
                 "position": {
                   "x": -51.68,
@@ -83515,17 +84868,6 @@
                   "x": 226.97,
                   "y": 25.08,
                   "z": -712.33
-                },
-                "map": {
-                  "normalizedName": "woods"
-                }
-              },
-              {
-                "id": "customs_unlock_lightkeeper_leave_item_shack",
-                "position": {
-                  "x": -25.8,
-                  "y": -3.67,
-                  "z": 45.39
                 },
                 "map": {
                   "normalizedName": "woods"
@@ -83955,17 +85297,6 @@
                   "x": -174.29,
                   "y": 50.75,
                   "z": -232.56
-                },
-                "map": {
-                  "normalizedName": "woods"
-                }
-              },
-              {
-                "id": "quest_zone_keeper5",
-                "position": {
-                  "x": -185.0,
-                  "y": 45.7,
-                  "z": -292.7
                 },
                 "map": {
                   "normalizedName": "woods"
@@ -84621,17 +85952,6 @@
                 }
               },
               {
-                "id": "shoreline_unlock_lightkeeper_leave_item_admin",
-                "position": {
-                  "x": -238.91,
-                  "y": 0.66,
-                  "z": -150.18
-                },
-                "map": {
-                  "normalizedName": "shoreline"
-                }
-              },
-              {
                 "id": "taah_6_1_visit",
                 "position": {
                   "x": -709.35,
@@ -84710,6 +86030,8 @@
       "6a763df2161e4b45b1015663": "A Familiar Face...",
       "6a763f35ce9a947b4d0918b6": "Scope the Clearing",
       "6a764462e432ba0a190a7fe9": "Ease the Move",
+      "6a76466e752258ce02073d07": "Cut Down to the Root",
+      "6a885ad91006f9d30a0ed61b": "Preserve a Valuable Piece",
       "596a204686f774576d4c95de": "Sanitary Standards - Part 2",
       "5a03153686f77442d90e2171": "One-Way Ticket",
       "5a27b75b86f7742e97191958": "Fishing Gear",
@@ -84773,6 +86095,7 @@
       "5a03173786f77451cb427172": "Spa Tour - Part 2",
       "63913715f8e5dd32bf4e3aaa": "Broadcast - Part 2",
       "666314b0acf8442f8b0531a1": "Hell on Earth - Part 1",
+      "666314b2a9290f9e0806cca3": "Hell on Earth - Part 2",
       "666314b696a9349baa021bac": "Quality Standard",
       "666314b8312343839d032d24": "Airmail",
       "666314bafd5ca9577902e03a": "The Good Times - Part 2",
@@ -84816,11 +86139,11 @@
       "5a27bb5986f7741dfb660900": "Cargo X - Part 3",
       "5a27bc3686f7741c73584026": "Wet Job - Part 4",
       "5d25e48d86f77408251c4bfb": "Shady Business",
+      "6aad73ddedf6e9696e0f60d4": "New Beginning",
       "59c50c8886f7745fed3193bf": "The Punisher - Part 3",
       "5ede55112c95834b583f052a": "The Bunker",
       "60896bca6ee58f38c417d4f2": "No Place for Renegades",
       "6179ac7511973d018217d0b9": "Easy Job",
-      "666314b2a9290f9e0806cca3": "Hell on Earth - Part 2",
       "5ede567cfa6dc072ce15d6e3": "The Bunker - Part 2",
       "6179acbdc760af5ad2053585": "Easy Job - Part 2",
       "60896888e4a85c72ef3fa300": "Classified Technologies",
@@ -84848,7 +86171,19 @@
       "6613f3007f6666d56807c929": "Drip-Out - Part 1",
       "66151401efb0539ae10875ae": "Drip-Out - Part 1",
       "66aa61663aa37705c5024277": "Know Your Place!",
+      "6a880acc9216d0f5aa078305": "To the Light - Trust but Verify",
+      "625d700cc48e6c62a440fab5": "To the Light - Getting Acquainted",
+      "6a880f5d9438980c42076efe": "To the Light - False Call",
+      "6a88255e8636c03a2d09ba37": "To the Light - The Other Side",
+      "6a881bcf20dba6e9d70597a3": "To the Light - Bite the Dust",
+      "6a8819620d25ca7b2908e14d": "To the Light - Dangerous Ambitions",
+      "6a88270efbd24b6243010e6d": "To the Light - Someone Called?",
+      "6a884d69d35a46046d0e808a": "To the Light - Fallen Bird",
+      "6a8820cb1f2b560baf0408a1": "To the Light - A Time to Throw Stones",
+      "6a8852bc184783d23e047902": "To the Light - A Time to Gather Stones",
+      "6a8814d20d25ca7b2908e13e": "To the Light - Clip Their Wings",
       "5ae3280386f7742a41359364": "Gunsmith - AS VAL",
+      "6aad73e67a336545ed0657f3": "New Beginning",
       "6761ff17cdc36bd66102e9d0": "New Beginning",
       "5c0d0d5086f774363760aef2": "Athlete",
       "5c0d4e61d09282029f53920e": "The Guide",
@@ -84920,7 +86255,6 @@
       "68400926706e0a55e90b0007": "Fair Price - Part 1",
       "68400953506db3b4db0700e7": "Fair Price - Part 2",
       "60e71b62a0beca400d69efc4": "Escort",
-      "67af4c1d8c9482eca103e477": "Consolation Prize",
       "67af4c1405c58dc6f7056667": "Profitable Venture",
       "67af4c169d95ad16e004fd86": "Safety Guarantee",
       "60effd818b669d08a35bfad5": "The Choice",
@@ -85177,6 +86511,7 @@
       "67a09673972c11a3f507731d": "The Tarkov Butcher",
       "67a0967c003a9986cb0f5ac1": "Sensory Analysis - Part 1",
       "67a096ed77dd677f600804ba": "Sensory Analysis - Part 2",
+      "67af4c1d8c9482eca103e477": "Consolation Prize",
       "6a5ccda873f06065630d61b0": "Secret Message",
       "6a5c1578f2689567c30eb0f3": "Hiking",
       "68ee1c18b4e5bc9a68018cd7": "Special Order",
@@ -85194,10 +86529,16 @@
       "6a7af2e48fddc3979d0510b8": "Akimbo",
       "6a7aef2360157cb5e3029a5f": "Stimulating Demand",
       "6a7b0df31ea00c9a980e2742": "Sisyphus",
-      "61e6e60c5ca3b3783662be27": "Compensation for Damage - Wergild",
+      "62614836f7308432be1d44cc": "Make Amends - Sweep Up",
+      "6391d912f8e5dd32bf4e3ab2": "Make Amends",
+      "626148334149f1149b5b12ca": "Make Amends - Security",
       "69ce213a298a6529b30d7134": "Biochemistry",
-      "69ce1f84ebbdbf36a200627c": "Peaceful Atom",
       "69e5583240c3e6c8ba0edbd5": "Wiring the Vessel",
+      "69ce1f84ebbdbf36a200627c": "Peaceful Atom",
+      "61e6e60c5ca3b3783662be27": "Compensation for Damage - Wergild",
+      "6261483ac48e6c62a440fab7": "Make Amends - Software",
+      "6261483dc4874104f230c0cd": "Make Amends - Quarantine",
+      "6391d9144b15ca31f76bc323": "Make Amends",
       "65732ac3c67dcd96adffa3c7": "Locate the Emercom station on Ground Zero",
       "65817bf31404f3565aef9fec": "Hand over any found in raid medicine items",
       "657333fee3fbaa77d3b5cd7c": "Locate the Utyos machine gun on Ground Zero",
@@ -85219,7 +86560,6 @@
       "59c93dbf86f7742a424eaa34": "Hand over the item",
       "5a68760f86f7743cc55d8709": "Locate and obtain any info about TerraGroup's research in Health Resort west wing on Shoreline",
       "5a68763786f77474c33a40a1": "Hand over the retrieved information",
-      "5a68764c86f77474c4269f3c": "Survive and extract from the location",
       "639135d89444fb141f4e6eeb": "Obtain the journal containing resident details on Streets of Tarkov",
       "639135d89444fb141f4e6eec": "Hand over the journal",
       "669fb6c859bdae826f7325d4": "Take a sample of the chemicals from the damaged tank container on Factory",
@@ -85248,6 +86588,8 @@
       "6a7644d7cd5859d2bae67b94": "Locate and mark the first Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse",
       "6a7644e7e4bd2d87892d3cfb": "Locate and mark the second Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse",
       "6a7644f49281c8eb4d773659": "Locate and mark the Rogue stash at the grotto with an MS2000 Marker on Lighthouse",
+      "6a76466e752258ce02073d0b": "Eliminate Rogues on Lighthouse",
+      "6a885ad91006f9d30a0ed61d": "Eliminate PMC operatives on Lighthouse",
       "5ec1398886f7561e047757a5": "Find Gas analyzers in raid",
       "596a20ac86f7741ddf17dbf4": "Hand over the items",
       "5c9a17c686f7747dbe2da3c1": "Eliminate any target with headshots using a Steyr AUG on Factory",
@@ -85368,6 +86710,7 @@
       "63a7d99804d3dc28a52a2106": "Locate the place of bloody broadcast inside the grocery store on Streets of Tarkov",
       "639da5ec8fe84d33a25a1435": "Survive and extract from the location",
       "66632cf3fbd7dedfa6153a9f": "Modify an MP-43-1C shotgun to comply with the given specifications",
+      "66632deea5607d352f3aa844": "Eliminate the hooded men with the double barrel shotgun",
       "6672e47f25ab92726912c3e5": "Locate and obtain the special version of the LEDX Skin Transilluminator in The Lab",
       "6672e49679243c500ec02c2e": "Hand over the found item",
       "6672edebec0c3e2ad7d4e489": "Launch a red signal flare at the old sawmill on Woods",
@@ -85410,8 +86753,8 @@
       "639c8c875573fd6cc27d99bb": "Survive and extract from the location",
       "63aaccae87413d64ae079631": "Launch a yellow signal flare at the train depot on Reserve (In one raid)",
       "639285879444fb141f4e6f25": "Eliminate any target at the train depot on Reserve (In one raid)",
-      "6a45208043b8d7604d00b8d9": "Launch a yellow signal flare at the train station on Lighthouse",
-      "6a45208043b8d7604d00b8d7": "Eliminate any target at the train station territory on Lighthouse",
+      "6a45208043b8d7604d00b8d9": "Launch a yellow signal flare at the train station on Lighthouse (In one raid)",
+      "6a45208043b8d7604d00b8d7": "Eliminate any target at the train station territory on Lighthouse (In one raid)",
       "657b0567ec71635f16471dd2": "Eliminate any target with a bolt-action rifle",
       "5d307fc886f77447f15f5b23": "Eliminate PMC operatives who are suffering from the Stun status effect",
       "63ac22351b5c95746621ddc4": "Locate the hideout of Jaeger's friend on Lighthouse",
@@ -85453,10 +86796,8 @@
       "608826d0a3994358a0751cfc": "Mark the second BMP-2 with an MS2000 Marker",
       "60882714c18cfa2a4e2afe59": "Mark the third BMP-2 with an MS2000 Marker",
       "60882779d241f77b8a49785d": "Mark the fourth BMP-2 with an MS2000 Marker",
-      "61952308aa0f643f9a0ae20f": "Locate and mark the first BRDM with an MS2000 Marker on Lighthouse",
-      "6195231dd07bdc6de57b40a5": "Locate and mark the second BRDM with an MS2000 Marker on Lighthouse",
-      "61952325aa0f643f9a0ae212": "Locate and mark the first Stryker with an MS2000 Marker on Lighthouse",
-      "6195232a1e972a652931edb6": "Locate and mark the second Stryker with an MS2000 Marker on Lighthouse",
+      "61952308aa0f643f9a0ae20f": "Locate and mark any of the BRDM cars with an MS2000 Marker on Lighthouse",
+      "61952325aa0f643f9a0ae212": "Locate and mark any of the Stryker vehicles with an MS2000 Marker on Lighthouse",
       "6a5cd2178fd7c2b201032f41": "Eliminate any target with headshots with 7.62x51 assault rifles or DMRs on Reserve",
       "5a3baa2586f7745b791b72fa": "Locate Artyom's car on Shoreline",
       "6a5de9b9fee6abb95244f018": "Mark Artyom's car with an MS2000 Marker",
@@ -85466,6 +86807,12 @@
       "5a28223786f7741c7a0b5401": "Hand over the found items",
       "5d6949e786f774238a38d9e0": "Find Secure Flash drives in raid",
       "5d27491686f77475aa5cf5b9": "Hand over the Flash drives",
+      "6aad73ddedf6e9696e0f60d8": "Eliminate PMC operatives",
+      "6aad73ddedf6e9696e0f60da": "Survive and extract from The Lab",
+      "6aad73ddedf6e9696e0f60dc": "Hand over any found in raid PMC figurine",
+      "6aad73ddedf6e9696e0f60dd": "Hand over any found in raid Scav figurine",
+      "6aad73ddedf6e9696e0f60de": "Hand over any found in raid Boss figurine",
+      "6aad73ddedf6e9696e0f60df": "Hand over any found in raid Trader figurine",
       "59624d5386f77446b872d5f7": "Eliminate Scavs with 9x39 caliber weapons on Reserve",
       "5cb5e2ff86f7746ef64c979b": "Find the item in raid: Lower half-mask",
       "59c50f1686f77412ef2c01e7": "Hand over the items",
@@ -85480,7 +86827,6 @@
       "63ac1e0a87413d64ae0ac233": "Locate the helicopter at the water treatment plant on Lighthouse",
       "6179b804bca27a099552e057": "Mark the helicopter with an MS2000 Marker",
       "6a32a392e606f585c978ef38": "Eliminate any target around the helicopter area",
-      "66632deea5607d352f3aa844": "Eliminate the hooded men with the double barrel shotgun",
       "5ee8ec5ed72d953f5d2aabd1": "Locate the hermetic door leading to the hospital (White Bishop) on Reserve",
       "5ee8ecd75eb3205dae135d17": "Locate one of the two hermetic doors leading to the academy building (Black Bishop) on Reserve",
       "5ee8ed18d72d953f5d2aabd4": "Locate one of the two hermetic doors leading to barracks #1 (Black Pawn) on Reserve",
@@ -85584,7 +86930,41 @@
       "66aa61663aa37705c5024278": "Eliminate any target on Streets of Tarkov (In one raid)",
       "66aa61663aa37705c502427c": "Use the transit from Streets of Tarkov to Interchange (In one raid)",
       "66aa61663aa37705c502427e": "Eliminate any target on Interchange (In one raid)",
+      "6a880bd44001082437c05d53": "Stash the Hard drive with false data in the server room near the weapon testing area in The Lab (In one raid)",
+      "6a8eae2837473cc3dbdc7945": "After stashing the drive, you must extract through the Ventilation Shaft to complete the task",
+      "6a880c1633a2b62af22085cf": "Extract from The Lab through the Ventilation Shaft (In one raid)",
+      "6391e2f9e705511c8a4a1b85": "Obtain the V3 Flash drive on Lighthouse",
+      "6391e31bfa894f0a866afdec": "Reflash the Radio transmitter using the V3 Flash drive",
+      "6391e329c115f907b14700b1": "Hand over the flash drive",
+      "63ab727b1287ef0b827d0c95": "Visit the Lighthouse building",
+      "6a88103d0ee84846e1e5082e": "Eliminate Scavs during 21:00-06:00 on Customs (In one raid)",
+      "6a88104524e9ca5fd7e49390": "Eliminate PMC operatives during 21:00-06:00 on Customs (In one raid)",
+      "6a8811ef8bf6d40f4d233b16": "Hide a Wi-Fi Camera at the AC unit at the convenience store near the bridge on Customs (In one raid)",
+      "6a884c7b2b8b030e6ab462b8": "Launch a yellow signal flare next to the bus behind the gate at the Shoreline transit on Customs (In one raid)",
+      "6a882691ba99684bb7ee794f": "Stash the TerraGroup \"Blue Folders\" materials in any marked room on Reserve",
+      "6a8826a6bf5264603897739a": "Stash the TerraGroup \"Blue Folders\" materials in any marked room on Streets of Tarkov",
+      "6a8826b7496918fb7c186c54": "Stash the TerraGroup \"Blue Folders\" materials in the marked room on Customs",
+      "6a881cff1a7c88e19404feef": "Hand over the evidence implicating the person behind the disruptions",
+      "6a881ca757d0f3664a38b173": "Hand over the Amulet from Lightkeeper to Peacekeeper",
+      "6a8d558fab6e67b504260eb7": "Return to the Hideout",
+      "6a8d55b31114675d5bc5b78a": "Return to the Hideout",
+      "6a882169d4e88560a8d502c4": "Eliminate PMC operatives within one raid in The Lab",
+      "6a8855a0d3d692d4e7cdc228": "Hand over the found in raid item: PMC dogtag (Level 30 or higher)",
+      "6a88159cbdede7eda07cc034": "Plant a Signal jammer at the weather station on the mountain on Woods (In one raid)",
+      "6a88198560482e63f34d17de": "Plant a Signal jammer at the sawmill guardhouse on Woods (In one raid)",
+      "6a882dd21d79b3fd476e84ee": "Use the transit from Woods to Customs (In one raid)",
+      "6a882f2172a90c8a1ce5a88c": "Plant a Signal jammer on the second floor of the roadside construction site on Customs (In one raid)",
+      "6a882f6114e73e55ffe7d539": "Use the transit from Customs to Shoreline (In one raid)",
+      "6a885119e48c1d77ffbc248d": "Plant a Signal jammer at the second floor archives in the Health Resort admin building on Shoreline (In one raid)",
       "5ae4479686f7744f6c79b7b3": "Modify an AS VAL to comply with the given specifications",
+      "6aad73e67a336545ed0657f7": "Eliminate PMC operatives",
+      "6aad73e67a336545ed0657f9": "Eliminate Raiders",
+      "6aad73e67a336545ed0657fb": "Survive and extract from The Lab",
+      "6aad73e67a336545ed0657fd": "Survive and extract from Streets of Tarkov",
+      "6aad73e67a336545ed0657ff": "Hand over any found in raid PMC figurine",
+      "6aad73e67a336545ed065800": "Hand over any found in raid Scav figurine",
+      "6aad73e67a336545ed065801": "Hand over any found in raid Boss figurine",
+      "6aad73e67a336545ed065802": "Hand over any found in raid Trader figurine",
       "6762015739c53fca8ac51336": "Eliminate PMC operatives",
       "6761ff17cdc36bd66102e9d6": "Survive and extract from The Lab",
       "6761ff17cdc36bd66102e9d8": "Hand over any found in raid PMC figurine",
@@ -85592,12 +86972,12 @@
       "6761ff17cdc36bd66102e9da": "Hand over any found in raid Boss figurine",
       "6761ff17cdc36bd66102e9e1": "Hand over any found in raid Trader figurine",
       "5c0d0dfd86f7747f482a89a5": "Reach the required Health skill level",
-      "5c0e6876d09282029e2fffe0": "Survive and extract from Woods or Interchange with the \"Survived\" exit status",
-      "5c13982286f774365a69cc4d": "Survive and extract from Shoreline or Reserve with the \"Survived\" exit status",
-      "5c13989886f7747878361a50": "Survive and extract from Factory or Customs with the \"Survived\" exit status",
-      "5c1931e686f7747ce71bcbea": "Survive and extract from The Lab or Lighthouse with the \"Survived\" exit status",
-      "6a5cdc97790159682d2bc19e": "Eliminate any target",
-      "65e08b7a2f82d184fcf9ef61": "Survive and extract from Ground Zero or Streets of Tarkov with the \"Survived\" exit status",
+      "5c0e6876d09282029e2fffe0": "Survive and extract from Woods or Interchange with the \"Survived\" exit status (Without dying)",
+      "5c13982286f774365a69cc4d": "Survive and extract from Shoreline or Reserve with the \"Survived\" exit status (Without dying)",
+      "5c13989886f7747878361a50": "Survive and extract from Factory or Customs with the \"Survived\" exit status (Without dying)",
+      "5c1931e686f7747ce71bcbea": "Survive and extract from The Lab or Lighthouse with the \"Survived\" exit status (Without dying)",
+      "6a5cdc97790159682d2bc19e": "Eliminate any target (Without dying)",
+      "65e08b7a2f82d184fcf9ef61": "Survive and extract from Ground Zero or Streets of Tarkov with the \"Survived\" exit status (Without dying)",
       "626c317e05f287031503c7fd": "Locate and neutralize Knight (in one raid)",
       "626c318147ea7f506e5493c7": "Locate and neutralize Big Pipe (in one raid)",
       "626c3183af14a41d9a1f4ea7": "Locate and neutralize Birdeye (in one raid)",
@@ -85711,7 +87091,7 @@
       "671ac68e30609eb2c7e9a7f7": "Eliminate any target with an AA-12 shotgun",
       "64b67c6358b5637e2d71a655": "Eliminate any target with a bolt-action rifle without dying",
       "60e740b8b567ff641b129573": "Eliminate PMC operatives from over 100 meters away",
-      "639879addecada40426d3449": "Modify an HK 416A5 to comply with the given specifications",
+      "639879addecada40426d3449": "Modify a black HK 416A5 to comply with the given specifications",
       "6942b48e6998a45a7b90cd5b": "Eliminate PMC operatives while using an active headset without wearing any armor or helmet",
       "6942b72980d7f587b5b3ca86": "Eliminate PMC operatives while wearing the TSh-4M-L soft tank crew helmet",
       "68481881f43abfdda205836d": "Eliminate PMC operatives",
@@ -85786,7 +87166,7 @@
       "693c3ab82b0477e3de2b2312": "Hand over the found in raid item: Domontovich ushanka hat",
       "6a68c04e7ab222e7c1296c8e": "Hand over the found in raid item: LM KC-130 model aircraft",
       "6a68c051610fac58d50fd62c": "Hand over the found in raid item: French bakery baguette",
-      "6a68c0540358801696d6c0e4": "Hand over the found in raid item: Bottle of YXMC water",
+      "6a68c0540358801696d6c0e4": "Hand over the found in raid item: Bottle of YMXC water",
       "60d074211bdece56c249cc13": "Hand over the found in raid item: WZ Wallet",
       "60d074ef401d874962160aee": "Hand over the found in raid item: LVNDMARK's rat poison",
       "62a6ff004de19a4c3422ea5d": "Hand over the found in raid item: Missam forklift key",
@@ -85800,7 +87180,7 @@
       "62a6ffaa7230237f257cac2c": "Hand over the found in raid item: Press pass (issued for NoiceGuy)",
       "62a6ffb4a9a0ea77981b57d5": "Hand over the found in raid item: Axel parrot figurine",
       "62a6ffbcec21e50cad3b6708": "Hand over the found in raid item: BEAR Buddy plush toy",
-      "65b10c6a8511b7ef8694e060": "Hand over the found in raid item: Glorious E lightweight armored mask",
+      "65b10c6a8511b7ef8694e060": "Hand over the found in raid item: Glorious E mask",
       "66b4bcc0e6d7bc4faf7f817c": "Hand over the found in raid item: Inseq gas pipe wrench",
       "66b4bcec0f6e68013a5f0bac": "Hand over the found in raid item: Viibiin sneaker",
       "66b4bd0fe194ef246734689e": "Hand over the found in raid item: Tamatthi kunai knife replica",
@@ -85828,7 +87208,7 @@
       "666977f2dd6e511e9f33005a": "Find the item in raid: Crye Precision CPC plate carrier (Goons Edition)",
       "666978023255d2720cbdf76d": "Hand over the equipment",
       "6669abb8dac5788ebd0ff74a": "Locate and neutralize any Boss (excluding The Goons, The Wedge and Partisan) while using any Goons Edition tactical rig",
-      "6669acb8c4d34bd547a4d2ac": "Hand over the item: Physical Bitcoin",
+      "6669acb8c4d34bd547a4d2ac": "Hand over Physical Bitcoin",
       "68406fd3b614b3db64e6097d": "Locate and obtain the AK-50 barrel on Reserve",
       "6840711071516aad97bd9156": "Locate Glukhar's workshop on Reserve",
       "684070a1a550c194cf2f833a": "Locate and obtain the AK-50 dust cover at one of Tarkov's security checkpoints",
@@ -85850,8 +87230,6 @@
       "60ec0af8a664b027ab1441af": "Eliminate PMC operatives on Interchange",
       "60ec0b1871035f300c301acd": "Eliminate PMC operatives in The Lab",
       "65e19abadf39d26751b3bb1e": "Eliminate PMC operatives on Ground Zero",
-      "67af727750e1b6f21d9f5511": "Survive and extract from The Lab",
-      "67af730c69887224a61084ac": "Eliminate any target in The Lab",
       "67af6dd0f5685508d9050158": "Hand over the item: Trijicon REAP-IR thermal scope",
       "67af6e1ee67a772b14e08061": "Hand over the item: BNTI Zhuk body armor (EMR)",
       "67af6f1d268fd33c21524a02": "Hand over the item: Vulkan-5 LShZ-5 bulletproof helmet",
@@ -86176,7 +87554,6 @@
       "5eec9d054110547f1f545c99": "Locate Sanitar's workplace in The Lab",
       "5edac8483c809a44ef12b4d2": "Hand over the found intel",
       "5f0488c590eea473df674002": "Locate Sanitar's office in the health resort on Shoreline",
-      "5f04983ffbed7a08077b4367": "Survive and extract from the location",
       "5fd9fad9c1ce6b1a3b486d03": "Locate Prapor's missing convoy on Woods",
       "5fd9fad9c1ce6b1a3b486d05": "Locate the temporary USEC camp on Woods",
       "600303250b79c6604058ce30": "Eliminate Scavs on Interchange, Ground Zero, Woods, or Customs",
@@ -86209,8 +87586,9 @@
       "60e82c5926b88043510e0ad7": "Hand over the items",
       "6a5abd63b45ef5b1a87b8273": "Locate and neutralize the hooded men",
       "60e745d6479eef59b01b0bdc": "Eliminate Raiders or Black Division operatives on Reserve or The Lab",
-      "60e8174d0367e10a450f7818": "Hand over the found in raid item: Dogtag BEAR (Prestige 1 or higher)",
-      "60e81795479eef59b01b0bdf": "Hand over the found in raid item: Dogtag USEC (Prestige 1 or higher)",
+      "60e8174d0367e10a450f7818": "Hand over the item: Dogtag BEAR (Level 20 or higher)",
+      "60e81795479eef59b01b0bdf": "Hand over the item: Dogtag USEC (Level 20 or higher)",
+      "6ab4f1aeeb4a3127eba52703": "Eliminate PMC operatives",
       "60e7434ed1a062318d3d2260": "Find the item in raid: VPX Flash Storage Module",
       "60e74302d1a062318d3d225f": "Hand over the items",
       "60e7436675131b4e61703b7b": "Find the item in raid: UHF RFID Reader",
@@ -86263,7 +87641,7 @@
       "63a7da6f5199ab1f7d4a774a": "Locate the balletmeister's apartment on Streets of Tarkov",
       "63a7daae04d3dc28a52a2109": "Survive and extract from the location",
       "63a7d767f32fa1316250c3da": "Locate where the missing group was held captive on Streets of Tarkov",
-      "6a5a95f70cfa2d5efcf39d77": "Locate the debtor on Streets of tarkov",
+      "6a5a95f70cfa2d5efcf39d77": "Locate the debtor on Streets of Tarkov",
       "6a5a962ba945960673b0e2d2": "Hand over the item: Chekannaya 15 apartment key",
       "63a7d64710b7a13eb015961f": "Locate the chemical laboratory on Streets of Tarkov",
       "639135e0fa894f0a866afde7": "Obtain the container with drug samples",
@@ -86296,18 +87674,19 @@
       "6399c929d65735732c6ba766": "Obtain the original intelligence in the repair station on Reserve",
       "6399ca5fe101160ce05706ac": "Stash the forged intelligence under the BMP-2 in place of the original",
       "6399cc30b5992f573c65782b": "Bring the original intelligence to Lightkeeper",
-      "6397ae22e301557ae24cbfe7": "Locate and neutralize Glukhar or his guards on Reserve (In one raid)",
-      "6a8735fd06a97914ea936857": "Bring a yellow signal flare into raid",
-      "63a9ad4cc31b00242d28a99d": "Shoot a yellow signal flare at the radar station on Reserve (In one raid)",
-      "6397af5cf376f0344e457120": "Survive and extract from Reserve through Cliff Descent (In one raid)",
-      "639914b61c712b1e1d4dafcb": "Eliminate PMC operatives on Woods",
-      "639915f339cb4711771bedc6": "Hide the TerraGroup \"Blue Folders\" materials inside the black SUV at the USEC camp on Woods",
-      "63991601deadb12b2d7c6027": "Hide the TerraGroup \"Blue Folders\" materials in the crates near the satellite antenna at the USEC camp on Woods",
-      "639a76e3e4aa7349085cb6e3": "Eliminate any target inside the ULTRA Mall with an ASh-12 assault rifle on Interchange",
-      "639a77b97cb1a8023d49f683": "Stash a Salty Dog beef sausage inside the Kiba Arms store on Interchange",
-      "639a78046402c537c15d012f": "Stash a Bottle of Fierce Hatchling moonshine inside the Saferoom Exfil on Interchange",
-      "639a78c27cb1a8023d49f684": "Stash a Toilet paper inside the secret container stash on Interchange",
-      "639adf3edbf1d842d260cda6": "Eliminate any target in The Lab",
+      "6397ae22e301557ae24cbfe7": "Locate and neutralize Glukhar",
+      "6397ae672e519e69d2139b28": "Eliminate Glukhar's guards",
+      "63a9ad4cc31b00242d28a99d": "Shoot a yellow signal flare at the radar station",
+      "6397af5cf376f0344e457120": "Survive and extract from Reserve through Cliff Descent",
+      "639914b61c712b1e1d4dafcb": "Eliminate PMC operatives around the mountain area on Woods",
+      "639915f339cb4711771bedc6": "Hide the TerraGroup \"Blue Folders\" materials inside the black SUV in the USEC camp on Woods",
+      "63991601deadb12b2d7c6027": "Hide the TerraGroup \"Blue Folders\" materials in the crates near the satellite antenna in the USEC camp on Woods",
+      "639a76e3e4aa7349085cb6e3": "Eliminate any target around the Kiba Arms store while using an ASh-12 on Interchange",
+      "639a77b97cb1a8023d49f683": "Stash a Salty Dog beef sausage inside the Kiba Arms store",
+      "639a78046402c537c15d012f": "Stash a Bottle of Fierce Hatchling moonshine inside the secret secure hideout",
+      "639a78c27cb1a8023d49f684": "Stash a Toilet paper inside the secret container stash",
+      "639a79785e3c9b787264d672": "Survive and extract from the location",
+      "639adf3edbf1d842d260cda6": "Eliminate Raiders",
       "63a7cf9f04d3dc28a52a20fa": "Search the weapon testing area in The Lab",
       "63a7cfe104d3dc28a52a20fc": "Search the human experiment room in The Lab",
       "639ae49a5e3c9b787264d675": "Obtain the secured tape inside the manager's office in The Lab",
@@ -86316,14 +87695,14 @@
       "639c359f0a20a7001f00c7a8": "Hide AI Tactical Sound Moderator .338 LM near the red table",
       "63a7d315f32fa1316250c3d2": "Locate a good sniping position at Primorsky overlooking the movie theater",
       "639c39807c1532d85b0162a9": "Hide Trijicon REAP-IR thermal scope under Makhors' bed",
-      "6397ac912e519e69d2139b26": "Eliminate Sniper Scavs from over 200 meters away",
-      "63bd64552803ffbfad0e3e48": "Locate the armored convoy holding the cargo on Streets of Tarkov",
-      "6a873af3498d10cbc7991405": "Bring an MS2000 Marker into raid",
-      "6a873b146d658e33f8c105c8": "Bring a yellow signal flare into raid",
-      "639ae7423174277743234bb7": "Eliminate PMC operatives on Streets of Tarkov",
-      "6a8739e3690e17bca39a4664": "Locate and neutralize any Boss or their guards on Streets of Tarkov",
+      "639c3e21a1c5f814670c35e8": "Survive and extract from the location",
+      "639a169e6cd47c525121a116": "Reach the required Bolt-action Rifles skill level",
+      "6397ac912e519e69d2139b26": "Eliminate Sniper Scavs from over 350 meters away",
+      "63bd64552803ffbfad0e3e48": "Locate the transport holding the cargo on Streets of Tarkov",
+      "639ae7423174277743234bb7": "Secure the area from hostile PMC operatives",
       "639aea2228d8a21b593a3491": "Mark the cargo area with an MS2000 Marker",
-      "63bd64ba3d34b0e64b0d0a17": "Launch a yellow flare near the armored convoy",
+      "63bd64ba3d34b0e64b0d0a17": "Launch a yellow flare near the armored convoy to confirm that the job is done",
+      "639b002fda859817035a344b": "Survive and extract from the location",
       "63987404e5163c24b3029356": "Modify an OP-SKS to comply with the given specifications",
       "6398776f93ae507d5858c3a8": "Modify a P226R to comply with the given specifications",
       "63987860c8f8cc12a47b02a6": "Modify a KRISS Vector 9x19 to comply with the given specifications",
@@ -86353,7 +87732,7 @@
       "6a56846efc5f232676a88d09": "Locate the second pharmacy on Primorsky Ave on Streets of Tarkov",
       "6a56847638efe4385b7efdb3": "Locate the pharmacy near Cardinal apartment complex on Streets of Tarkov",
       "6a5684f79688ddb4fea39af6": "Hand over any found in raid medicine items",
-      "6a5b8db01dc53f0f3ec7f0d9": "Mark any ATM on Klimov Street with an MS2000 Marker on Streets of Tarkov",
+      "6a5b8db01dc53f0f3ec7f0d9": "Mark any ATM inside Unity Credit Bank on Klimov Street with an MS2000 Marker on Streets of Tarkov",
       "6572e876dc0d635f633a5718": "Locate the first group of ATMs on Klimov Street on Streets of Tarkov",
       "6573058d6a542c099ce5d92b": "Locate the first ATM inside Klimov Shopping Mall on Streets of Tarkov",
       "65730579d50436e87723dae4": "Locate the first ATM on Klimov Street on Streets of Tarkov",
@@ -86562,10 +87941,12 @@
       "67a0d92a6cf4a5745d0bc94f": "Locate and obtain the chemical container on Ground Zero",
       "6a57565d0c4e021f681b32f0": "Stash the container by the police station on Streets of Tarkov",
       "67dc3861d5c0070b960c1bba": "Obtain the item: Bottle of Fierce Hatchling moonshine",
-      "67dc393c6089aa48050efa02": "Go to Woods or Streets of Tarkov",
+      "67dc393c6089aa48050efa02": "Go to Woods, Lighthouse or Streets of Tarkov",
       "67dc294d681db91b2fa3b279": "Hand over the Bottle of Fierce Hatchling moonshine to BTR driver",
       "683dbecbfc878c4569e892c2": "Find a Bottle of Fierce Hatchling moonshine",
       "67a0da26a3b8d254347b8634": "Hand over a Bottle of Fierce Hatchling moonshine",
+      "67af727750e1b6f21d9f5511": "Survive and extract from The Lab",
+      "67af730c69887224a61084ac": "Eliminate any target in The Lab",
       "6a5ccda873f06065630d61b2": "Eliminate any target with headshots using a 12ga shotgun on Streets of Tarkov",
       "6a667849c90044ddde3e7c26": "Eliminate Scavs at USEC camp, Scav camp, sawmill, or abandoned village on Woods",
       "68ee1cc7e8b13097f525e6f2": "Hand over the found in raid item: Red Rebel ice pick",
@@ -86613,14 +87994,30 @@
       "6a7b0e38c6bb6d4b1474bf8a": "Locate and obtain the first smuggler case in the ZB-014 bunker on Woods",
       "6a7b0e8a60e1bf7f0ccd78cf": "Locate and obtain the second smuggler case behind the shack at the USEC checkpoint on Woods",
       "6a7b0f2bd9debb2dc2a4841f": "Extract from Lighthouse or Reserve through the Armored Train",
-      "61e6f5a1eea2935bc018a2c7": "Hand over RUB",
+      "626171a0f7308432be1d44cd": "Eliminate Raiders on Reserve",
+      "6391d9c5f8e5dd32bf4e3ab4": "Obtain the V3 Flash drive on Lighthouse",
+      "6391dc3e744e45201147080b": "Reflash the Radio transmitter",
+      "6391dc554ed9512be67647e1": "Hand over the flash drive",
+      "63ab7189b4313a7bac606706": "Visit the Lighthouse building",
+      "63ca9ffa9ca47f0e03035bab": "Place a WI-FI Camera at the yellow bus on the southern bridge approaching the water treatment plant on Lighthouse",
+      "63caa01f36708dc7f80c138b": "Place a WI-FI Camera at the yellow bulldozer in the south-eastern part of the water treatment plant on Lighthouse",
+      "63caa0367b2aee263d0f018c": "Place a WI-FI Camera at the police truck in the western part of the water treatment plant on Lighthouse",
+      "63caa0439ca47f0e03035bac": "Place a WI-FI Camera at the army truck near the industrial zone in the northern part of the water treatment plant on Lighthouse",
       "69ce213a298a6529b30d7136": "Find the item in raid: Aceso Xpress semi-automatic biochemical analyzer",
-      "69ce1f84ebbdbf36a200627e": "Locate and obtain the nuclear power unit control log on Icebreaker",
-      "69ce1f84ebbdbf36a200627f": "Hand over the found item",
+      "69ce213a298a6529b30d7137": "Hand over the items",
       "69e5593e3f425636f1d762d9": "Repair the equipment in the automation room leading to the engine room on Icebreaker",
       "69e5594c6dd4d9e12fa3de0d": "Repair the equipment in the automation room under the engine room on Icebreaker",
       "69e559525afcf4e746e98e33": "Repair the equipment in the automation room near the storage room on Icebreaker",
       "69e559bf4b53b554a2779130": "Install the hacking device in the central control station room on Icebreaker",
+      "69ce1f84ebbdbf36a200627e": "Locate and obtain the nuclear power unit control log on Icebreaker",
+      "69ce1f84ebbdbf36a200627f": "Hand over the found item",
+      "61e6f5a1eea2935bc018a2c7": "Hand over RUB",
+      "626676e1c48e6c62a440faba": "Hand over the found in raid Secure Flash drives",
+      "62692a8a161ea75b3470d90e": "Place a WI-FI Camera inside the quarantine zone in The Lab",
+      "6391d9ba4b15ca31f76bc325": "Obtain the V3 Flash drive on Lighthouse",
+      "6391d9e7ee79ee703e3012e5": "Reflash the Radio transmitter",
+      "6391d9fd8ba6894d155e77db": "Hand over the flash drive",
+      "63ab6a89e842787ad2135719": "Visit the Lighthouse building",
       "596a113d86f7741ddd6c104d": "Kind of Sabotage - success",
       "678f6bd1e8d46e40ff021605": "Falling Skies",
       "678f6eae2ed26c2110cb9909": "Retrieve the flash drive from one of the G-Wagon SUVs",
